@@ -1,0 +1,58 @@
+{
+  "full_name": "clipy-recorder/clipy",
+  "title_ja": "AIエージェントに画面を見せる録画ツール",
+  "category": "AI開発ツール",
+  "summary_ja": "画面録画や動画（YouTube・Loom・ファイル）から、文字起こし・重要場面・スクリーンショットを含む Markdown 形式（AREC）を作り、AIエージェントに渡せるオープンソースの録画ツール。Claude Code のプラグインや CLI として使える。",
+  "features": [
+    "Claude Code 用プラグインで動画の内容を /watch で質問できる",
+    "画面録画中の発話・クリック・スクリーンショットをエージェントに送る",
+    "文字起こしや重要場面の抽出を手元のマシン上で実行",
+    "Codex・Cursor など他のエージェント向けの CLI（@clipy/cli）",
+    "オープンフォーマット AREC で録画内容を Markdown として出力"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Claude Code で README のマーケットプレイス追加コマンドを実行する",
+      "watch プラグインを入れ、/watch に動画 URL と質問を渡す",
+      "画面を見せたい場合は clipy-record / record プラグインを入れる",
+      "Codex や Cursor では CLI を入れて agents install を実行する"
+    ],
+    "code": "/plugin marketplace add clipy-recorder/clipy\n/plugin install watch@clipy\n\nnpm i -g @clipy/cli\nclipy agents install codex\nclipy context import \"https://www.youtube.com/watch?v=<id>\""
+  },
+  "effects": [
+    "バグ報告で画面・音声・操作をまとめてAIに伝えられ、説明文を書く手間が減る",
+    "長い動画を要約・質問応答でき、確認時間を短縮",
+    "根拠のタイムスタンプ付きで回答され、検証しやすい",
+    "文字起こしをローカル処理でき、外部送信を抑えられる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "バグ再現の画面録画をAIエージェントに渡して原因調査・修正を依頼する"
+    },
+    {
+      "area": "カスタマーサポート",
+      "example": "顧客が送った Loom 動画から問題点を一覧化する"
+    },
+    {
+      "area": "教育・研修",
+      "example": "YouTube の解説動画からセットアップ手順を抽出する"
+    },
+    {
+      "area": "デザイン",
+      "example": "操作フローを話しながら録画し、改善案をAIに出させる"
+    }
+  ],
+  "target_users": "AIコーディングエージェントに画面や動画の文脈を渡したい開発者・チーム。",
+  "cautions": [
+    "録画には画面上の機密情報が映り得るため、共有・送信先に注意する",
+    "モデル連携（Ollama・独自APIキー等）を使う場合は設定が別途必要",
+    "導入手順の詳細は README と各プラグインの README を確認する"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-28"
+}

@@ -1,0 +1,52 @@
+{
+  "full_name": "multica-ai/andrej-karpathy-skills",
+  "title_ja": "Karpathy流のClaude Codeルール集",
+  "category": "AI開発ツール",
+  "summary_ja": "Andrej Karpathy の LLM コーディングの失敗に関する指摘をもとにした、Claude Code の挙動改善用 CLAUDE.md。4つの原則を1ファイルにまとめ、プラグインまたは CLAUDE.md として導入できる。",
+  "features": [
+    "コーディング前に考える（仮定を明示する）",
+    "シンプルさを優先",
+    "変更は最小限（手術的な変更）",
+    "成功基準を決めて検証するまで繰り返す",
+    "プラグイン導入と CLAUDE.md 配置の2通り"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Claude Code でマーケットプレイスを追加する",
+      "プラグインを入れる",
+      "または curl で CLAUDE.md をプロジェクトに配置する"
+    ],
+    "code": "/plugin marketplace add forrestchang/andrej-karpathy-skills\n/plugin install andrej-karpathy-skills@karpathy-skills\n\ncurl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md"
+  },
+  "effects": [
+    "AI の過剰な実装や無断の変更を抑えられる",
+    "曖昧な指示で聞き返す動きを促せる",
+    "テスト先行などの検証可能な目標に変えやすい"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "プロジェクトの CLAUDE.md に追加してレビュー負担を減らす"
+    },
+    {
+      "area": "チーム開発",
+      "example": "AI の振る舞いの共通ルールとして配る"
+    },
+    {
+      "area": "教育",
+      "example": "AI 支援開発のよくある失敗例の教材にする"
+    }
+  ],
+  "target_users": "Claude Code でコードの肥大化や意図しない変更に悩む開発者。",
+  "cautions": [
+    "プラグイン導入コマンドは別アカウント（forrestchang）のリポジトリを指している",
+    "効果は主観的で、ルールを入れても保証されない",
+    "入れる前に CLAUDE.md の内容を確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-28"
+}

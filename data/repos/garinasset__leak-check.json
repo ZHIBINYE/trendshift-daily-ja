@@ -1,0 +1,53 @@
+{
+  "full_name": "garinasset/leak-check",
+  "title_ja": "個人情報の漏洩有無を調べるAPI",
+  "category": "セキュリティ",
+  "summary_ja": "インターネットに流出した個人情報データに自分の情報が含まれるかを確認するための API プロジェクト（中国語、「厘查 API」）。データ自体は同梱せず、SQLite のスキーマ例を示している。",
+  "features": [
+    "流出データ照会の API（README の説明に基づく）",
+    "クエリ記録を残さない方針",
+    "SQLite のテーブル定義（person・source）を提示",
+    "インストールスクリプトで開発環境を構築"
+  ],
+  "how_to_use": {
+    "steps": [
+      "install.sh で開発環境を構築する",
+      "SQLite でデータベースを作成し、README のテーブルを作る",
+      "自分で用意したデータを投入して利用する"
+    ],
+    "code": "curl -LsSf https://raw.githubusercontent.com/garinasset/leak-check/refs/heads/main/install.sh | bash"
+  },
+  "effects": [
+    "自分の情報が流出データに含まれるかの確認に使える（と考えられる）",
+    "照会記録を残さない設計で、利用者のプライバシーに配慮する"
+  ],
+  "domains": [
+    {
+      "area": "個人のプライバシー",
+      "example": "自分の氏名・電話番号が流出していないか確認する"
+    },
+    {
+      "area": "企業のセキュリティ",
+      "example": "従業員情報の流出確認の仕組みを検討する"
+    },
+    {
+      "area": "開発",
+      "example": "SQLite と API の小規模サービスの参考にする"
+    }
+  ],
+  "target_users": "流出した個人情報の照会サービスに関心のある開発者・セキュリティ担当者。",
+  "cautions": [
+    "README が短く、データの出所や利用範囲が不明",
+    "スクリプトを取得して即実行する形式のため、内容を確認してから実行する",
+    "流出した個人情報を扱う用途は法令・倫理上のリスクが大きい"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "README の導入手順が curl でスクリプトを取得して bash に渡す形式",
+      "流出した個人情報（氏名・電話・住所等）の検索を目的とする"
+    ]
+  },
+  "analyzed_at": "2026-11-28"
+}

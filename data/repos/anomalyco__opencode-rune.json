@@ -1,0 +1,52 @@
+{
+  "full_name": "anomalyco/opencode-rune",
+  "title_ja": "Rustで書き直したOpenCodeデスクトップ",
+  "category": "AI開発ツール",
+  "summary_ja": "AIコーディングエージェント OpenCode のデスクトップ版を、Rust製エンジン Rune 上でゼロから書き直したクライアント。Electron を使わず GPU 描画で動作し、ブラウザでも WebGPU で同じアプリが動く。",
+  "features": [
+    "GPUで文字を直接描画する Windfoil テキスト",
+    "Ghostty-VT ベースのターミナルタブ",
+    "構文ハイライト付きコード表示と分割 diff",
+    "Word・Excel・PowerPoint のプレビューと音声入力",
+    "Luau プラグインのホットリロード、63ロケール対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README の表から OS に合う dev ビルド（dmg・setup・AppImage・deb・rpm）を入手する",
+      "Linux の AppImage は実行権限を付与する",
+      "インストールして起動する（macOS・Windows の dev ビルドはバックグラウンドで自動更新）"
+    ],
+    "code": "chmod +x <AppImage ファイル>"
+  },
+  "effects": [
+    "起動が軽く、UI 操作の応答が速くなるとされている（README は 10〜100 倍と主張）",
+    "同じアプリをネイティブとブラウザで使える",
+    "プラグインを再コンパイルなしで試せ、UI 改修が早い"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "コーディングエージェントのセッションを軽量なデスクトップで管理する"
+    },
+    {
+      "area": "コードレビュー",
+      "example": "分割 diff 表示で変更を確認する"
+    },
+    {
+      "area": "ドキュメント確認",
+      "example": "Office ファイルをアプリ内でプレビューする"
+    }
+  ],
+  "target_users": "OpenCode を使い、より軽快なデスクトップクライアントを試したい開発者。",
+  "cautions": [
+    "README 上は dev ビルドで開発中のため、安定性は未確認",
+    "配布バイナリはビルド配布サイトからのダウンロードになるため、公式の署名・チャンネル情報を確認する",
+    "ライセンスは README から確認できず不明"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-28"
+}

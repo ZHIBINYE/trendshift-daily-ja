@@ -1,0 +1,57 @@
+{
+  "full_name": "google/skills",
+  "title_ja": "Google製品向けエージェントスキル集",
+  "category": "AI開発ツール",
+  "summary_ja": "Google Cloud など Google の製品・技術向けの Agent Skills を集めたリポジトリ。認証・オンボーディング・AI/ML・アーキテクチャ設計など多数のスキルを npx で選んで導入できる。",
+  "features": [
+    "Google Cloud の導入・認証・基盤構築のスキル",
+    "マルチプロダクトのソリューション（RAG・イベント駆動など）",
+    "AI/ML（推論・チューニング・評価・RAG エンジン管理）",
+    "スキルの検索を助ける Skill Finder",
+    "導入先エージェントとスコープを選べる"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js（npx）を用意する",
+      "コマンドを実行する",
+      "対話画面で導入するスキル・対象エージェント・範囲を選ぶ",
+      "更新時は update を実行する"
+    ],
+    "code": "npx skills add google/skills\nnpx skills update"
+  },
+  "effects": [
+    "Google Cloud 作業の手順をエージェントに任せやすくなる",
+    "標準的な構成パターンを再利用できる",
+    "導入と更新をコマンドで管理できる"
+  ],
+  "domains": [
+    {
+      "area": "クラウドインフラ",
+      "example": "Google Cloud の初期設定と IAM をエージェントに支援させる"
+    },
+    {
+      "area": "AI/ML 開発",
+      "example": "モデルのデプロイや評価を自動化する"
+    },
+    {
+      "area": "アーキテクチャ設計",
+      "example": "RAG 基盤の構成案を作る"
+    },
+    {
+      "area": "セキュリティ",
+      "example": "エージェントのアクセス監査に使う"
+    }
+  ],
+  "target_users": "Google Cloud を AI エージェントで運用・構築する開発者・SRE。",
+  "cautions": [
+    "実際のクラウド操作にはアカウントや権限が必要で、課金や権限変更を伴う操作は内容を確認する",
+    "スキルの実行内容を事前に確認する",
+    "一部機能は特定製品の提供状況に依存する"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-28"
+}
