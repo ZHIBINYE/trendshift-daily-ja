@@ -1,0 +1,56 @@
+{
+  "full_name": "gelenmedya/rustyfiles",
+  "title_ja": "固まらないRust製ファイルマネージャ",
+  "category": "開発ツール",
+  "summary_ja": "Rust と GPUI で一から書かれた、Windows 向け（macOS はベータ）のファイルマネージャ。ディスクや共有フォルダの遅さで画面が固まらないことを特徴とし、タブ、2画面表示、アーカイブをフォルダとして開く機能、スペースキーでのプレビューを備える。",
+  "features": [
+    "タブと2画面表示",
+    "zip などのアーカイブをフォルダのように開く",
+    "Space キーによる Quick Look 風プレビュー",
+    "一覧・アイコン・コンテキストメニューを別スレッドで処理",
+    "Scoop・ポータブル版・ARM64 版の配布"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releases から Windows 用インストーラ（またはポータブル zip）を入手する",
+      "インストーラは未署名のため、SmartScreen で「実行」を選ぶ必要がある（README の記載）",
+      "インストール後に自動で起動する",
+      "ソースからのビルドは Rust と Visual Studio Build Tools を用意して install.ps1 を実行する"
+    ],
+    "code": "scoop bucket add rustyfiles https://github.com/gelenmedya/scoop-rustyfiles\nscoop install rustyfiles/rustyfiles"
+  },
+  "effects": [
+    "大量ファイルのフォルダでも操作が止まりにくい",
+    "アーカイブを展開せず中身を確認できる",
+    "エクスプローラーの代替として作業を高速化できる"
+  ],
+  "domains": [
+    {
+      "area": "開発・運用",
+      "example": "ログや成果物が大量に溜まったフォルダの整理"
+    },
+    {
+      "area": "写真・動画編集",
+      "example": "プレビューで素材を素早く選別"
+    },
+    {
+      "area": "オフィス業務",
+      "example": "共有フォルダ上のファイル管理"
+    }
+  ],
+  "target_users": "Windows のエクスプローラーの動作に不満があり、軽快なファイル管理を求める人。",
+  "cautions": [
+    "インストーラが未署名で、導入時に警告が出る（リリースは VirusTotal でスキャンされると記載）",
+    "公開から約3週間と新しく、成熟度は未知数",
+    "デフォルトのファイルマネージャに設定する操作はシステム設定を変更する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "インストーラ（exe）をダウンロードして実行する配布形式で、README に未署名と明記されている",
+      "作成から約3週間で星が約1,600まで増えている"
+    ]
+  },
+  "analyzed_at": "2026-11-30"
+}

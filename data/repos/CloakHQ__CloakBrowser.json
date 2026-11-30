@@ -1,0 +1,57 @@
+{
+  "full_name": "CloakHQ/CloakBrowser",
+  "title_ja": "ボット検知を回避するステルスChromium",
+  "category": "データ・スクレイピング",
+  "summary_ja": "ソースレベルでフィンガープリントを改変した Chromium バイナリと、Playwright/Puppeteer 互換のラッパー（Python・JavaScript・.NET）。ボット検知を通過することを売りにしている。バイナリは初回起動時に自動ダウンロードされ、起動にはライセンスキー（無料キーはメール登録で取得）が必要。",
+  "features": [
+    "Playwright/Puppeteer のインポートを置き換えるだけで使えるAPI",
+    "キャンバス・WebGL・音声などのフィンガープリントを改変する C++ パッチ",
+    "マウス・キーボード・スクロールを人間らしく見せる humanize オプション",
+    "プロキシのIPからタイムゾーン・ロケールを自動設定する geoip",
+    "Docker イメージと有料の Pro 版"
+  ],
+  "how_to_use": {
+    "steps": [
+      "pip または npm でパッケージをインストールする",
+      "初回起動時に Chromium バイナリが自動ダウンロードされる",
+      "端末で最初に起動するとライセンスキーの取得を求められる（CI では環境変数 CLOAKBROWSER_LICENSE_KEY を設定）",
+      "Playwright と同じ書き方でブラウザを起動する"
+    ],
+    "code": "pip install cloakbrowser\n# または\nnpm install cloakbrowser playwright-core"
+  },
+  "effects": [
+    "ボット対策のあるサイトでの自動テストの失敗を減らせる",
+    "既存の Playwright コードをほぼそのまま移行できる",
+    "複数プロファイルの運用や地域設定の整合を取りやすい"
+  ],
+  "domains": [
+    {
+      "area": "QA・E2Eテスト",
+      "example": "自社サイトのボット対策を通した状態での動作確認"
+    },
+    {
+      "area": "セキュリティ研究",
+      "example": "自社が導入した検知製品の評価"
+    },
+    {
+      "area": "データ収集",
+      "example": "規約上許可された範囲での公開情報の取得"
+    },
+    {
+      "area": "広告・SEO",
+      "example": "地域別の表示確認"
+    }
+  ],
+  "target_users": "ボット検知の影響を受けるブラウザ自動化を扱う開発者・テスト担当者。",
+  "cautions": [
+    "ボット対策の回避は対象サイトの利用規約や法令に違反し得るため、許可された対象にのみ使う",
+    "起動にライセンスキーが必要で、バイナリはクローズドな配布物のため中身を検証しにくい",
+    "Pro 版など一部機能は有料"
+  ],
+  "license": "MIT（ラッパー）／バイナリは別ライセンス（要キー）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-30"
+}

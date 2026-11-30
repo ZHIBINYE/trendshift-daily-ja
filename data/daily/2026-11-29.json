@@ -1,0 +1,511 @@
+{
+  "date": "2026-11-29",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "slug": "trustno1-coder__VIctory-NVIDIA",
+      "github_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "trendshift_url": "https://trendshift.io/repositories/380324",
+      "language": "Rust",
+      "description": "VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files.",
+      "stars": 9157,
+      "forks": 2588,
+      "stars_gained": 2473,
+      "forks_gained": 365,
+      "score": 14248,
+      "created_at": "2026-11-25T23:35:29Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "lefttosolve2/open-math-agents",
+      "slug": "lefttosolve2__open-math-agents",
+      "github_url": "https://github.com/lefttosolve2/open-math-agents",
+      "trendshift_url": "https://trendshift.io/repositories/382499",
+      "language": "Lean",
+      "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+      "stars": 185,
+      "forks": 2165,
+      "stars_gained": 74,
+      "forks_gained": 572,
+      "score": 11482,
+      "created_at": "2026-11-25T15:20:46Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "google-gemini/demolab",
+      "slug": "google-gemini__demolab",
+      "github_url": "https://github.com/google-gemini/demolab",
+      "trendshift_url": "https://trendshift.io/repositories/353510",
+      "language": "",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": 2982,
+      "forks": 131,
+      "stars_gained": 1212,
+      "forks_gained": 40,
+      "score": 9776,
+      "created_at": "2026-10-20T10:05:59Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "n0de-sudo/Perfect-Rules",
+      "slug": "n0de-sudo__Perfect-Rules",
+      "github_url": "https://github.com/n0de-sudo/Perfect-Rules",
+      "trendshift_url": "https://trendshift.io/repositories/230105",
+      "language": "JavaScript",
+      "description": "V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。",
+      "stars": 2891,
+      "forks": 363,
+      "stars_gained": 909,
+      "forks_gained": 28,
+      "score": 7328,
+      "created_at": "2026-09-07T10:51:45Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "CloakHQ/CloakBrowser",
+      "slug": "CloakHQ__CloakBrowser",
+      "github_url": "https://github.com/CloakHQ/CloakBrowser",
+      "trendshift_url": "https://trendshift.io/repositories/23163",
+      "language": "Python",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "stars": 33999,
+      "forks": 3141,
+      "stars_gained": 868,
+      "forks_gained": 2,
+      "score": 6948,
+      "created_at": "2026-02-22T08:09:57Z",
+      "tags": [
+        "Browser automation"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "clipy-recorder/clipy",
+      "slug": "clipy-recorder__clipy",
+      "github_url": "https://github.com/clipy-recorder/clipy",
+      "trendshift_url": "https://trendshift.io/repositories/381120",
+      "language": "Rust",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": 1225,
+      "forks": 3257,
+      "stars_gained": 698,
+      "forks_gained": 561,
+      "score": 6706,
+      "created_at": "2026-11-22T16:08:49Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "msitarzewski/agency-agents",
+      "slug": "msitarzewski__agency-agents",
+      "github_url": "https://github.com/msitarzewski/agency-agents",
+      "trendshift_url": "https://trendshift.io/repositories/22315",
+      "language": "Shell",
+      "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
+      "stars": 171687,
+      "forks": 29166,
+      "stars_gained": 795,
+      "forks_gained": 9,
+      "score": 6378,
+      "created_at": "2025-10-13T12:12:29Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "gelenmedya/rustyfiles",
+      "slug": "gelenmedya__rustyfiles",
+      "github_url": "https://github.com/gelenmedya/rustyfiles",
+      "trendshift_url": "https://trendshift.io/repositories/346358",
+      "language": "Rust",
+      "description": "A fast file manager for Windows that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer alternative written in Rust with GPUI.",
+      "stars": 1568,
+      "forks": 58,
+      "stars_gained": 748,
+      "forks_gained": 10,
+      "score": 6012,
+      "created_at": "2026-11-07T19:58:59Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": []
+    },
+    {
+      "rank": 9,
+      "full_name": "huaotem-bot/GeZi-downloader",
+      "slug": "huaotem-bot__GeZi-downloader",
+      "github_url": "https://github.com/huaotem-bot/GeZi-downloader",
+      "trendshift_url": "https://trendshift.io/repositories/283094",
+      "language": "C#",
+      "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+      "stars": 2239,
+      "forks": 165,
+      "stars_gained": 641,
+      "forks_gained": 22,
+      "score": 5172,
+      "created_at": "2026-10-04T07:16:03Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "slug": "gary23w__f-ck_data_brokers",
+      "github_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshift_url": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "description": "",
+      "stars": 1898,
+      "forks": 173,
+      "stars_gained": 593,
+      "forks_gained": 29,
+      "score": 4803,
+      "created_at": "2026-11-26T17:53:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "NVIDIA/auto-ontology",
+      "slug": "NVIDIA__auto-ontology",
+      "github_url": "https://github.com/NVIDIA/auto-ontology",
+      "trendshift_url": "https://trendshift.io/repositories/315432",
+      "language": "Python",
+      "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.",
+      "stars": 17690,
+      "forks": 1557,
+      "stars_gained": 880,
+      "forks_gained": 40,
+      "score": 4598,
+      "created_at": "2026-04-27T21:45:56Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "VUILabsAI/Luna-Translator",
+      "slug": "VUILabsAI__Luna-Translator",
+      "github_url": "https://github.com/VUILabsAI/Luna-Translator",
+      "trendshift_url": "https://trendshift.io/repositories/379533",
+      "language": "TypeScript",
+      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "stars": 2083,
+      "forks": 11,
+      "stars_gained": 567,
+      "forks_gained": 1,
+      "score": 4525,
+      "created_at": "2026-10-28T09:55:27Z",
+      "tags": [
+        "AI translation"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "sol1560/Captae",
+      "slug": "sol1560__Captae",
+      "github_url": "https://github.com/sol1560/Captae",
+      "trendshift_url": "https://trendshift.io/repositories/382919",
+      "language": "Rust",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "stars": 1161,
+      "forks": 119,
+      "stars_gained": 545,
+      "forks_gained": 41,
+      "score": 4442,
+      "created_at": "2026-11-26T17:28:47Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "alesha-pro/llm.asm",
+      "slug": "alesha-pro__llm.asm",
+      "github_url": "https://github.com/alesha-pro/llm.asm",
+      "trendshift_url": "https://trendshift.io/repositories/377405",
+      "language": "Assembly",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
+      "stars": 3672,
+      "forks": 527,
+      "stars_gained": 745,
+      "forks_gained": 71,
+      "score": 4232,
+      "created_at": "2026-11-25T07:28:51Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "Reukix/Reloc",
+      "slug": "Reukix__Reloc",
+      "github_url": "https://github.com/Reukix/Reloc",
+      "trendshift_url": "https://trendshift.io/repositories/379705",
+      "language": "Swift",
+      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "stars": 3225,
+      "forks": 628,
+      "stars_gained": 668,
+      "forks_gained": 72,
+      "score": 4124,
+      "created_at": "2026-11-25T17:29:48Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "anomalyco/opencode-rune",
+      "slug": "anomalyco__opencode-rune",
+      "github_url": "https://github.com/anomalyco/opencode-rune",
+      "trendshift_url": "https://trendshift.io/repositories/382447",
+      "language": "Rust",
+      "description": "OpenCode (Rune) desktop client and embeddable Rune session crates",
+      "stars": 1502,
+      "forks": 62,
+      "stars_gained": 450,
+      "forks_gained": 12,
+      "score": 3642,
+      "created_at": "2026-11-04T17:45:01Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "elripalda/RecompLauncher",
+      "slug": "elripalda__RecompLauncher",
+      "github_url": "https://github.com/elripalda/RecompLauncher",
+      "trendshift_url": "https://trendshift.io/repositories/331019",
+      "language": "Rust",
+      "description": "PC recomps, all in one place. Find, install, update and play PC recomps from one launcher.",
+      "stars": 3550,
+      "forks": 121,
+      "stars_gained": 478,
+      "forks_gained": 1,
+      "score": 3599,
+      "created_at": "2026-10-29T06:03:48Z",
+      "tags": [
+        "Game"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "slug": "DeadInternetStudios__100x-engineer-skill",
+      "github_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "trendshift_url": "https://trendshift.io/repositories/378317",
+      "language": "JavaScript",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "stars": 2277,
+      "forks": 279,
+      "stars_gained": 543,
+      "forks_gained": 35,
+      "score": 3593,
+      "created_at": "2026-11-23T11:06:07Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "pithings/unkernel",
+      "slug": "pithings__unkernel",
+      "github_url": "https://github.com/pithings/unkernel",
+      "trendshift_url": "https://trendshift.io/repositories/360041",
+      "language": "TypeScript",
+      "description": "A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.",
+      "stars": 4149,
+      "forks": 267,
+      "stars_gained": 722,
+      "forks_gained": 34,
+      "score": 3585,
+      "created_at": "2026-11-12T22:06:00Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "xuchonglang/investing-for-beginners",
+      "slug": "xuchonglang__investing-for-beginners",
+      "github_url": "https://github.com/xuchonglang/investing-for-beginners",
+      "trendshift_url": "https://trendshift.io/repositories/84086",
+      "language": "",
+      "description": "美股、期权与加密货币知识框架",
+      "stars": 5169,
+      "forks": 335,
+      "stars_gained": 444,
+      "forks_gained": 8,
+      "score": 3568,
+      "created_at": "2026-07-03T03:56:00Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "electricsheephq/lcm-x",
+      "slug": "electricsheephq__lcm-x",
+      "github_url": "https://github.com/electricsheephq/lcm-x",
+      "trendshift_url": "https://trendshift.io/repositories/304953",
+      "language": "Python",
+      "description": "Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent.",
+      "stars": 678,
+      "forks": 22,
+      "stars_gained": 430,
+      "forks_gained": 0,
+      "score": 3440,
+      "created_at": "2026-08-13T11:38:44Z",
+      "tags": [
+        "AI memory"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "gokayfem/glsl-studies",
+      "slug": "gokayfem__glsl-studies",
+      "github_url": "https://github.com/gokayfem/glsl-studies",
+      "trendshift_url": "https://trendshift.io/repositories/385552",
+      "language": "GLSL",
+      "description": "",
+      "stars": 471,
+      "forks": 24,
+      "stars_gained": 425,
+      "forks_gained": 20,
+      "score": 3440,
+      "created_at": "2026-11-27T09:15:43Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 335511,
+      "forks": 29946,
+      "stars_gained": 801,
+      "forks_gained": 14,
+      "score": 3409,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "mattzcarey/everystate",
+      "slug": "mattzcarey__everystate",
+      "github_url": "https://github.com/mattzcarey/everystate",
+      "trendshift_url": "https://trendshift.io/repositories/365208",
+      "language": "Rust",
+      "description": "lightening fast, formal verification engine",
+      "stars": 678,
+      "forks": 23,
+      "stars_gained": 420,
+      "forks_gained": 5,
+      "score": 3370,
+      "created_at": "2026-11-12T22:07:42Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 25,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 145003,
+      "forks": 10214,
+      "stars_gained": 1341,
+      "forks_gained": 19,
+      "score": 2976,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

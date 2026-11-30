@@ -1,0 +1,51 @@
+{
+  "full_name": "msitarzewski/agency-agents",
+  "title_ja": "専門家ペルソナのAIエージェント集",
+  "category": "AIエージェント",
+  "summary_ja": "フロントエンド、コミュニティ運営、品質確認など、役割ごとに人格・手順・成果物を定義した AI エージェント定義の大規模なコレクション。Claude Code、Cursor、Gemini CLI などに導入できるインストールスクリプトと、専用のデスクトップアプリがある。",
+  "features": [
+    "役割別に作り込まれたエージェント定義の一覧",
+    "Claude Code・Cursor・Gemini CLI・OpenCode・Aider など多数のツール向けインストールスクリプト",
+    "一括導入できるデスクトップアプリ（macOS・Linux・Windows）",
+    "Homebrew からのアプリのインストール"
+  ],
+  "how_to_use": {
+    "steps": [
+      "デスクトップアプリを使うか、リポジトリを取得する",
+      "install.sh を --tool で導入先のツールを指定して実行する",
+      "導入先のツール（例: Claude Code）でエージェントを呼び出す"
+    ],
+    "code": "./scripts/install.sh --tool claude-code"
+  },
+  "effects": [
+    "役割に特化したプロンプトを一から書く手間を減らせる",
+    "複数のAIツールで同じエージェント定義を使い回せる",
+    "レビュー・企画など作業ごとに視点を切り替えられる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "実装・レビュー・動作確認を別エージェントに分担させる"
+    },
+    {
+      "area": "マーケティング",
+      "example": "コミュニティ施策の案出し"
+    },
+    {
+      "area": "プロダクト企画",
+      "example": "専門家ペルソナによる企画の壁打ち"
+    }
+  ],
+  "target_users": "Claude Code などの AI コーディングツールに役割別エージェントを追加したい開発者。",
+  "cautions": [
+    "エージェント定義はプロンプトであり、出力の品質は利用するモデル次第",
+    "インストールスクリプトは実行前に内容を確認する",
+    "アプリ版は別リポジトリ（agency-agents-app）で配布されている"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-30"
+}

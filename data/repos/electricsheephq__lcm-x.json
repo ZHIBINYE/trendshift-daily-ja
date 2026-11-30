@@ -1,0 +1,53 @@
+{
+  "full_name": "electricsheephq/lcm-x",
+  "title_ja": "Hermes Agent用の無損失メモリ",
+  "category": "AIエージェント",
+  "summary_ja": "Hermes Agent の会話を要約で圧縮せず、すべてのターンをローカルのストアに保存し、エージェントが検索できるようにするプラグイン。Claude Code 向けのアダプタもあり、セッションを同様に保存して検索ツールを提供する。",
+  "features": [
+    "全ターンをローカルに無損失で保存",
+    "エージェントが呼べる5つの検索・想起ツール",
+    "既定ではAPIキー不要のローカル構成（任意で外部の埋め込み・リランキング）",
+    "Claude Code 向けアダプタ（別リリースで配布）",
+    "CI とドキュメントが整備されている"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Hermes のプラグインとしてインストールして有効化する",
+      "context.engine に lcm-x を設定する",
+      "Hermes を再起動する",
+      "メッセージを送り、lcm_status を呼んで動作を確認する"
+    ],
+    "code": "hermes plugins install hermes-lcm-x --enable\nhermes config set context.engine lcm-x"
+  },
+  "effects": [
+    "長い会話でも過去の詳細が圧縮で失われない",
+    "過去のやり取りをエージェント自身が検索して参照できる",
+    "会話履歴をローカルに保持できる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "長期プロジェクトでの設計判断の履歴を検索"
+    },
+    {
+      "area": "カスタマーサポート",
+      "example": "過去の対応履歴を踏まえた回答"
+    },
+    {
+      "area": "研究",
+      "example": "調査セッションの経緯の保存"
+    }
+  ],
+  "target_users": "Hermes Agent や Claude Code を長時間使い、文脈の欠落を避けたい人。",
+  "cautions": [
+    "Hermes 0.21.3 以上が必要",
+    "会話の全文がローカルに保存されるため、機密情報の保管方針に注意",
+    "任意の外部埋め込みを使う場合はAPIキーと送信先の確認が必要"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-30"
+}

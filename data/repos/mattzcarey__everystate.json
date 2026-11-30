@@ -1,0 +1,57 @@
+{
+  "full_name": "mattzcarey/everystate",
+  "title_ja": "Java不要の高速TLA+モデル検査器",
+  "category": "開発ツール",
+  "summary_ja": "Rust 製の TLA+ モデル検査器。.tla と TLC の .cfg を読み、到達可能な全状態を調べて TLC 形式で結果を出す。Java は不要で、競合状態やデッドロックなどを設計段階で見つけるのに使える。",
+  "features": [
+    "安全性・活性の検査、公平性、対称性",
+    "TLC 互換の出力と終了コード、JSON 出力",
+    "乱数シミュレーションと並列探索",
+    "実システムのログと仕様を突き合わせる trace conformance",
+    "PlusCal 変換、Node 向け WebAssembly 版"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npm・Homebrew・cargo のいずれかでインストールする",
+      "検査したい .tla と .cfg を用意する",
+      "everystate で .tla を指定して実行する",
+      "違反があればトレースを読んで設計を直す"
+    ],
+    "code": "npm install -g everystate\neverystate examples/Counter.tla"
+  },
+  "effects": [
+    "並行処理の競合や更新の取りこぼしを実装前に見つけられる",
+    "Java の環境構築なしで検査できる",
+    "AI エージェントのスキルから呼び出して仕様検証を自動化できる"
+  ],
+  "domains": [
+    {
+      "area": "分散システム設計",
+      "example": "レースコンディションの検証"
+    },
+    {
+      "area": "ソフトウェア開発",
+      "example": "設計書の仕様をモデル化して検証"
+    },
+    {
+      "area": "金融・決済",
+      "example": "更新の取りこぼしがないことの確認"
+    },
+    {
+      "area": "研究",
+      "example": "形式手法の教育"
+    }
+  ],
+  "target_users": "TLA+ で設計を検証したい開発者や形式手法に関心のあるエンジニア。",
+  "cautions": [
+    "TLA+ の仕様記述の知識が必要",
+    "公開から約3週間と新しく、TLC との完全互換性は自分で検証する",
+    "状態数が多いモデルは時間とメモリを要する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-11-30"
+}

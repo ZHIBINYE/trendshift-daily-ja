@@ -1,0 +1,61 @@
+{
+  "full_name": "sol1560/Captae",
+  "title_ja": "AI連携対応のローカル動画ダウンローダ",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "YouTube・Bilibili・X・TikTok などの動画や音声を、yt-dlp などを同梱してダウンロードし、字幕検索できる素材ライブラリに保存するデスクトップアプリ（macOS・Windows・Linux）。ブラウザ拡張と、AI アシスタント向けの MCP サーバーを備える。",
+  "features": [
+    "画質を選んでの動画・音声ダウンロード、区間指定やライブ録画",
+    "字幕で検索できる素材ライブラリと、形式変換・切り出し・結合",
+    "ローカルで動く音声の文字起こし（faster-whisper）",
+    "ブラウザ拡張によるダウンロードボタンの追加",
+    "MCP サーバー経由で Claude などから操作"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releases から OS に合ったインストーラを入手する（dmg / setup.exe / deb / AppImage）",
+      "Windows 版は未署名のため警告が出る（README の記載）",
+      "URL を貼り付けるかブラウザ拡張で画質を選んでダウンロードする",
+      "AI から使う場合は設定ページの MCP 登録コマンドを実行する"
+    ],
+    "code": "claude mcp add captae -- /Applications/Captae.app/Contents/MacOS/captae mcp --stdio"
+  },
+  "effects": [
+    "動画素材の収集と整理を一か所で行える",
+    "字幕やタイトルで素材を探す時間を短縮できる",
+    "動画を文字起こしして AI に渡せる"
+  ],
+  "domains": [
+    {
+      "area": "動画編集・制作",
+      "example": "資料用映像の収集と切り出し"
+    },
+    {
+      "area": "研究・リサーチ",
+      "example": "講演動画の文字起こしと検索"
+    },
+    {
+      "area": "教育",
+      "example": "権利処理済みの教材動画の保管"
+    },
+    {
+      "area": "AI活用",
+      "example": "MCP で動画の要約を AI に任せる"
+    }
+  ],
+  "target_users": "動画素材を手元で管理し、AI アシスタントと連携させたい人。",
+  "cautions": [
+    "ダウンロードは権利のあるコンテンツのみ、サイトの規約と法令を守る（README にも明記。DRM は非対応）",
+    "Windows 版インストーラは未署名で、SmartScreen の警告を回避して実行する必要がある",
+    "MCP を有効にすると AI がダウンロードやファイル操作を行えるため、許可範囲を絞る"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "作成から約4日で約1,160スターに増えている",
+      "Releases のインストーラを実行する形式で、Windows 版は未署名と README に明記",
+      "オーナー名が英字＋数字（sol1560）で使い捨てアカウントにも見える。なおソースコードと詳細な README はある"
+    ]
+  },
+  "analyzed_at": "2026-11-30"
+}
