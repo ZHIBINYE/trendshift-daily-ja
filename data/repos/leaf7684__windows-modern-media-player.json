@@ -1,0 +1,50 @@
+{
+  "full_name": "leaf7684/windows-modern-media-player",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "VLCベースのWindowsメディアプレーヤー",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "VLCの再生エンジンを使った、Windows 10/11向けの無料オープンソースのメディアプレーヤーだとされるリポジトリ。READMEはReleasesのZIP内のexeを実行するよう案内している。",
+  "features": [
+    "（READMEの記載）VLCベースの動画・音声再生",
+    "（READMEの記載）ピクチャインピクチャ",
+    "（READMEの記載）Chromecast対応",
+    "（READMEの記載）字幕対応"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [
+    "（high 判定のため記載を省略）"
+  ],
+  "domains": [
+    {
+      "area": "セキュリティ調査",
+      "example": "偽装配布リポジトリの典型例の分析"
+    },
+    {
+      "area": "メディア再生の学習",
+      "example": "正規のVLCの入手と比較"
+    },
+    {
+      "area": "注意喚起",
+      "example": "社内での偽ソフト対策の周知"
+    }
+  ],
+  "target_users": "メディアプレーヤーの実装に関心がある人（このリポジトリの実行は推奨しない）。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "動画再生が必要な場合は、VLCなどを公式サイトから入手すること"
+  ],
+  "license": "MIT（READMEのバッジ）",
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "作成から約4日で1日に約480スター増加している",
+      "READMEがReleasesのZIP内exeをダウンロードして実行する形式を案内している",
+      "オーナー名が短い使い捨て風の名前に見える（leaf7684）",
+      "「Free」「open-source」等の文言の羅列が多い",
+      "同日ランキングのwaifu2x-image-upscaler-windowsとREADMEの構成・手順が酷似している"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "full_name": "QuixiAI/nvdriver",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "Rust製のNVIDIA GPUカーネルドライバ",
+  "category": "インフラ・DevOps",
+  "summary_ja": "NVIDIA純正ドライバの代替を目指す、clean-room方式の#![no_std] Rust製Linuxカーネルドライバ。未改変のCUDAやPyTorch等がそのまま動くとし、P2Pやベンダー制限の解除を謳う。",
+  "features": [
+    "未改変のCUDA・cuDNN・NCCL・nvidia-smi等との互換",
+    "PCIe/BAR1 P2P、Resizable BAR、GPUDirect RDMAの有効化",
+    "Tesla V100のHBM2クロック引き上げ（1107MHz）とライブ監視",
+    "Maxwell〜Blackwell世代まで対応を謳う",
+    "Secure Boot用MOK署名つきインストーラ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Rustツールチェーン（x86_64-unknown-none）と既存のNVIDIAユーザ空間ライブラリを用意",
+      "validate_all.sh でビルドと検証を実行",
+      "install.sh でインストール（または /etc/modprobe.d で設定）",
+      "モジュールパラメータで機能を調整"
+    ],
+    "code": "sh tools/validate_all.sh\n./install.sh"
+  },
+  "effects": [
+    "マルチGPU間のP2P通信を制限なしで使える可能性",
+    "V100のメモリ帯域を引き上げられるとされる",
+    "非rootでのプロファイリングが可能になる",
+    "ドライバ内部を学ぶ素材になる"
+  ],
+  "domains": [
+    {
+      "area": "機械学習基盤",
+      "example": "古いデータセンターGPUの性能引き出し"
+    },
+    {
+      "area": "HPC",
+      "example": "GPUDirect RDMAを使った高速通信"
+    },
+    {
+      "area": "OS・ドライバ開発",
+      "example": "Rustによるカーネルドライバの実装研究"
+    },
+    {
+      "area": "GPUハードウェア研究",
+      "example": "電力・クロック制御の検証"
+    }
+  ],
+  "target_users": "Linuxカーネルとデータセンター向けGPUに詳しく、自己責任で検証できる上級者。",
+  "cautions": [
+    "カーネルドライバのためクラッシュ・データ損失・ハードウェア損傷のリスクがあり、本番環境での使用は避ける",
+    "クロックや電圧の変更は保証対象外になり得る",
+    "NVIDIAのライセンス制限の解除をうたうため、利用規約・ライセンス面の確認が必要",
+    "作成から日が浅く成熟度は不明"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約4日で1日に約1,360スター増加している",
+      "ベンダーのライセンス制限・認証（vGPU等）の回避を目的として明記している"
+    ]
+  }
+}

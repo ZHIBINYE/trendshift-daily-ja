@@ -1,0 +1,58 @@
+{
+  "full_name": "biolend83/tubehaus",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "Googleアカウント不要のYouTubeクライアント",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "YouTubeそっくりの画面で、Googleに追跡されずに視聴できるセルフホスト型クライアント。Docker composeのWeb版と、Android・Windows・macOS・Linux・iOS/iPad向けアプリがある。",
+  "features": [
+    "YouTubeと同じホーム・プレーヤー・ショートカット",
+    "Googleアカウント不要",
+    "TV向けのリモコン操作",
+    "動画のダウンロード（個人視聴用）",
+    "docker composeの1コマンド構成"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Docker対応のLinuxサーバーを用意（amd64/arm64）",
+      "リポジトリを取得し .env にドメインを設定",
+      "docker compose pullで準備",
+      "docker compose up -dで起動"
+    ],
+    "code": "git clone https://github.com/biolend83/tubehaus && cd tubehaus\ncp .env.example .env        # set your domain\ndocker compose pull\ndocker compose up -d"
+  },
+  "effects": [
+    "家族全員がYouTube体験のままプライバシーを守れる",
+    "TVやiPadでも同じ体験を得られる",
+    "自宅サーバーで運用できる"
+  ],
+  "domains": [
+    {
+      "area": "家庭",
+      "example": "TV・タブレットでの広告抑制・視聴"
+    },
+    {
+      "area": "自宅サーバー運用",
+      "example": "Dockerでのセルフホスト"
+    },
+    {
+      "area": "教育",
+      "example": "学校内での視聴環境の管理"
+    },
+    {
+      "area": "プライバシー重視の個人",
+      "example": "追跡を避けた視聴"
+    }
+  ],
+  "target_users": "YouTubeを使いつつ、Googleへの情報提供を避けたいセルフホスト好きの人。",
+  "cautions": [
+    "YouTubeやGoogleとは無関係の非公式ソフトで、利用規約に触れる可能性がある",
+    "ダウンロードした動画の著作権は権利者に属し、個人視聴に限られる",
+    "ライセンスはAGPL-3.0",
+    "サーバー運用の費用と保守が必要"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

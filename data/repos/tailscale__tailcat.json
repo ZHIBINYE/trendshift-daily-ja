@@ -1,0 +1,58 @@
+{
+  "full_name": "tailscale/tailcat",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "Tailscaleのデータ面だけを使うnetcat",
+  "category": "開発ツール",
+  "summary_ja": "Tailscaleのオープンソース部品を組み合わせた、netcat風のCLI/Goライブラリ。コントロールプレーンを使わず、WireGuardで暗号化された2台間の直接接続を作る。",
+  "features": [
+    "Tailscaleアカウント・root権限が不要",
+    "WireGuardによるエンドツーエンド暗号化",
+    "DERP経由で接続し、可能なら直接P2Pに移行",
+    "TCPポート/UNIXソケットの転送",
+    "WebAssembly版のブラウザデモ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "片側でtailcatを起動しアドレスを取得",
+      "もう片側にそのアドレスを渡して接続",
+      "標準入出力でデータを送受信",
+      "ポート転送はserveサブコマンドを使う"
+    ],
+    "code": "tailcat\necho hello | tailcat tcXXXXXXXXX"
+  },
+  "effects": [
+    "NATの内側同士でも設定なしでデータを送れる",
+    "アカウント登録なしで安全な通信ができる",
+    "ファイルやテキストの転送が手軽になる",
+    "Goライブラリとして組み込める"
+  ],
+  "domains": [
+    {
+      "area": "開発者",
+      "example": "一時的なポート転送やファイル受け渡し"
+    },
+    {
+      "area": "運用・SRE",
+      "example": "VPNなしの緊急的な接続"
+    },
+    {
+      "area": "ネットワーク研究",
+      "example": "NAT越えの仕組みの学習"
+    },
+    {
+      "area": "リモート作業",
+      "example": "開発サーバーへのアドホック接続"
+    }
+  ],
+  "target_users": "手軽で安全な2点間通信が欲しいエンジニア。",
+  "cautions": [
+    "既定のDERPリレーはレート制限があり、自前で立てることもできる",
+    "アドレスは別経路（out-of-band）で共有する必要がある",
+    "ライセンスはREADMEから確認できない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "full_name": "embire2/openwebpbx",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "オープンソースのマルチテナントPBX",
+  "category": "インフラ・DevOps",
+  "summary_ja": "FreeSWITCHを使った無料のビジネス電話システム（PBX）。Windows 11風の管理画面、Androidアプリ、3CXからの移行を備え、テナントごとに人・番号・ルールを分けて管理できる。",
+  "features": [
+    "FreeSWITCHによる通話",
+    "Windows 11風のデスクトップ型管理画面",
+    "マルチテナント管理",
+    "Androidネイティブアプリ",
+    "3CXからの移行ロードマップ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Debian 13（amd64）用のサーバーアーカイブをReleasesから入手",
+      "チェックサムを確認",
+      "インストールガイドに従いセットアップ",
+      "対応するAndroidアプリを導入し接続"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "PBXのライセンス費用を抑えられる",
+    "サーバーとデータを自社で管理できる",
+    "複数の事業者・拠点で1台を共有できる"
+  ],
+  "domains": [
+    {
+      "area": "中小企業",
+      "example": "自社内線・代表番号の運用"
+    },
+    {
+      "area": "通信事業者",
+      "example": "テナント別の電話サービス提供"
+    },
+    {
+      "area": "IT管理",
+      "example": "3CX等からの移行検討"
+    },
+    {
+      "area": "自宅ラボ",
+      "example": "SIP/VoIPの学習環境"
+    }
+  ],
+  "target_users": "自前で電話システムを運用でき、費用を抑えたいIT管理者や通信事業者。",
+  "cautions": [
+    "通信事業者・回線の費用は別途かかる",
+    "Android版はホスト環境（openwebpbx.comのテナントアドレス）が前提で、Google Playは公開準備中と記載",
+    "Windows版は開発中",
+    "作成から日が浅いため成熟度は不明"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "ほぼ全スター（838中834）が直近1日で増加している",
+      "Google Play外のAPKをReleasesから入手する形式"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "Windows向けwaifu2x画像拡大ツール",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Vulkan GPUとncnnで画像を拡大・ノイズ除去するWindows向けアプリだとされるリポジトリ。READMEはReleasesのZIP内のexeを実行するよう案内している。",
+  "features": [
+    "（READMEの記載）AI超解像と高画質ノイズ除去",
+    "（READMEの記載）2倍・4倍等の拡大",
+    "（READMEの記載）一括処理",
+    "（READMEの記載）Intel/AMD/NVIDIAのVulkan GPU対応"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [
+    "（high 判定のため記載を省略）"
+  ],
+  "domains": [
+    {
+      "area": "セキュリティ調査",
+      "example": "偽装配布リポジトリの典型例の分析"
+    },
+    {
+      "area": "画像処理の学習",
+      "example": "正規のwaifu2x-ncnn-vulkanとの比較"
+    },
+    {
+      "area": "注意喚起",
+      "example": "社内での偽ソフト対策の周知"
+    }
+  ],
+  "target_users": "画像拡大の技術に関心がある人（このリポジトリの実行は推奨しない）。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "画像拡大ツールなのに動画再生用のlibvlc.dllを同梱するよう案内しており、内容が不自然",
+    "画像拡大には正規のオープンソース実装（waifu2x-ncnn-vulkan等）を公式配布元から入手すること"
+  ],
+  "license": "MIT（READMEのバッジ）",
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "作成から約4日で1日に約490スター増加している",
+      "READMEがReleasesのZIP内exeをダウンロードして実行する形式を案内している",
+      "オーナー名がランダムな語と接尾辞のように見える（Red2076-arch）",
+      "「Free」「AI」等のキーワードの羅列が多い",
+      "同日ランキングのwindows-modern-media-playerとREADMEの構成・手順（libvlc.dllと同梱）が酷似している"
+    ]
+  }
+}

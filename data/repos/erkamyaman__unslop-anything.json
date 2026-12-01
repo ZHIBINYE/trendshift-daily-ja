@@ -1,0 +1,58 @@
+{
+  "full_name": "erkamyaman/unslop-anything",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "AI臭いUIを検出して直すエージェントスキル",
+  "category": "AI開発ツール",
+  "summary_ja": "モバイル/Webアプリやサイトの「AIが作ったっぽい」UI・UXを見つけて修正案を出すエージェント用スキル。500万件超のアプリレビューの分析に基づく33の検出ルールを持つ。依存なしのnpmパッケージ。",
+  "features": [
+    "33個の検出ルールによる静的解析",
+    "Claude Code・Codex・Cursor・OpenCode・Gemini CLI・Copilotに対応",
+    "モバイル/Web/サイトごとの観点",
+    "修正前後のレポートとdiffの提示",
+    "依存ゼロ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "プロジェクトでnpxコマンドを実行してスキルを導入",
+      "エージェントを起動",
+      "スラッシュコマンドでアプリのレビューを依頼",
+      "検出結果と修正案を確認して反映"
+    ],
+    "code": "npx unslop-anything\n/unslop-anything review my app"
+  },
+  "effects": [
+    "紫グラデーション等の「AIっぽさ」を減らせる",
+    "UIの操作性の見落としを検出できる",
+    "レビュー作業の時間を短縮できる",
+    "改善前後を比較できる"
+  ],
+  "domains": [
+    {
+      "area": "プロダクト開発",
+      "example": "AI生成UIの仕上げレビュー"
+    },
+    {
+      "area": "フリーランス・受託",
+      "example": "納品前のUI品質チェック"
+    },
+    {
+      "area": "スタートアップ",
+      "example": "MVPの見た目の差別化"
+    },
+    {
+      "area": "デザイン",
+      "example": "UIレビューの観点出し"
+    }
+  ],
+  "target_users": "AIでUIを作っており、仕上がりの質を上げたい個人開発者・チーム。",
+  "cautions": [
+    "エージェントがコードを変更するため、差分を必ず確認する",
+    "検出ルールは経験則で、すべてを網羅するわけではない",
+    "利用するAIエージェントのAPI料金が別途かかる場合がある"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

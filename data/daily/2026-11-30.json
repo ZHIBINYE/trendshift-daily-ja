@@ -1,0 +1,502 @@
+{
+  "date": "2026-11-30",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "readmet3xt-lab/foxhound",
+      "slug": "readmet3xt-lab__foxhound",
+      "github_url": "https://github.com/readmet3xt-lab/foxhound",
+      "trendshift_url": "https://trendshift.io/repositories/382464",
+      "language": "Rust",
+      "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+      "stars": 1630,
+      "forks": 149,
+      "stars_gained": 1422,
+      "forks_gained": 86,
+      "score": 11553,
+      "created_at": "2026-11-26T21:26:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "slug": "gary23w__f-ck_data_brokers",
+      "github_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshift_url": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "description": "",
+      "stars": 3277,
+      "forks": 316,
+      "stars_gained": 1367,
+      "forks_gained": 100,
+      "score": 11136,
+      "created_at": "2026-11-26T17:53:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "QuixiAI/nvdriver",
+      "slug": "QuixiAI__nvdriver",
+      "github_url": "https://github.com/QuixiAI/nvdriver",
+      "trendshift_url": "https://trendshift.io/repositories/382827",
+      "language": "Rust",
+      "description": "",
+      "stars": 1508,
+      "forks": 54,
+      "stars_gained": 1361,
+      "forks_gained": 32,
+      "score": 10952,
+      "created_at": "2026-11-27T20:42:34Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "Xanerix/guoapp",
+      "slug": "Xanerix__guoapp",
+      "github_url": "https://github.com/Xanerix/guoapp",
+      "trendshift_url": "https://trendshift.io/repositories/298317",
+      "language": "Dart",
+      "description": "Flutter 多端独立影视应用",
+      "stars": 3434,
+      "forks": 448,
+      "stars_gained": 962,
+      "forks_gained": 67,
+      "score": 7836,
+      "created_at": "2026-10-02T11:23:34Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "Nwflower/Reims-Go",
+      "slug": "Nwflower__Reims-Go",
+      "github_url": "https://github.com/Nwflower/Reims-Go",
+      "trendshift_url": "https://trendshift.io/repositories/385884",
+      "language": "Go",
+      "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
+      "stars": 1018,
+      "forks": 90,
+      "stars_gained": 834,
+      "forks_gained": 69,
+      "score": 6814,
+      "created_at": "2026-11-28T10:38:22Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "CloakHQ/CloakBrowser",
+      "slug": "CloakHQ__CloakBrowser",
+      "github_url": "https://github.com/CloakHQ/CloakBrowser",
+      "trendshift_url": "https://trendshift.io/repositories/23163",
+      "language": "Python",
+      "description": "Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.",
+      "stars": 34848,
+      "forks": 3287,
+      "stars_gained": 826,
+      "forks_gained": 35,
+      "score": 6678,
+      "created_at": "2026-02-22T08:09:57Z",
+      "tags": [
+        "Browser automation"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "huaotem-bot/GeZi-downloader",
+      "slug": "huaotem-bot__GeZi-downloader",
+      "github_url": "https://github.com/huaotem-bot/GeZi-downloader",
+      "trendshift_url": "https://trendshift.io/repositories/283094",
+      "language": "C#",
+      "description": "鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。",
+      "stars": 3083,
+      "forks": 373,
+      "stars_gained": 805,
+      "forks_gained": 115,
+      "score": 6670,
+      "created_at": "2026-10-04T07:16:03Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 147194,
+      "forks": 10330,
+      "stars_gained": 2201,
+      "forks_gained": 31,
+      "score": 5807,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "melnkakis/openchaos",
+      "slug": "melnkakis__openchaos",
+      "github_url": "https://github.com/melnkakis/openchaos",
+      "trendshift_url": "https://trendshift.io/repositories/17653",
+      "language": "JavaScript",
+      "description": "The repo where the internet decides what gets merged.",
+      "stars": 948,
+      "forks": 76,
+      "stars_gained": 946,
+      "forks_gained": 0,
+      "score": 5676,
+      "created_at": "2026-01-05T23:12:59Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "erkamyaman/unslop-anything",
+      "slug": "erkamyaman__unslop-anything",
+      "github_url": "https://github.com/erkamyaman/unslop-anything",
+      "trendshift_url": "https://trendshift.io/repositories/359256",
+      "language": "JavaScript",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "stars": 1226,
+      "forks": 88,
+      "stars_gained": 702,
+      "forks_gained": 13,
+      "score": 5643,
+      "created_at": "2026-11-09T19:42:33Z",
+      "tags": [
+        "AI skills",
+        "Static analysis"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 2358,
+      "forks": 106,
+      "stars_gained": 667,
+      "forks_gained": 22,
+      "score": 5383,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "embire2/openwebpbx",
+      "slug": "embire2__openwebpbx",
+      "github_url": "https://github.com/embire2/openwebpbx",
+      "trendshift_url": "https://trendshift.io/repositories/313708",
+      "language": "PHP",
+      "description": "A free, open-source, multi-tenant business phone system with FreeSWITCH calling, desktop-style administration, a native Android app and 3CX migration tools.",
+      "stars": 838,
+      "forks": 1,
+      "stars_gained": 834,
+      "forks_gained": 0,
+      "score": 5004,
+      "created_at": "2026-10-05T16:31:42Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "slug": "trustno1-coder__VIctory-NVIDIA",
+      "github_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "trendshift_url": "https://trendshift.io/repositories/380324",
+      "language": "Rust",
+      "description": "VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files.",
+      "stars": 10789,
+      "forks": 3178,
+      "stars_gained": 1511,
+      "forks_gained": 278,
+      "score": 4891,
+      "created_at": "2026-11-25T23:35:29Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "Dpro-at/Girru",
+      "slug": "Dpro-at__Girru",
+      "github_url": "https://github.com/Dpro-at/Girru",
+      "trendshift_url": "https://trendshift.io/repositories/314367",
+      "language": "TypeScript",
+      "description": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+      "stars": 685,
+      "forks": 52,
+      "stars_gained": 587,
+      "forks_gained": 0,
+      "score": 4702,
+      "created_at": "2025-05-30T09:49:47Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": []
+    },
+    {
+      "rank": 15,
+      "full_name": "Reukix/Reloc",
+      "slug": "Reukix__Reloc",
+      "github_url": "https://github.com/Reukix/Reloc",
+      "trendshift_url": "https://trendshift.io/repositories/379705",
+      "language": "Swift",
+      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "stars": 4000,
+      "forks": 999,
+      "stars_gained": 750,
+      "forks_gained": 300,
+      "score": 4538,
+      "created_at": "2026-11-25T17:29:48Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "lefttosolve2/open-math-agents",
+      "slug": "lefttosolve2__open-math-agents",
+      "github_url": "https://github.com/lefttosolve2/open-math-agents",
+      "trendshift_url": "https://trendshift.io/repositories/382499",
+      "language": "Lean",
+      "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+      "stars": 236,
+      "forks": 3314,
+      "stars_gained": 50,
+      "forks_gained": 556,
+      "score": 4373,
+      "created_at": "2026-11-25T15:20:46Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "nihui/h3-ncnn-vulkan",
+      "slug": "nihui__h3-ncnn-vulkan",
+      "github_url": "https://github.com/nihui/h3-ncnn-vulkan",
+      "trendshift_url": "https://trendshift.io/repositories/382339",
+      "language": "C++",
+      "description": "ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references",
+      "stars": 788,
+      "forks": 77,
+      "stars_gained": 507,
+      "forks_gained": 35,
+      "score": 4126,
+      "created_at": "2026-11-19T07:55:11Z",
+      "tags": [
+        "AI video generation"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "slug": "Red2076-arch__waifu2x-image-upscaler-windows",
+      "github_url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "trendshift_url": "https://trendshift.io/repositories/384062",
+      "language": "C++",
+      "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "stars": 1554,
+      "forks": 1,
+      "stars_gained": 488,
+      "forks_gained": 1,
+      "score": 3906,
+      "created_at": "2026-11-27T15:17:56Z",
+      "tags": [
+        "Image editing"
+      ],
+      "social": []
+    },
+    {
+      "rank": 19,
+      "full_name": "biolend83/tubehaus",
+      "slug": "biolend83__tubehaus",
+      "github_url": "https://github.com/biolend83/tubehaus",
+      "trendshift_url": "https://trendshift.io/repositories/316405",
+      "language": "JavaScript",
+      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "stars": 1458,
+      "forks": 85,
+      "stars_gained": 478,
+      "forks_gained": 17,
+      "score": 3864,
+      "created_at": "2026-10-18T10:02:50Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "leaf7684/windows-modern-media-player",
+      "slug": "leaf7684__windows-modern-media-player",
+      "github_url": "https://github.com/leaf7684/windows-modern-media-player",
+      "trendshift_url": "https://trendshift.io/repositories/384026",
+      "language": "C#",
+      "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+      "stars": 1583,
+      "forks": 0,
+      "stars_gained": 478,
+      "forks_gained": 0,
+      "score": 3824,
+      "created_at": "2026-11-27T15:34:01Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 21,
+      "full_name": "clipy-recorder/clipy",
+      "slug": "clipy-recorder__clipy",
+      "github_url": "https://github.com/clipy-recorder/clipy",
+      "trendshift_url": "https://trendshift.io/repositories/381120",
+      "language": "Rust",
+      "description": "The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+      "stars": 1710,
+      "forks": 4204,
+      "stars_gained": 440,
+      "forks_gained": 374,
+      "score": 3811,
+      "created_at": "2026-11-22T16:08:49Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "gokayfem/glsl-studies",
+      "slug": "gokayfem__glsl-studies",
+      "github_url": "https://github.com/gokayfem/glsl-studies",
+      "trendshift_url": "https://trendshift.io/repositories/385552",
+      "language": "GLSL",
+      "description": "",
+      "stars": 930,
+      "forks": 87,
+      "stars_gained": 452,
+      "forks_gained": 48,
+      "score": 3712,
+      "created_at": "2026-11-27T09:15:43Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "tailscale/tailcat",
+      "slug": "tailscale__tailcat",
+      "github_url": "https://github.com/tailscale/tailcat",
+      "trendshift_url": "https://trendshift.io/repositories/188818",
+      "language": "Go",
+      "description": "like netcat, but over Tailscale's data plane, without Tailscale's control plane",
+      "stars": 10942,
+      "forks": 523,
+      "stars_gained": 463,
+      "forks_gained": 4,
+      "score": 3712,
+      "created_at": "2024-10-29T17:21:12Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "DietrichGebert/ponytail",
+      "slug": "DietrichGebert__ponytail",
+      "github_url": "https://github.com/DietrichGebert/ponytail",
+      "trendshift_url": "https://trendshift.io/repositories/50668",
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 202235,
+      "forks": 12226,
+      "stars_gained": 812,
+      "forks_gained": 13,
+      "score": 3658,
+      "created_at": "2026-06-12T00:52:37Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "xuchonglang/investing-for-beginners",
+      "slug": "xuchonglang__investing-for-beginners",
+      "github_url": "https://github.com/xuchonglang/investing-for-beginners",
+      "trendshift_url": "https://trendshift.io/repositories/84086",
+      "language": "",
+      "description": "美股、期权与加密货币知识框架",
+      "stars": 5624,
+      "forks": 375,
+      "stars_gained": 452,
+      "forks_gained": 12,
+      "score": 3640,
+      "created_at": "2026-07-03T03:56:00Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    }
+  ]
+}

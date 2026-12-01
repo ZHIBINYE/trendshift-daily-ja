@@ -1,0 +1,57 @@
+{
+  "full_name": "nihui/h3-ncnn-vulkan",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "ncnnによるMiniMax-H3動画・音声生成",
+  "category": "AI開発ツール",
+  "summary_ja": "MiniMax-H3（テキスト等から動画とステレオ音声を生成するモデル）を、ncnnとVulkanで動かす実装。CUDA・PyTorch・Pythonなしで動く単体実行ファイルとして提供される。",
+  "features": [
+    "Vulkan GPU加速、CUDA不要",
+    "テキスト/最初・最後のフレーム/参照からの動画生成",
+    "ステレオ音声生成",
+    "LoRAアダプタとroughモード",
+    "WebM/Matroska出力"
+  ],
+  "how_to_use": {
+    "steps": [
+      "ReleasesからOS別ZIPを入手",
+      "モデルファイルをmodelsディレクトリに配置",
+      "PATHを通す",
+      "プロンプトを指定して実行"
+    ],
+    "code": "h3-ncnn-vulkan -p \"A red ceramic teapot slowly rotates on a pale oak table in daylight.\" \\\n    -s 384,256 -f 56 -o teapot.webm"
+  },
+  "effects": [
+    "NVIDIA以外のGPUでも動画生成を試せる",
+    "Python環境の構築が不要",
+    "stable-diffusion.cppより速いとREADMEで比較している"
+  ],
+  "domains": [
+    {
+      "area": "映像制作",
+      "example": "短いクリップの試作"
+    },
+    {
+      "area": "広告・SNS",
+      "example": "素材動画の生成"
+    },
+    {
+      "area": "研究",
+      "example": "推論の最適化の比較"
+    },
+    {
+      "area": "ゲーム開発",
+      "example": "演出素材の試作"
+    }
+  ],
+  "target_users": "手元のGPUで動画生成モデルを動かしたい開発者・クリエイター。",
+  "cautions": [
+    "モデルの重みはMiniMax H3 Community Licenseに従う",
+    "大量のメモリ（例: 14GiB予算）やGPUを要する",
+    "開発中で機能・最適化が進行中と記載"
+  ],
+  "license": "Apache-2.0（モデルは別ライセンス）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

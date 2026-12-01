@@ -1,0 +1,57 @@
+{
+  "full_name": "melnkakis/openchaos",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "投票でPRがマージされる自己進化サイト",
+  "category": "その他",
+  "summary_ja": "毎週、コミュニティがPRに👍/👎で投票し、最多票のPRをマージして公開サイトを更新していく実験的プロジェクト。「サイト＝リポジトリ」という考え方。",
+  "features": [
+    "PRへのリアクションによる投票",
+    "毎週土曜19:00 UTCに最多票PRを自動マージ",
+    "PR本文のHTMLコメントでアピール文を付与",
+    "Vercelによる自動デプロイ",
+    "韻を踏む2語がタイトルに必要などの独自ルール"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリをフォークしてPRを作る",
+      "必要ならPR本文に chaos-pitch コメントを書く",
+      "コミュニティの👍/👎を集める",
+      "最多票（純増10票以上）でCIが通ればマージされる"
+    ],
+    "code": "npm install\nnpm run dev"
+  },
+  "effects": [
+    "OSS運営の合意形成を遊びとして体験できる",
+    "参加者全員がサイトの内容に介入できる",
+    "Next.js+GitHub APIの実装例を学べる"
+  ],
+  "domains": [
+    {
+      "area": "OSSコミュニティ",
+      "example": "投票型のガバナンス実験"
+    },
+    {
+      "area": "教育",
+      "example": "Gitの共同作業の練習"
+    },
+    {
+      "area": "Web開発",
+      "example": "GitHub APIとNext.jsの連携例"
+    },
+    {
+      "area": "ゲーム的コンテンツ",
+      "example": "参加型の運営ネタ"
+    }
+  ],
+  "target_users": "OSSのガバナンスを遊び感覚で体験したい人やPRの練習をしたい人。",
+  "cautions": [
+    "誰でも変更を提案でき、悪意あるPRもあり得る（READMEでは明らかな悪意のあるものは却下と記載）",
+    "ルール自体が投票で変わり得るため、内容が不安定",
+    "ライセンスはREADMEから確認できない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

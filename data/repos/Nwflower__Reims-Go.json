@@ -1,0 +1,62 @@
+{
+  "full_name": "Nwflower/Reims-Go",
+  "analyzed_at": "2026-12-01",
+  "title_ja": "WindowsでGPU加速つきmacOS仮想マシン",
+  "category": "インフラ・DevOps",
+  "summary_ja": "x86 Windows上で、GPU加速つきのmacOS（Tahoe）仮想マシンを動かすデスクトップアプリ。macOSのMetal描画をVulkan経由でWindowsの独立GPUに渡す。runtimeの導入からVM作成までを1つの画面で行う。README は中国語。",
+  "features": [
+    "Metal→Vulkan変換によるGPU加速",
+    "ランタイムのワンクリック導入（プロキシ・ローカルZIP対応）",
+    "Appleから直接インストーラをダウンロードし、復旧モードで自動入力",
+    "クリップボード・共有フォルダ・日本語等の入力の連携",
+    "アップグレード前の復元ポイント"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releasesからexeを入手（READMEの導線）",
+      "初期化で保存先を選び、環境チェック・ランタイム導入",
+      "「+」から新規VMを作成し、CPU・メモリ・ディスクを設定",
+      "VMを起動し復旧ターミナルでインストールコマンドを自動入力",
+      "デスクトップ到達後、Guest Toolsを導入"
+    ],
+    "code": "reims-go doctor | Out-Host\nreims-go runtime fetch | Out-Host\nreims-go installer download tahoe | Out-Host\nreims-go vm create macos-tahoe | Out-Host\nreims-go vm start macos-tahoe | Out-Host"
+  },
+  "effects": [
+    "Macが無くてもmacOSアプリの動作確認がしやすくなる",
+    "GPU加速でVMの描画が軽くなる",
+    "コマンド入力なしでVMを構築できる"
+  ],
+  "domains": [
+    {
+      "area": "アプリ開発",
+      "example": "macOS向けアプリのテスト環境"
+    },
+    {
+      "area": "CI・検証",
+      "example": "macOSでの動作確認の自動化候補"
+    },
+    {
+      "area": "教育",
+      "example": "macOSの操作・設定の学習"
+    },
+    {
+      "area": "仮想化研究",
+      "example": "QEMU+GPU仮想化の技術調査"
+    }
+  ],
+  "target_users": "Windows上でmacOSを試したい開発者・検証担当。",
+  "cautions": [
+    "AppleのEULAは、Apple製ハード以外でのmacOS実行を認めていないため、利用はライセンス上の確認が必要",
+    "READMEは早期段階と明記しており、成熟度は低い",
+    "Releasesのexeを導入する形式のため、公式配布元か確認する",
+    "仮想化機能の有効化とWindows再起動が必要"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約3日で1日に約830スター増加している",
+      "配布がReleasesのexe形式"
+    ]
+  }
+}
