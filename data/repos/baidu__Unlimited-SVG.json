@@ -1,0 +1,62 @@
+{
+  "full_name": "baidu/Unlimited-SVG",
+  "title_ja": "画像を編集可能なSVGに描き直すモデル",
+  "category": "AI開発ツール",
+  "summary_ja": "画像を構造化された編集可能な SVG として再描画するマルチモーダルモデル（Baidu 公開）。DeepSeek-OCR を基盤とし、2048×2048 の画像を 1024 個の視覚トークンに圧縮、MoE で有効パラメータ約 0.5B に抑えて 1 万トークン超の SVG 生成を高速に行うとされる。",
+  "features": [
+    "DeepEncoder による画像圧縮（2048×2048 → 1024 トークン）",
+    "MoE 構成で有効パラメータ約 0.5B",
+    "Transformers と vLLM の両方の推論例を提供",
+    "図表・CAD は低温度、写真は高温度など画像種別ごとのサンプリング指針",
+    "Hugging Face・ModelScope でモデル公開、HF Spaces にデモあり"
+  ],
+  "how_to_use": {
+    "steps": [
+      "x86-64 Linux、uv、対応 NVIDIA ドライバ、BF16 対応 GPU を用意",
+      "uv で仮想環境を作り README 記載の依存パッケージを導入",
+      "推論スクリプト（infer_hf.py）を保存し、入力画像のパスを引数に実行",
+      "vLLM で serve して API 経由で利用することも可能"
+    ],
+    "code": "uv venv .venv-svg-hf --python 3.12\nuv pip install --python .venv-svg-hf/bin/python \\\n  torch==2.6.0 torchvision==0.21.0 transformers==4.46.3 tokenizers==0.20.3 \\\n  safetensors==0.8.0 pillow==13.0.0 einops==0.8.2 addict==2.4.0 \\\n  easydict==1.14 accelerate==1.16.0 requests==2.34.2 \\\n  huggingface_hub==0.36.0"
+  },
+  "effects": [
+    "ロゴ・図表・イラストのベクター化作業を自動化",
+    "ラスター画像を後から編集しやすい SVG に変換",
+    "小型モデルのためローカル運用でき、外部 API への依存を減らせる",
+    "長大な SVG でも実用的な速度で生成できるとされる"
+  ],
+  "domains": [
+    {
+      "area": "デザイン・制作",
+      "example": "ロゴやアイコンのラスター画像をベクターへ変換"
+    },
+    {
+      "area": "製造・設計",
+      "example": "CAD 風の図面画像を編集可能な図形に変換"
+    },
+    {
+      "area": "ドキュメント作成",
+      "example": "スクリーンショットの図表を SVG 化して資料に再利用"
+    },
+    {
+      "area": "Web 開発",
+      "example": "画像アセットを軽量な SVG に置き換え"
+    },
+    {
+      "area": "研究・学術",
+      "example": "画像から構造化グラフィックスを生成する研究の基盤"
+    }
+  ],
+  "target_users": "画像のベクター化を自動化したい、または画像→SVG 生成モデルを研究・利用したい開発者・研究者。",
+  "cautions": [
+    "BF16 対応の GPU と x86-64 Linux が必要",
+    "trust_remote_code=True でモデル付属のコードを実行するため、取得元を確認すること",
+    "README にライセンス表記が見当たらないため、Hugging Face のモデルカード等で確認すること"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-01"
+}

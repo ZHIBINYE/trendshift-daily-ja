@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-01",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "QuixiAI/nvdriver",
+      "slug": "QuixiAI__nvdriver",
+      "github_url": "https://github.com/QuixiAI/nvdriver",
+      "trendshift_url": "https://trendshift.io/repositories/382827",
+      "language": "Rust",
+      "description": "",
+      "stars": 3958,
+      "forks": 262,
+      "stars_gained": 2405,
+      "forks_gained": 120,
+      "score": 19490,
+      "created_at": "2026-11-27T20:42:34Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "readmet3xt-lab/foxhound",
+      "slug": "readmet3xt-lab__foxhound",
+      "github_url": "https://github.com/readmet3xt-lab/foxhound",
+      "trendshift_url": "https://trendshift.io/repositories/382464",
+      "language": "Rust",
+      "description": "VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+      "stars": 2746,
+      "forks": 332,
+      "stars_gained": 1080,
+      "forks_gained": 91,
+      "score": 7645,
+      "created_at": "2026-11-26T21:26:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "baidu/Unlimited-SVG",
+      "slug": "baidu__Unlimited-SVG",
+      "github_url": "https://github.com/baidu/Unlimited-SVG",
+      "trendshift_url": "https://trendshift.io/repositories/390540",
+      "language": "Python",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "stars": 1212,
+      "forks": 0,
+      "stars_gained": 1217,
+      "forks_gained": 0,
+      "score": 7302,
+      "created_at": "2026-11-25T03:33:15Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "Alishahryar1/free-claude-code",
+      "slug": "Alishahryar1__free-claude-code",
+      "github_url": "https://github.com/Alishahryar1/free-claude-code",
+      "trendshift_url": "https://trendshift.io/repositories/22971",
+      "language": "Python",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": 75712,
+      "forks": 12681,
+      "stars_gained": 876,
+      "forks_gained": 19,
+      "score": 7046,
+      "created_at": "2026-01-28T19:02:30Z",
+      "tags": [
+        "AI coding assistant",
+        "LLM gateway"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "janestreet/agent_skills",
+      "slug": "janestreet__agent_skills",
+      "github_url": "https://github.com/janestreet/agent_skills",
+      "trendshift_url": "https://trendshift.io/repositories/340099",
+      "language": "",
+      "description": "Agent skills",
+      "stars": 13724,
+      "forks": 910,
+      "stars_gained": 1028,
+      "forks_gained": 35,
+      "score": 6424,
+      "created_at": "2026-11-03T16:50:21Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "biolend83/tubehaus",
+      "slug": "biolend83__tubehaus",
+      "github_url": "https://github.com/biolend83/tubehaus",
+      "trendshift_url": "https://trendshift.io/repositories/316405",
+      "language": "JavaScript",
+      "description": "A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+      "stars": 2194,
+      "forks": 116,
+      "stars_gained": 731,
+      "forks_gained": 27,
+      "score": 5906,
+      "created_at": "2026-10-18T10:02:50Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "Xanerix/guoapp",
+      "slug": "Xanerix__guoapp",
+      "github_url": "https://github.com/Xanerix/guoapp",
+      "trendshift_url": "https://trendshift.io/repositories/298317",
+      "language": "Dart",
+      "description": "Flutter 多端独立影视应用",
+      "stars": 4095,
+      "forks": 550,
+      "stars_gained": 649,
+      "forks_gained": 74,
+      "score": 5341,
+      "created_at": "2026-10-02T11:23:34Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "lobomfz/VIctory-xmem",
+      "slug": "lobomfz__VIctory-xmem",
+      "github_url": "https://github.com/lobomfz/VIctory-xmem",
+      "trendshift_url": "https://trendshift.io/repositories/389522",
+      "language": "Rust",
+      "description": "",
+      "stars": 823,
+      "forks": 70,
+      "stars_gained": 658,
+      "forks_gained": 27,
+      "score": 5318,
+      "created_at": "2026-11-28T02:16:43Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 9,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 149324,
+      "forks": 10467,
+      "stars_gained": 2122,
+      "forks_gained": 24,
+      "score": 5049,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "Dpro-at/Girru",
+      "slug": "Dpro-at__Girru",
+      "github_url": "https://github.com/Dpro-at/Girru",
+      "trendshift_url": "https://trendshift.io/repositories/314367",
+      "language": "TypeScript",
+      "description": "Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+      "stars": 1329,
+      "forks": 52,
+      "stars_gained": 617,
+      "forks_gained": 0,
+      "score": 4936,
+      "created_at": "2025-05-30T09:49:47Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": []
+    },
+    {
+      "rank": 11,
+      "full_name": "p-e-w/heretic",
+      "slug": "p-e-w__heretic",
+      "github_url": "https://github.com/p-e-w/heretic",
+      "trendshift_url": "https://trendshift.io/repositories/20538",
+      "language": "Python",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "stars": 44658,
+      "forks": 7052,
+      "stars_gained": 568,
+      "forks_gained": 128,
+      "score": 4787,
+      "created_at": "2025-09-21T05:46:16Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "elkar116/windows-gamepad-xinput-emulator",
+      "slug": "elkar116__windows-gamepad-xinput-emulator",
+      "github_url": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+      "trendshift_url": "https://trendshift.io/repositories/389504",
+      "language": "C#",
+      "description": "Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
+      "stars": 1398,
+      "forks": 0,
+      "stars_gained": 598,
+      "forks_gained": 0,
+      "score": 4784,
+      "created_at": "2026-11-29T10:57:52Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "Rust517-hash/discord-client-customizer",
+      "slug": "Rust517-hash__discord-client-customizer",
+      "github_url": "https://github.com/Rust517-hash/discord-client-customizer",
+      "trendshift_url": "https://trendshift.io/repositories/389044",
+      "language": "TypeScript",
+      "description": "Free open-source Discord mod for Windows with custom themes, plugins, addons and desktop app personalization.",
+      "stars": 1254,
+      "forks": 0,
+      "stars_gained": 591,
+      "forks_gained": 0,
+      "score": 4728,
+      "created_at": "2026-11-29T12:10:54Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 14,
+      "full_name": "Luna44493/dwarf-fortress-tools",
+      "slug": "Luna44493__dwarf-fortress-tools",
+      "github_url": "https://github.com/Luna44493/dwarf-fortress-tools",
+      "trendshift_url": "https://trendshift.io/repositories/388626",
+      "language": "C++",
+      "description": "Free open-source Dwarf Fortress toolkit for Windows with memory access, game automation, plugins, mods, and utility scripts.",
+      "stars": 1380,
+      "forks": 1,
+      "stars_gained": 589,
+      "forks_gained": 1,
+      "score": 4714,
+      "created_at": "2026-11-29T10:08:11Z",
+      "tags": [
+        "Game"
+      ],
+      "social": []
+    },
+    {
+      "rank": 15,
+      "full_name": "indigo621/kerbal-mod-manager",
+      "slug": "indigo621__kerbal-mod-manager",
+      "github_url": "https://github.com/indigo621/kerbal-mod-manager",
+      "trendshift_url": "https://trendshift.io/repositories/389258",
+      "language": "C#",
+      "description": "Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates.",
+      "stars": 1379,
+      "forks": 0,
+      "stars_gained": 584,
+      "forks_gained": 0,
+      "score": 4672,
+      "created_at": "2026-11-29T10:10:16Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "willowlab1083/roblox-enhanced-launcher",
+      "slug": "willowlab1083__roblox-enhanced-launcher",
+      "github_url": "https://github.com/willowlab1083/roblox-enhanced-launcher",
+      "trendshift_url": "https://trendshift.io/repositories/389316",
+      "language": "C#",
+      "description": "Free open-source Roblox launcher for Windows with custom settings, game mods, Discord Rich Presence and more.",
+      "stars": 1395,
+      "forks": 0,
+      "stars_gained": 583,
+      "forks_gained": 0,
+      "score": 4664,
+      "created_at": "2026-11-29T11:43:15Z",
+      "tags": [
+        "Game"
+      ],
+      "social": []
+    },
+    {
+      "rank": 17,
+      "full_name": "rust923/windows-game-benchmark-frametime-analyzer",
+      "slug": "rust923__windows-game-benchmark-frametime-analyzer",
+      "github_url": "https://github.com/rust923/windows-game-benchmark-frametime-analyzer",
+      "trendshift_url": "https://trendshift.io/repositories/389949",
+      "language": "C#",
+      "description": "Free Windows FPS counter, frametime analyzer, game benchmark and performance monitoring tool with in-game overlays.",
+      "stars": 1383,
+      "forks": 0,
+      "stars_gained": 583,
+      "forks_gained": 0,
+      "score": 4664,
+      "created_at": "2026-11-29T11:06:58Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 18,
+      "full_name": "onyx-411/discord-rich-presence-windows",
+      "slug": "onyx-411__discord-rich-presence-windows",
+      "github_url": "https://github.com/onyx-411/discord-rich-presence-windows",
+      "trendshift_url": "https://trendshift.io/repositories/388386",
+      "language": "TypeScript",
+      "description": "Free Windows desktop app to share browser activity, music, videos and games through Discord Rich Presence.",
+      "stars": 1302,
+      "forks": 0,
+      "stars_gained": 582,
+      "forks_gained": 0,
+      "score": 4656,
+      "created_at": "2026-11-29T12:15:57Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 19,
+      "full_name": "Glyph209/multiworld-game-randomizer-windows",
+      "slug": "Glyph209__multiworld-game-randomizer-windows",
+      "github_url": "https://github.com/Glyph209/multiworld-game-randomizer-windows",
+      "trendshift_url": "https://trendshift.io/repositories/388331",
+      "language": "Python",
+      "description": "Free open-source multiworld game randomizer for Windows with multiplayer item sharing and cross-game adventures.",
+      "stars": 1368,
+      "forks": 0,
+      "stars_gained": 582,
+      "forks_gained": 0,
+      "score": 4656,
+      "created_at": "2026-11-29T10:36:46Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 20,
+      "full_name": "pixel273594/dungeon-keeper-open-source-rts",
+      "slug": "pixel273594__dungeon-keeper-open-source-rts",
+      "github_url": "https://github.com/pixel273594/dungeon-keeper-open-source-rts",
+      "trendshift_url": "https://trendshift.io/repositories/388033",
+      "language": "C",
+      "description": "Free open-source Dungeon Keeper remake and fan expansion with enhanced gameplay, modern graphics, multiplayer and mod support.",
+      "stars": 1385,
+      "forks": 1,
+      "stars_gained": 581,
+      "forks_gained": 1,
+      "score": 4650,
+      "created_at": "2026-11-29T10:53:10Z",
+      "tags": [
+        "Game"
+      ],
+      "social": []
+    },
+    {
+      "rank": 21,
+      "full_name": "soren92/gta-classic-fixes-windows",
+      "slug": "soren92__gta-classic-fixes-windows",
+      "github_url": "https://github.com/soren92/gta-classic-fixes-windows",
+      "trendshift_url": "https://trendshift.io/repositories/388765",
+      "language": "C++",
+      "description": "Free open-source GTA III, Vice City and San Andreas patch for Windows with stability fixes and compatibility improvements.",
+      "stars": 1371,
+      "forks": 1,
+      "stars_gained": 581,
+      "forks_gained": 1,
+      "score": 4650,
+      "created_at": "2026-11-29T09:18:49Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "Delta-0126/unity-game-modding-framework",
+      "slug": "Delta-0126__unity-game-modding-framework",
+      "github_url": "https://github.com/Delta-0126/unity-game-modding-framework",
+      "trendshift_url": "https://trendshift.io/repositories/387932",
+      "language": "C#",
+      "description": "Free open-source Unity game mod loader and plugin framework for Mono, IL2CPP, XNA and .NET games on Windows.",
+      "stars": 1403,
+      "forks": 0,
+      "stars_gained": 581,
+      "forks_gained": 0,
+      "score": 4648,
+      "created_at": "2026-11-29T10:12:21Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 23,
+      "full_name": "xeno646/windows-game-shader-injector",
+      "slug": "xeno646__windows-game-shader-injector",
+      "github_url": "https://github.com/xeno646/windows-game-shader-injector",
+      "trendshift_url": "https://trendshift.io/repositories/389327",
+      "language": "C++",
+      "description": "Free open-source Windows game shader injector for DirectX, OpenGL and Vulkan post-processing effects.",
+      "stars": 1350,
+      "forks": 0,
+      "stars_gained": 581,
+      "forks_gained": 0,
+      "score": 4648,
+      "created_at": "2026-11-29T09:29:25Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "Nest5599/windows-pdf-editor",
+      "slug": "Nest5599__windows-pdf-editor",
+      "github_url": "https://github.com/Nest5599/windows-pdf-editor",
+      "trendshift_url": "https://trendshift.io/repositories/388211",
+      "language": "Python",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, and rearrange PDF pages with an intuitive GUI.",
+      "stars": 1372,
+      "forks": 0,
+      "stars_gained": 581,
+      "forks_gained": 0,
+      "score": 4648,
+      "created_at": "2026-11-29T09:07:47Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 25,
+      "full_name": "nova3168-design/windows-gpu-frame-performance-monitor",
+      "slug": "nova3168-design__windows-gpu-frame-performance-monitor",
+      "github_url": "https://github.com/nova3168-design/windows-gpu-frame-performance-monitor",
+      "trendshift_url": "https://trendshift.io/repositories/389294",
+      "language": "C++",
+      "description": "Free Windows GPU and FPS monitoring tool for real-time frame time, latency, CPU and GPU performance analysis.",
+      "stars": 1377,
+      "forks": 1,
+      "stars_gained": 580,
+      "forks_gained": 1,
+      "score": 4642,
+      "created_at": "2026-11-29T11:59:01Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    }
+  ]
+}

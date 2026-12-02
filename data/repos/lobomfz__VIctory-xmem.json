@@ -1,0 +1,58 @@
+{
+  "full_name": "lobomfz/VIctory-xmem",
+  "title_ja": "AMD GPU の Linux で VIctory を動かす修正版",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "VIctory（Windows 向けゲーム互換環境）を、AMD GPU を積んだ Linux で動かすための構成。パッチ適用済み RADV でタイトルのメモリを GPU に直接マップし、コンソールのようにフレームごとのコピーを省く。ゲームファイルは含まず、利用者が自分のダンプを用意する。",
+  "features": [
+    "パッチ済み RADV による GPU へのメモリ直接マッピング",
+    "setup.sh が Mesa・vkd3d-proton・Wine 用 wineserver・Windows SDK・VIctory を取得してビルド",
+    "Series S/X プロファイル、出力解像度、フルスクリーンなど多数の設定",
+    "FSR 4 アップスケールと FSR 3.1 フレーム生成に対応",
+    "パイプラインのキャッシュ事前生成でスタッタを軽減"
+  ],
+  "how_to_use": {
+    "steps": [
+      "setup.sh を実行して依存ツールとコンポーネントを構築",
+      "run.conf に GAME=自分のダンプのパスを記載",
+      "run.sh shaders でシェーダを準備",
+      "run.sh play で起動（初回はパイプライン準備に数分・約 6 GiB のキャッシュ）"
+    ],
+    "code": "./setup.sh\necho 'GAME=/path/to/your/dump' > run.conf\n./run.sh shaders\n./run.sh play"
+  },
+  "effects": [
+    "AMD 環境の Linux でコンソール向けタイトルの動作が可能になる",
+    "メモリコピー削減により描画性能が向上（RX 9070 XT で 1080p 約 44fps と報告）",
+    "FSR 4 とフレーム生成で見た目と滑らかさを改善"
+  ],
+  "domains": [
+    {
+      "area": "ゲーム",
+      "example": "AMD GPU の Linux PC で対応タイトルを遊ぶ"
+    },
+    {
+      "area": "グラフィックス研究",
+      "example": "GPU との共有メモリ方式の検証"
+    },
+    {
+      "area": "ドライバ開発",
+      "example": "RADV パッチと vkd3d-proton の挙動調査"
+    },
+    {
+      "area": "互換レイヤ開発",
+      "example": "Wine 系の性能改善手法の参考"
+    }
+  ],
+  "target_users": "AMD GPU の Linux 環境で対応タイトルを動かしたい上級ユーザー。",
+  "cautions": [
+    "自分が正規に所有するゲームのダンプのみを使うこと。ゲームファイル自体は含まれず、違法な入手物の利用は不可",
+    "動作確認は 1 台（Ryzen 9 5950X / RX 9070 XT / Arch）のみで、他環境では不安定な可能性",
+    "setup.sh が Mesa 等をビルドするため時間とディスクを要し、約 6 GiB のキャッシュも必要",
+    "ライセンスは GPL-3.0 以降"
+  ],
+  "license": "GPL-3.0-or-later",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-01"
+}

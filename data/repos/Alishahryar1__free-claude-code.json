@@ -1,0 +1,63 @@
+{
+  "full_name": "Alishahryar1/free-claude-code",
+  "title_ja": "各種コーディングエージェントを他社モデルで動かすプロキシ",
+  "category": "AI開発ツール",
+  "summary_ja": "Claude Code、Codex、OpenCode など 12 種のエージェント（ハーネス）を、61 のプロバイダの任意のモデルにつなぎ替えるローカルプロキシ。無料枠のあるプロバイダ経由で使えるのが売りで、Anthropic・OpenAI・Gemini 互換の 4 種の API を提供する。Anthropic とは無関係の独立プロジェクトと明記されている。",
+  "features": [
+    "12 種のハーネスを任意のプロバイダ・モデルへルーティング",
+    "4 種の API（Anthropic Messages / OpenAI Chat Completions / Responses / Gemini）に対応",
+    "Admin UI でプロバイダの API キーとモデルを設定",
+    "自動リトライ・レート制限・プロバイダ/キーのフォールバック",
+    "Discord・Telegram 経由のスマホ操作（音声メモ対応）、RTK/Headroom によるトークン削減"
+  ],
+  "how_to_use": {
+    "steps": [
+      "インストールスクリプトを実行し、使うコーディングエージェントを選択",
+      "FCC を起動（Windows/macOS はアプリ、Linux は fcc-server）",
+      "Admin UI で NVIDIA NIM などのプロバイダに API キーを登録しモデルを選んで Apply",
+      "fcc-claude などのコマンドでエージェントを起動"
+    ],
+    "code": "curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh\nfcc-server\nfcc-claude"
+  },
+  "effects": [
+    "有料サブスクリプション無しでコーディングエージェントを試せる",
+    "複数モデルを 1 つのエンドポイントで切り替えられる",
+    "プロバイダ障害時も自動フォールバックで作業を継続できる",
+    "トークン使用量の削減を謳う"
+  ],
+  "domains": [
+    {
+      "area": "個人開発",
+      "example": "無料枠のモデルでコーディングエージェントを利用"
+    },
+    {
+      "area": "AI 開発",
+      "example": "複数モデルの挙動を同じハーネスで比較検証"
+    },
+    {
+      "area": "社内ツール",
+      "example": "LLM ゲートウェイとして API 形式の違いを吸収"
+    },
+    {
+      "area": "モバイル活用",
+      "example": "外出先から Discord/Telegram でエージェントに指示"
+    },
+    {
+      "area": "教育",
+      "example": "学習用に低コストでエージェント環境を用意"
+    }
+  ],
+  "target_users": "コーディングエージェントを低コストまたは好みのモデルで使いたい開発者。",
+  "cautions": [
+    "無料枠の提供や上限は各プロバイダ次第で変わる。各プロバイダの利用規約の順守は利用者の責任",
+    "API キーを Admin UI に預けるため、プロキシの公開範囲と認証設定に注意",
+    "curl でスクリプトを取得してそのままシェル実行する方式のため、内容を確認してから実行すること",
+    "ライセンスは AGPL-3.0（ネットワーク提供時のソース開示義務に注意）"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-01"
+}
