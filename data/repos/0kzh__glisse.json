@@ -1,0 +1,52 @@
+{
+  "full_name": "0kzh/glisse",
+  "title_ja": "iOS 26 Liquid GlassをWebで再現",
+  "category": "開発ツール",
+  "summary_ja": "AppleのLiquid Glassデザインをウェブ向けに忠実に実装したコンポーネントライブラリ。ボタンやスイッチなどをReactで使え、スタイルは同梱される。",
+  "features": [
+    "Liquid GlassのReactコンポーネント（Button、Switchなど）",
+    "スタイル同梱でCSS設定不要",
+    "ライブ例付きのドキュメントサイト",
+    "利用方法を教えるエージェント用skill同梱",
+    "TypeScript製"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npmでglisseをインストール",
+      "コンポーネントをimportして画面に配置",
+      "ドキュメントサイトで各部品を確認",
+      "必要ならエージェントskillを追加"
+    ],
+    "code": "npm install glisse\nnpx skills add 0kzh/glisse"
+  },
+  "effects": [
+    "最新のiOS風ガラスUIをWebで再現",
+    "スタイル込みで導入が簡単",
+    "エージェントが正しい部品選択をしやすい"
+  ],
+  "domains": [
+    {
+      "area": "Webアプリ",
+      "example": "設定画面にiOS風スイッチを導入"
+    },
+    {
+      "area": "ランディングページ",
+      "example": "ガラス質感のCTAボタン"
+    },
+    {
+      "area": "PWA",
+      "example": "iOSアプリに近い見た目のUI"
+    }
+  ],
+  "target_users": "iOS風の最新UIをReactアプリに取り入れたいフロントエンド開発者。",
+  "cautions": [
+    "ブラウザの描画能力や性能への影響は事前に確認する",
+    "Appleのデザイン言語の模倣であり、公式ライブラリではない"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-02"
+}

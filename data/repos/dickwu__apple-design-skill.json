@@ -1,0 +1,51 @@
+{
+  "full_name": "dickwu/apple-design-skill",
+  "title_ja": "Apple HIG準拠のUIレビュー用エージェントskill",
+  "category": "AI開発ツール",
+  "summary_ja": "AppleのHuman Interface Guidelines（HIG）123ページをもとにUI/UXを監査・改善提案するエージェントskill。Flutter、React Native、Tauri、Electron、SwiftUIなど向けに用語を翻訳して助言する。",
+  "features": [
+    "HIG 123ページに基づく画面レビュー",
+    "Flutter/RN/Tauri/Electron/SwiftUI/UIKit/AppKit向けの読み替え",
+    "アクセシビリティやApp Review観点の監査",
+    "Claude Code・Cursor・Codexなど多数のエージェントに対応",
+    "テンプレート臭を避けるデザイン観点の提案"
+  ],
+  "how_to_use": {
+    "steps": [
+      "skills CLIでskillを追加する",
+      "または ~/.claude/skills/ にリポジトリをcloneする",
+      "エージェントに「この画面をAppleのHIGでレビューして」と依頼する"
+    ],
+    "code": "npx skills add dickwu/apple-design-skill"
+  },
+  "effects": [
+    "Apple基準でのデザインレビューを即座に実施",
+    "クロスプラットフォームアプリでもiOSらしい画面に近づけられる",
+    "審査リジェクトの原因を事前に洗い出せる"
+  ],
+  "domains": [
+    {
+      "area": "モバイルアプリ開発",
+      "example": "Flutter画面のHIG準拠チェック"
+    },
+    {
+      "area": "デスクトップアプリ",
+      "example": "TauriやElectronアプリのmacOS慣習の確認"
+    },
+    {
+      "area": "アクセシビリティ",
+      "example": "権限要求フローや配色の監査"
+    }
+  ],
+  "target_users": "Apple系UIの品質を上げたいアプリ開発者・デザイナー。",
+  "cautions": [
+    "AIによる助言のため、最終判断は公式HIGと実機で確認する",
+    "Appleのガイドライン文書の取り込みに関する権利面は各自で確認する"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-02"
+}

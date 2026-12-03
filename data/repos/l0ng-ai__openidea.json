@@ -1,0 +1,52 @@
+{
+  "full_name": "l0ng-ai/openidea",
+  "title_ja": "Rust製のIntelliJ風ネイティブIDE",
+  "category": "開発ツール",
+  "summary_ja": "IntelliJ IDEAのキーマップやツールウィンドウ、検索操作をRustコアのネイティブアプリで再現するIDE。エディタ、デバッガ、Git、ターミナル、DB・HTTPクライアントを備え60以上の言語に対応する。",
+  "features": [
+    "IntelliJ風キーマップとツールウィンドウ",
+    "エディタ・コードインサイト・デバッガ・Git・ターミナル",
+    "データベースとHTTPクライアント",
+    "WebAssemblyサンドボックスで動くプラグイン",
+    "macOS・Windows・Linux対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "ReleasesからビルドをダウンロードするかmacOSならHomebrewで導入",
+      "IDEを起動してプロジェクトを開く",
+      "設定のPluginsから必要な拡張を追加する"
+    ],
+    "code": "brew install --cask l0ng-ai/tap/openidea"
+  },
+  "effects": [
+    "IntelliJ操作感のまま起動・メモリ負荷を軽減（README掲載の測定では起動1.1秒、メモリ169MB）",
+    "重いIDEが動かない環境でも開発できる",
+    "プラグインで機能を拡張可能"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "Python等の大規模プロジェクトの軽量な編集環境"
+    },
+    {
+      "area": "低スペックPC環境",
+      "example": "メモリの限られた端末での開発"
+    },
+    {
+      "area": "DB・API開発",
+      "example": "組み込みのDB/HTTPクライアントでの動作確認"
+    }
+  ],
+  "target_users": "IntelliJ系の操作に慣れていて、より軽いIDEを求める開発者。",
+  "cautions": [
+    "ベンチマークは作者による測定で、解析の深さが異なる旨もREADMEに記載",
+    "プラグインAPIはプレビュー段階",
+    "JetBrains非公認"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-02"
+}

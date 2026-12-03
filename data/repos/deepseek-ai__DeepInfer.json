@@ -1,0 +1,52 @@
+{
+  "full_name": "deepseek-ai/DeepInfer",
+  "title_ja": "DeepSeek本番運用の大規模推論基盤",
+  "category": "AI開発ツール",
+  "summary_ja": "DeepSeekの大規模サービスを支える高性能推論フレームワークのオープンソース版。現状はDeepSeek-V4.1-Flashのオフライン推論に対応する。",
+  "features": [
+    "最適化カーネルとモデル・サンプラーランタイム",
+    "Attention DP・MoE EP+EPLBなどの並列化",
+    "投機的デコードと非同期スケジューリング",
+    "バッチ不変推論と決定的サンプリング",
+    "JSONスキーマ/正規表現/EBNFによる構造化出力"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux・GCC13以上・Python3.12・CUDA13.2以上（NVIDIA）を用意",
+      "空のPython環境でアクセラレータを指定してビルド",
+      "examples/offline_inference.pyを実行"
+    ],
+    "code": "export DEEPINFER_ACCELERATOR=nvidia\n./build.sh\npython examples/offline_inference.py"
+  },
+  "effects": [
+    "大規模MoEモデルの推論スループットを高められる",
+    "同一入力で同一出力を得る再現性の確保",
+    "構造化出力でアプリ連携を安定化"
+  ],
+  "domains": [
+    {
+      "area": "LLMサービス運用",
+      "example": "DeepSeekモデルの自社推論基盤"
+    },
+    {
+      "area": "研究・ベンチマーク",
+      "example": "推論性能の再現・比較"
+    },
+    {
+      "area": "AIインフラ",
+      "example": "GPU/NPU環境での並列推論設計"
+    }
+  ],
+  "target_users": "大規模GPU/NPU環境でDeepSeekモデルを動かすAIインフラ担当者。",
+  "cautions": [
+    "対象はNVIDIA SM100 GPUとHuawei Ascend 950 NPUで、一般的なGPUでは動かない可能性が高い",
+    "KVキャッシュやPrefill/Decode分離など本番に必要な部品は未同梱",
+    "初回実行時にHugging Faceからモデルをダウンロードする"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-02"
+}

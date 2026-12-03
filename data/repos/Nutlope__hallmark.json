@@ -1,0 +1,53 @@
+{
+  "full_name": "Nutlope/hallmark",
+  "title_ja": "AIらしさを排したデザイン生成skill",
+  "category": "AI開発ツール",
+  "summary_ja": "Claude Code・Codex・Cursor・OpenCode向けのデザインskill。50種類のテーマから組み立て、実ブラウザで検査して「AI生成っぽい」定番表現を避けたページを作る。Together AI製。",
+  "features": [
+    "50のテーマ（素材感・配色・部品）から選択",
+    "ページの目的（予約・販売など）に応じた構成",
+    "URLや開発サーバーから画面を自動キャプチャ",
+    "オープンライセンス写真755枚を被写体別に利用",
+    "redesign/auditコマンドで再設計・監査"
+  ],
+  "how_to_use": {
+    "steps": [
+      "READMEのインストール手順に従いskillを導入",
+      "エージェントにページ作成を依頼",
+      "既存ページは /hallmark redesign <path> で再設計",
+      "/hallmark audit <path> で報告のみ受ける"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "量産感のあるAI特有のデザインを避けやすい",
+    "コントラストや焦点などの品質基準を自動検査",
+    "既存ページを内容を保って刷新できる"
+  ],
+  "domains": [
+    {
+      "area": "Webデザイン",
+      "example": "店舗や予約サイトのLP作成"
+    },
+    {
+      "area": "プロダクト開発",
+      "example": "自社サービスの画面リデザイン"
+    },
+    {
+      "area": "品質監査",
+      "example": "アクセシビリティ観点のページ点検"
+    }
+  ],
+  "target_users": "AIエージェントで見栄えのよいWebページを作りたい開発者・デザイナー。",
+  "cautions": [
+    "写真はオープンライセンスだがクレジット表記が必要",
+    "生成物は公開前に人が確認する",
+    "ライセンス表記はREADME冒頭では確認できない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-02"
+}

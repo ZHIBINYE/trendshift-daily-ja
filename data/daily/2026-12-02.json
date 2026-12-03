@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-02",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "QuixiAI/nvdriver",
+      "slug": "QuixiAI__nvdriver",
+      "github_url": "https://github.com/QuixiAI/nvdriver",
+      "trendshift_url": "https://trendshift.io/repositories/382827",
+      "language": "Rust",
+      "description": "",
+      "stars": 5606,
+      "forks": 696,
+      "stars_gained": 1560,
+      "forks_gained": 204,
+      "score": 10356,
+      "created_at": "2026-11-27T20:42:34Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "laravel/rust",
+      "slug": "laravel__rust",
+      "github_url": "https://github.com/laravel/rust",
+      "trendshift_url": "https://trendshift.io/repositories/392251",
+      "language": "Rust",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
+      "stars": 1799,
+      "forks": 80,
+      "stars_gained": 1261,
+      "forks_gained": 58,
+      "score": 10205,
+      "created_at": "2026-10-05T12:48:56Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "VoltAgent/awesome-design-md",
+      "slug": "VoltAgent__awesome-design-md",
+      "github_url": "https://github.com/VoltAgent/awesome-design-md",
+      "trendshift_url": "https://trendshift.io/repositories/25016",
+      "language": "",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 131242,
+      "forks": 15039,
+      "stars_gained": 1039,
+      "forks_gained": 5,
+      "score": 8322,
+      "created_at": "2026-03-31T16:37:01Z",
+      "tags": [
+        "AI skills",
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "baidu/Unlimited-SVG",
+      "slug": "baidu__Unlimited-SVG",
+      "github_url": "https://github.com/baidu/Unlimited-SVG",
+      "trendshift_url": "https://trendshift.io/repositories/390540",
+      "language": "Python",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "stars": 1999,
+      "forks": 140,
+      "stars_gained": 769,
+      "forks_gained": 54,
+      "score": 6260,
+      "created_at": "2026-11-25T03:33:15Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "margelo/nitro-ui",
+      "slug": "margelo__nitro-ui",
+      "github_url": "https://github.com/margelo/nitro-ui",
+      "trendshift_url": "https://trendshift.io/repositories/392216",
+      "language": "TypeScript",
+      "description": "Build native iOS and Android apps with React and TypeScript.",
+      "stars": 1317,
+      "forks": 34,
+      "stars_gained": 755,
+      "forks_gained": 26,
+      "score": 6103,
+      "created_at": "2026-09-16T18:33:39Z",
+      "tags": [
+        "UI framework"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "lobomfz/VIctory-xmem",
+      "slug": "lobomfz__VIctory-xmem",
+      "github_url": "https://github.com/lobomfz/VIctory-xmem",
+      "trendshift_url": "https://trendshift.io/repositories/389522",
+      "language": "Rust",
+      "description": "",
+      "stars": 1496,
+      "forks": 306,
+      "stars_gained": 620,
+      "forks_gained": 110,
+      "score": 5190,
+      "created_at": "2026-11-28T02:16:43Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 7,
+      "full_name": "WhiteTowerAI/ohmygame",
+      "slug": "WhiteTowerAI__ohmygame",
+      "github_url": "https://github.com/WhiteTowerAI/ohmygame",
+      "trendshift_url": "https://trendshift.io/repositories/291307",
+      "language": "TypeScript",
+      "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
+      "stars": 4747,
+      "forks": 537,
+      "stars_gained": 636,
+      "forks_gained": 45,
+      "score": 5184,
+      "created_at": "2026-08-11T02:24:24Z",
+      "tags": [
+        "Game engine"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "dickwu/apple-design-skill",
+      "slug": "dickwu__apple-design-skill",
+      "github_url": "https://github.com/dickwu/apple-design-skill",
+      "trendshift_url": "https://trendshift.io/repositories/226806",
+      "language": "JavaScript",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "stars": 4786,
+      "forks": 362,
+      "stars_gained": 624,
+      "forks_gained": 20,
+      "score": 5032,
+      "created_at": "2026-02-27T21:02:01Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "l0ng-ai/openidea",
+      "slug": "l0ng-ai__openidea",
+      "github_url": "https://github.com/l0ng-ai/openidea",
+      "trendshift_url": "https://trendshift.io/repositories/316988",
+      "language": "TypeScript",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "stars": 11827,
+      "forks": 1151,
+      "stars_gained": 608,
+      "forks_gained": 35,
+      "score": 5026,
+      "created_at": "2026-10-21T12:23:14Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "ProjectLeonida/mandy",
+      "slug": "ProjectLeonida__mandy",
+      "github_url": "https://github.com/ProjectLeonida/mandy",
+      "trendshift_url": "https://trendshift.io/repositories/376671",
+      "language": "Python",
+      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
+      "stars": 5142,
+      "forks": 1132,
+      "stars_gained": 756,
+      "forks_gained": 152,
+      "score": 4902,
+      "created_at": "2026-11-23T23:54:39Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "deepseek-ai/DeepInfer",
+      "slug": "deepseek-ai__DeepInfer",
+      "github_url": "https://github.com/deepseek-ai/DeepInfer",
+      "trendshift_url": "https://trendshift.io/repositories/312526",
+      "language": "Python",
+      "description": "DeepInfer: High-performance, large-scale inference framework for DeepSeek models",
+      "stars": 27433,
+      "forks": 3424,
+      "stars_gained": 587,
+      "forks_gained": 68,
+      "score": 4832,
+      "created_at": "2026-10-16T07:47:23Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "slug": "paipiange__uncensored-nsfw-ai-zh",
+      "github_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "trendshift_url": "https://trendshift.io/repositories/392308",
+      "language": "HTML",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "stars": 794,
+      "forks": 171,
+      "stars_gained": 572,
+      "forks_gained": 126,
+      "score": 4828,
+      "created_at": "2026-12-01T11:45:03Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 151504,
+      "forks": 10624,
+      "stars_gained": 2199,
+      "forks_gained": 31,
+      "score": 4763,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "Nutlope/hallmark",
+      "slug": "Nutlope__hallmark",
+      "github_url": "https://github.com/Nutlope/hallmark",
+      "trendshift_url": "https://trendshift.io/repositories/33587",
+      "language": "CSS",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "stars": 65167,
+      "forks": 3714,
+      "stars_gained": 861,
+      "forks_gained": 11,
+      "score": 4469,
+      "created_at": "2026-04-27T20:47:10Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "thesysdev/openui",
+      "slug": "thesysdev__openui",
+      "github_url": "https://github.com/thesysdev/openui",
+      "trendshift_url": "https://trendshift.io/repositories/22357",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "stars": 16224,
+      "forks": 1119,
+      "stars_gained": 528,
+      "forks_gained": 1,
+      "score": 4226,
+      "created_at": "2024-12-02T10:40:06Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "mxhm11cr/WSM",
+      "slug": "mxhm11cr__WSM",
+      "github_url": "https://github.com/mxhm11cr/WSM",
+      "trendshift_url": "https://trendshift.io/repositories/392740",
+      "language": "C++",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 646,
+      "forks": 1,
+      "stars_gained": 633,
+      "forks_gained": 0,
+      "score": 3798,
+      "created_at": "2026-12-02T08:36:55Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "erkamyaman/unslop-anything",
+      "slug": "erkamyaman__unslop-anything",
+      "github_url": "https://github.com/erkamyaman/unslop-anything",
+      "trendshift_url": "https://trendshift.io/repositories/359256",
+      "language": "JavaScript",
+      "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+      "stars": 2369,
+      "forks": 202,
+      "stars_gained": 528,
+      "forks_gained": 47,
+      "score": 3774,
+      "created_at": "2026-11-09T19:42:33Z",
+      "tags": [
+        "AI skills",
+        "Static analysis"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "firecrawl/firecrawl",
+      "slug": "firecrawl__firecrawl",
+      "github_url": "https://github.com/firecrawl/firecrawl",
+      "trendshift_url": "https://trendshift.io/repositories/14644",
+      "language": "TypeScript",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "stars": 215319,
+      "forks": 11952,
+      "stars_gained": 878,
+      "forks_gained": 9,
+      "score": 3695,
+      "created_at": "2024-04-15T21:02:29Z",
+      "tags": [
+        "Web scraping"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "affaan-m/ECC",
+      "slug": "affaan-m__ECC",
+      "github_url": "https://github.com/affaan-m/ECC",
+      "trendshift_url": "https://trendshift.io/repositories/21488",
+      "language": "JavaScript",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 315260,
+      "forks": 48714,
+      "stars_gained": 775,
+      "forks_gained": 10,
+      "score": 3501,
+      "created_at": "2026-01-18T00:51:51Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "slug": "PeakEconomicFetter__Filmora16-Ai-Editor-Plus",
+      "github_url": "https://github.com/PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+      "trendshift_url": "https://trendshift.io/repositories/362458",
+      "language": "",
+      "description": "how to get Filmora 16 AI Video Editor",
+      "stars": 511,
+      "forks": 29,
+      "stars_gained": 432,
+      "forks_gained": 0,
+      "score": 3456,
+      "created_at": "2026-06-26T18:16:42Z",
+      "tags": [
+        "Video editing"
+      ],
+      "social": []
+    },
+    {
+      "rank": 21,
+      "full_name": "VUILabsAI/Luna-Translator",
+      "slug": "VUILabsAI__Luna-Translator",
+      "github_url": "https://github.com/VUILabsAI/Luna-Translator",
+      "trendshift_url": "https://trendshift.io/repositories/379533",
+      "language": "TypeScript",
+      "description": "Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+      "stars": 2473,
+      "forks": 19,
+      "stars_gained": 603,
+      "forks_gained": 4,
+      "score": 3357,
+      "created_at": "2026-10-28T09:55:27Z",
+      "tags": [
+        "AI translation"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "0kzh/glisse",
+      "slug": "0kzh__glisse",
+      "github_url": "https://github.com/0kzh/glisse",
+      "trendshift_url": "https://trendshift.io/repositories/327939",
+      "language": "TypeScript",
+      "description": "iOS 26 Liquid Glass for the web",
+      "stars": 1586,
+      "forks": 80,
+      "stars_gained": 411,
+      "forks_gained": 16,
+      "score": 3320,
+      "created_at": "2026-10-23T18:55:21Z",
+      "tags": [
+        "UI components"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "zhouxiaoka/autoclip",
+      "slug": "zhouxiaoka__autoclip",
+      "github_url": "https://github.com/zhouxiaoka/autoclip",
+      "trendshift_url": "https://trendshift.io/repositories/25801",
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "stars": 20935,
+      "forks": 2969,
+      "stars_gained": 780,
+      "forks_gained": 6,
+      "score": 3313,
+      "created_at": "2025-07-08T04:51:15Z",
+      "tags": [
+        "Video editing"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "slug": "XiaoYouChR__Ghost-Downloader-3",
+      "github_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "trendshift_url": "https://trendshift.io/repositories/13847",
+      "language": "Python",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "stars": 23467,
+      "forks": 1686,
+      "stars_gained": 807,
+      "forks_gained": 9,
+      "score": 3311,
+      "created_at": "2023-08-16T04:23:44Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "obra/superpowers",
+      "slug": "obra__superpowers",
+      "github_url": "https://github.com/obra/superpowers",
+      "trendshift_url": "https://trendshift.io/repositories/17415",
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 331360,
+      "forks": 31487,
+      "stars_gained": 860,
+      "forks_gained": 7,
+      "score": 3291,
+      "created_at": "2025-10-09T19:45:18Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

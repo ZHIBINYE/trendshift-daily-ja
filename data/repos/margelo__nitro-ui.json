@@ -1,0 +1,52 @@
+{
+  "full_name": "margelo/nitro-ui",
+  "title_ja": "ReactでiOS/Androidネイティブアプリを作る",
+  "category": "開発ツール",
+  "summary_ja": "ReactとTypeScriptでネイティブのiOS・Androidアプリを構築するフレームワーク。UIKitやAndroidの実ビューをメインスレッドで同期的に描画する。",
+  "features": [
+    "実際のUIKit/Androidビューを同期描画",
+    "Nitroで型付きのSwift/Kotlinバインディングを生成",
+    "レイアウトはLynx StarlightまたはYoga",
+    "コアパッケージをStatic Hermes Units/FFIで事前コンパイル",
+    "React Native移行用のエージェント向けskillを同梱"
+  ],
+  "how_to_use": {
+    "steps": [
+      "create-nitro-uiでプロジェクトを作成",
+      "ディレクトリへ移動して開発サーバーを起動",
+      "iOSは i、Androidは a を押して実行",
+      "詳細な環境構築は公式のインストールガイドを参照"
+    ],
+    "code": "bunx create-nitro-ui@latest MyApp\ncd MyApp\nbun run start"
+  },
+  "effects": [
+    "JS/TSだけでネイティブ品質のUIを構築",
+    "ネイティブ連携コードの型安全な自動生成で境界のバグを減らす",
+    "既存React Native/Expoからの移行をエージェントで支援"
+  ],
+  "domains": [
+    {
+      "area": "モバイルアプリ開発",
+      "example": "React/TSの資産を活かしたiOS・Android同時開発"
+    },
+    {
+      "area": "スタートアップ",
+      "example": "少人数でのクロスプラットフォームMVP開発"
+    },
+    {
+      "area": "ネイティブモジュール開発",
+      "example": "SwiftやKotlin機能をTypeScript仕様から呼び出し"
+    }
+  ],
+  "target_users": "React/TypeScriptでネイティブアプリを作りたいモバイル・フロントエンド開発者。",
+  "cautions": [
+    "iOSビルドにはApple Silicon MacとXcode 27が必要",
+    "2026年9月作成と新しく、React Nativeに比べエコシステムは未成熟と考えられる"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-02"
+}

@@ -1,0 +1,40 @@
+{
+  "full_name": "mxhm11cr/WSM",
+  "title_ja": "Windows上でMacアプリを動かす（WSM）",
+  "category": "その他",
+  "summary_ja": "仮想化したmacOSランタイムをバックグラウンドで管理し、MacアプリをWindowsデスクトップ上の個別ウィンドウで表示するというツール。READMEではWindows版のSetup exeの配布を案内している。",
+  "features": [
+    "MacアプリをWindowsのタスクバーに個別表示",
+    "dmg/pkg/appの導入",
+    "仮想GPUでMetalを提供と記載",
+    "クリップボード共有とWindowsドライブアクセス",
+    "アイドル時のランタイム一時停止"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [],
+  "domains": [
+    {
+      "area": "調査・検証",
+      "example": "（推奨しない）配布物の安全性が確認できるまで実行しない"
+    }
+  ],
+  "target_users": "なし（安全性が確認できるまで利用を推奨しない）。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "Apple製ハード以外でのmacOS実行はAppleのライセンス条件に抵触し得る",
+    "公式プロジェクトではなく新規個人アカウントによる配布で、検証が必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "Releasesの署名不明なWSM-Setup-0.2.1.exeをダウンロードして実行させる形式",
+      "オーナー名mxhm11crが使い捨てに見える英数字の羅列",
+      "作成が2026年12月2日で、1日で646スター・フォーク1件と急激に増加"
+    ]
+  },
+  "analyzed_at": "2026-12-02"
+}

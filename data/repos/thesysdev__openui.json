@@ -1,0 +1,52 @@
+{
+  "full_name": "thesysdev/openui",
+  "title_ja": "生成UIのオープン標準OpenUI",
+  "category": "AI開発ツール",
+  "summary_ja": "LLMが生成するUIを扱うフレームワーク。独自の簡潔な言語OpenUI Langでコンポーネントを記述し、ストリーミングしながらReact・Vue・Svelte・Angularで描画する。JSON比で最大67%少ないトークンとされる。",
+  "features": [
+    "ストリーミング前提のOpenUI Lang",
+    "React/Vue/Svelte/Angularのランタイム",
+    "チャート・フォーム・テーブル等の標準コンポーネント",
+    "許可コンポーネントからのプロンプト自動生成",
+    "チャットUIの既製サーフェス"
+  ],
+  "how_to_use": {
+    "steps": [
+      "CLIでサンプルアプリを作成",
+      "生成されたアプリを起動して動作確認",
+      "自分のコンポーネントライブラリを定義し、プロンプトを生成",
+      "LLM出力をストリーミング描画する"
+    ],
+    "code": "npx @openuidev/cli@latest create --name genui-chat-app"
+  },
+  "effects": [
+    "LLM出力を文字列でなく構造化UIとして表示",
+    "トークン消費と応答待ちを減らせる",
+    "生成可能なUI部品を限定し安全性を保てる"
+  ],
+  "domains": [
+    {
+      "area": "AIチャット",
+      "example": "回答にチャートや表を含めるアシスタント"
+    },
+    {
+      "area": "社内ツール",
+      "example": "LLMが業務フォームを動的生成"
+    },
+    {
+      "area": "データ分析",
+      "example": "問い合わせに応じたダッシュボード表示"
+    }
+  ],
+  "target_users": "LLMアプリに動的なUI表現を組み込みたいフロントエンド/AI開発者。",
+  "cautions": [
+    "OpenUIに公式の暗号資産・トークンは無く、同名のものは無関係とREADMEが警告",
+    "LLM生成UIは許可コンポーネントを絞るなど検証が必要"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-02"
+}

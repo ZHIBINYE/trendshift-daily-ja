@@ -1,0 +1,35 @@
+{
+  "full_name": "PeakEconomicFetter/Filmora16-Ai-Editor-Plus",
+  "title_ja": "Filmora 16入手を謳う不審リポジトリ",
+  "category": "その他",
+  "summary_ja": "説明は「how to get Filmora 16 AI Video Editor」のみ。READMEは取得できず（404）、ソースコードも無いとみられる。",
+  "features": [
+    "説明文以外に確認できる機能は無い"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [],
+  "domains": [
+    {
+      "area": "調査・検証",
+      "example": "（推奨しない）マルウェア配布リポジトリの事例確認"
+    }
+  ],
+  "target_users": "なし（利用を推奨しない）。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "有料ソフトの入手方法を謳う場合、不正入手（クラック）の誘導の可能性がある"
+  ],
+  "license": null,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "languageが空でソースコードが無く、READMEも取得できない",
+      "オーナー名PeakEconomicFetterが語の羅列で使い捨てアカウントに見える",
+      "「how to get」とだけ書かれた誘導色の強い説明で、1日で432スター増加"
+    ]
+  },
+  "analyzed_at": "2026-12-02"
+}
