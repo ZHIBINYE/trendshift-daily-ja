@@ -1,0 +1,58 @@
+{
+  "full_name": "lemomo-ai/lemo-opuscar",
+  "analyzed_at": "2026-12-03",
+  "title_ja": "コーディングエージェント用の映像スタイル集",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Claude Code向けに、コードだけで映像を作る99種の映像スタイルを集めたツールボックス。スタイルごとにプロンプトとコードで作られたデモ映像が付き、好きなスタイルを指定して短編を作らせる。",
+  "features": [
+    "99種類の映像スタイルと各デモ映像",
+    "スタイル指定の一文で映像を生成",
+    "ギャラリーサイトと各スタイルのページ",
+    "Claude Code向けスキルとして導入",
+    "自分のスタイルの作成・保存"
+  ],
+  "how_to_use": {
+    "steps": [
+      "claude plugin marketplace addでマーケットを登録",
+      "claude plugin installでスキルを導入",
+      "作りたいスタイルを選ぶ",
+      "エージェントにスタイル名と題材を伝えて映像を作らせる"
+    ],
+    "code": "claude plugin marketplace add lemomo-ai/lemo-opuscar\nclaude plugin install lemo-opuscar@lemolab"
+  },
+  "effects": [
+    "動画モデルなしで映像制作を自動化",
+    "スタイルが決まっており統一感のある映像になる",
+    "制作の試行錯誤を短縮",
+    "独自スタイルを再利用できる"
+  ],
+  "domains": [
+    {
+      "area": "解説動画",
+      "example": "製品説明のショートフィルム"
+    },
+    {
+      "area": "マーケティング",
+      "example": "ローンチ告知映像"
+    },
+    {
+      "area": "音楽",
+      "example": "ミュージックビデオの試作"
+    },
+    {
+      "area": "報道・広報",
+      "example": "ニュース風の映像"
+    }
+  ],
+  "target_users": "Claude Codeで映像制作を自動化したいクリエイターや開発者。",
+  "cautions": [
+    "Claude向けに作られ、他のモデルでは再現性が下がる可能性がある（README記載）",
+    "初回利用時にガイドやツールがホームフォルダへダウンロードされる",
+    "ライセンスはリポジトリで確認が必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "microsoft/FreeHand",
+  "analyzed_at": "2026-12-03",
+  "title_ja": "判断をモデルに任せるエージェント基盤",
+  "category": "AIエージェント",
+  "summary_ja": "約200語の実行環境説明とbashツール1つだけを渡し、コンテキスト管理もモデルに委ねるエージェントハーネス。Codex・Claude Codeなどとの比較で、5つのベンチマークで高スコアかつ低コストと主張する。",
+  "features": [
+    "bash1本のみの最小ツール構成",
+    "コンテキスト管理をモデル自身が行う",
+    "CLIとWebインターフェース、デスクトップ版",
+    "ChatGPT契約またはAPIキーでのログイン",
+    "ゲートウェイ接続に対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "インストールスクリプトかpipで導入",
+      "freehand loginでログイン",
+      "対象プロジェクトのディレクトリへ移動",
+      "freehandで対話セッションを開始"
+    ],
+    "code": "curl -LsSf https://raw.githubusercontent.com/microsoft/FreeHand/main/install.sh | sh\n# または\npip install freehand-ai\n\nfreehand login\ncd your/project\nfreehand"
+  },
+  "effects": [
+    "ツール設計が単純でコストを抑えられる（README記載）",
+    "高性能モデルの判断力を引き出しやすい",
+    "研究用途で他のハーネスと比較評価できる",
+    "セッションの継続が簡単"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "リポジトリ内でのバグ修正や機能追加"
+    },
+    {
+      "area": "研究",
+      "example": "エージェント構成の比較実験"
+    },
+    {
+      "area": "DevOps",
+      "example": "コンテナ内でのスクリプト作業"
+    },
+    {
+      "area": "データ分析",
+      "example": "bashとPythonでの自動分析"
+    }
+  ],
+  "target_users": "エージェントの設計や性能に関心がある、高性能モデルを使える開発者・研究者。",
+  "cautions": [
+    "アルファ版でサンドボックスが無く、モデルのコマンドが利用者の権限で実行される。コンテナやVMで使う",
+    "性能が出るのは高性能モデル利用時で、弱いモデルでは従来型のほうが良いとREADMEが述べている",
+    "現状Windowsネイティブは未対応（WSL2経由）"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

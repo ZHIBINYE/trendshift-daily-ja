@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-03",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "wrong-nebula/forma",
+      "slug": "wrong-nebula__forma",
+      "github_url": "https://github.com/wrong-nebula/forma",
+      "trendshift_url": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 4844,
+      "forks": 243,
+      "stars_gained": 4115,
+      "forks_gained": 194,
+      "score": 24984,
+      "created_at": "2026-12-02T18:09:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "mxhm11cr/WSM",
+      "slug": "mxhm11cr__WSM",
+      "github_url": "https://github.com/mxhm11cr/WSM",
+      "trendshift_url": "https://trendshift.io/repositories/392740",
+      "language": "C++",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 2102,
+      "forks": 110,
+      "stars_gained": 1404,
+      "forks_gained": 55,
+      "score": 11349,
+      "created_at": "2026-12-02T08:36:55Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "dmtrKovalenko/fframes",
+      "slug": "dmtrKovalenko__fframes",
+      "github_url": "https://github.com/dmtrKovalenko/fframes",
+      "trendshift_url": "https://trendshift.io/repositories/266160",
+      "language": "Rust",
+      "description": "programmatic video rendering framework that is actually fast",
+      "stars": 4753,
+      "forks": 129,
+      "stars_gained": 1310,
+      "forks_gained": 6,
+      "score": 10494,
+      "created_at": "2021-11-22T14:40:26Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "KevRojo/Dulus",
+      "slug": "KevRojo__Dulus",
+      "github_url": "https://github.com/KevRojo/Dulus",
+      "trendshift_url": "https://trendshift.io/repositories/28401",
+      "language": "Python",
+      "description": "Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus",
+      "stars": 2400,
+      "forks": 53,
+      "stars_gained": 1070,
+      "forks_gained": 3,
+      "score": 8566,
+      "created_at": "2026-05-05T05:13:43Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "microsoft/FreeHand",
+      "slug": "microsoft__FreeHand",
+      "github_url": "https://github.com/microsoft/FreeHand",
+      "trendshift_url": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "description": "",
+      "stars": 1077,
+      "forks": 57,
+      "stars_gained": 960,
+      "forks_gained": 51,
+      "score": 7787,
+      "created_at": "2026-11-17T09:07:41Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "janestreet/agent_skills",
+      "slug": "janestreet__agent_skills",
+      "github_url": "https://github.com/janestreet/agent_skills",
+      "trendshift_url": "https://trendshift.io/repositories/340099",
+      "language": "",
+      "description": "Agent skills",
+      "stars": 15257,
+      "forks": 1005,
+      "stars_gained": 1109,
+      "forks_gained": 37,
+      "score": 6929,
+      "created_at": "2026-11-03T16:50:21Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "VoltAgent/awesome-design-md",
+      "slug": "VoltAgent__awesome-design-md",
+      "github_url": "https://github.com/VoltAgent/awesome-design-md",
+      "trendshift_url": "https://trendshift.io/repositories/25016",
+      "language": "",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 132129,
+      "forks": 15138,
+      "stars_gained": 864,
+      "forks_gained": 17,
+      "score": 6477,
+      "created_at": "2026-03-31T16:37:01Z",
+      "tags": [
+        "AI skills",
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "laravel/go",
+      "slug": "laravel__go",
+      "github_url": "https://github.com/laravel/go",
+      "trendshift_url": "https://trendshift.io/repositories/393905",
+      "language": "Go",
+      "description": "Laravel Go is a full-stack web framework for ambitious applications.",
+      "stars": 1245,
+      "forks": 36,
+      "stars_gained": 755,
+      "forks_gained": 22,
+      "score": 6084,
+      "created_at": "2026-11-10T00:28:49Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 154093,
+      "forks": 10788,
+      "stars_gained": 2589,
+      "forks_gained": 33,
+      "score": 5821,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "Nutlope/hallmark",
+      "slug": "Nutlope__hallmark",
+      "github_url": "https://github.com/Nutlope/hallmark",
+      "trendshift_url": "https://trendshift.io/repositories/33587",
+      "language": "CSS",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "stars": 66158,
+      "forks": 3768,
+      "stars_gained": 987,
+      "forks_gained": 12,
+      "score": 5292,
+      "created_at": "2026-04-27T20:47:10Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "isaac-btw/AmericasLauncher",
+      "slug": "isaac-btw__AmericasLauncher",
+      "github_url": "https://github.com/isaac-btw/AmericasLauncher",
+      "trendshift_url": "https://trendshift.io/repositories/380102",
+      "language": "C#",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "stars": 1229,
+      "forks": 85,
+      "stars_gained": 619,
+      "forks_gained": 33,
+      "score": 5018,
+      "created_at": "2026-11-25T11:02:41Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "dickwu/apple-design-skill",
+      "slug": "dickwu__apple-design-skill",
+      "github_url": "https://github.com/dickwu/apple-design-skill",
+      "trendshift_url": "https://trendshift.io/repositories/226806",
+      "language": "JavaScript",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "stars": 5262,
+      "forks": 392,
+      "stars_gained": 470,
+      "forks_gained": 14,
+      "score": 3788,
+      "created_at": "2026-02-27T21:02:01Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "l0ng-ai/openidea",
+      "slug": "l0ng-ai__openidea",
+      "github_url": "https://github.com/l0ng-ai/openidea",
+      "trendshift_url": "https://trendshift.io/repositories/316988",
+      "language": "TypeScript",
+      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "stars": 12364,
+      "forks": 1194,
+      "stars_gained": 533,
+      "forks_gained": 35,
+      "score": 3622,
+      "created_at": "2026-10-21T12:23:14Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "firecrawl/firecrawl",
+      "slug": "firecrawl__firecrawl",
+      "github_url": "https://github.com/firecrawl/firecrawl",
+      "trendshift_url": "https://trendshift.io/repositories/14644",
+      "language": "TypeScript",
+      "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+      "stars": 216188,
+      "forks": 12001,
+      "stars_gained": 850,
+      "forks_gained": 5,
+      "score": 3589,
+      "created_at": "2024-04-15T21:02:29Z",
+      "tags": [
+        "Web scraping"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "margbug01/MyDouyin",
+      "slug": "margbug01__MyDouyin",
+      "github_url": "https://github.com/margbug01/MyDouyin",
+      "trendshift_url": "https://trendshift.io/repositories/381502",
+      "language": "Go",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "stars": 1032,
+      "forks": 103,
+      "stars_gained": 439,
+      "forks_gained": 28,
+      "score": 3578,
+      "created_at": "2026-11-15T15:51:05Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "tyr0nsur/Darner",
+      "slug": "tyr0nsur__Darner",
+      "github_url": "https://github.com/tyr0nsur/Darner",
+      "trendshift_url": "https://trendshift.io/repositories/393147",
+      "language": "Rust",
+      "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository.",
+      "stars": 597,
+      "forks": 36,
+      "stars_gained": 441,
+      "forks_gained": 22,
+      "score": 3572,
+      "created_at": "2026-11-25T00:06:55Z",
+      "tags": [
+        "Emulator"
+      ],
+      "social": []
+    },
+    {
+      "rank": 17,
+      "full_name": "lemomo-ai/lemo-opuscar",
+      "slug": "lemomo-ai__lemo-opuscar",
+      "github_url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "trendshift_url": "https://trendshift.io/repositories/262645",
+      "language": "JavaScript",
+      "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
+      "stars": 24908,
+      "forks": 3301,
+      "stars_gained": 670,
+      "forks_gained": 49,
+      "score": 3403,
+      "created_at": "2026-09-26T10:10:41Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "obra/superpowers",
+      "slug": "obra__superpowers",
+      "github_url": "https://github.com/obra/superpowers",
+      "trendshift_url": "https://trendshift.io/repositories/17415",
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 332213,
+      "forks": 31562,
+      "stars_gained": 829,
+      "forks_gained": 9,
+      "score": 3098,
+      "created_at": "2025-10-09T19:45:18Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "luka0x12/Lyra",
+      "slug": "luka0x12__Lyra",
+      "github_url": "https://github.com/luka0x12/Lyra",
+      "trendshift_url": "https://trendshift.io/repositories/394017",
+      "language": "Python",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 400,
+      "forks": 17,
+      "stars_gained": 501,
+      "forks_gained": 17,
+      "score": 3031,
+      "created_at": "2026-12-02T20:52:39Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "Continuum-AI-Corp/OrcaRouter-Lite",
+      "slug": "Continuum-AI-Corp__OrcaRouter-Lite",
+      "github_url": "https://github.com/Continuum-AI-Corp/OrcaRouter-Lite",
+      "trendshift_url": "https://trendshift.io/repositories/58038",
+      "language": "Python",
+      "description": "Self-hosted LLM router with a managed safety net. OpenAI-compatible. BYOK. Single-workspace. Streaming. For more advanced routing choose hosted OrcaRouter",
+      "stars": 3898,
+      "forks": 580,
+      "stars_gained": 374,
+      "forks_gained": 0,
+      "score": 2992,
+      "created_at": "2026-05-03T00:28:42Z",
+      "tags": [
+        "LLM gateway"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "XiaoYouChR/Ghost-Downloader-3",
+      "slug": "XiaoYouChR__Ghost-Downloader-3",
+      "github_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "trendshift_url": "https://trendshift.io/repositories/13847",
+      "language": "Python",
+      "description": "The only downloader you need. 下载器的集大成者。",
+      "stars": 24219,
+      "forks": 1738,
+      "stars_gained": 747,
+      "forks_gained": 9,
+      "score": 2980,
+      "created_at": "2023-08-16T04:23:44Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "slug": "Futureppo__fuck_baidunetdisk",
+      "github_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "trendshift_url": "https://trendshift.io/repositories/392561",
+      "language": "Go",
+      "description": "去你妈的限速，百度网盘不限速下载！",
+      "stars": 777,
+      "forks": 178,
+      "stars_gained": 357,
+      "forks_gained": 40,
+      "score": 2936,
+      "created_at": "2026-11-30T11:52:19Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 338558,
+      "forks": 30296,
+      "stars_gained": 711,
+      "forks_gained": 14,
+      "score": 2846,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "baidu/Unlimited-SVG",
+      "slug": "baidu__Unlimited-SVG",
+      "github_url": "https://github.com/baidu/Unlimited-SVG",
+      "trendshift_url": "https://trendshift.io/repositories/390540",
+      "language": "Python",
+      "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+      "stars": 2513,
+      "forks": 182,
+      "stars_gained": 504,
+      "forks_gained": 35,
+      "score": 2833,
+      "created_at": "2026-11-25T03:33:15Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "ersinkoc/phonebox",
+      "slug": "ersinkoc__phonebox",
+      "github_url": "https://github.com/ersinkoc/phonebox",
+      "trendshift_url": "https://trendshift.io/repositories/345967",
+      "language": "JavaScript",
+      "description": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+      "stars": 11360,
+      "forks": 1196,
+      "stars_gained": 663,
+      "forks_gained": 25,
+      "score": 2817,
+      "created_at": "2026-11-07T16:45:16Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    }
+  ]
+}

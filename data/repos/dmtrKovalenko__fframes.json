@@ -1,0 +1,58 @@
+{
+  "full_name": "dmtrKovalenko/fframes",
+  "analyzed_at": "2026-12-03",
+  "title_ja": "コードで動画を作る高速Rustフレームワーク",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "コードから動画をレンダリングするRust製フレームワーク。AIエージェントに動画を書かせる使い方を想定し、Remotionの30倍以上の速さを謳う。各フレームはSVGツリーとして記述する。",
+  "features": [
+    "svgr!マクロによるSVGベースのフレーム記述",
+    "タイムラインとイージングによるアニメーション指定",
+    "リアルタイムプレビュー",
+    "AIエージェント用skillの提供",
+    "高速なレンダリング"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npx skills addでエージェント用skillを追加し、作りたい動画を依頼する",
+      "または cargo install でcargo-fframesを導入",
+      "cargo fframes newでプロジェクトを作成",
+      "cargo run --release -- previewでプレビューしながら調整"
+    ],
+    "code": "npx skills add https://fframes.studio\ncargo install --locked cargo-fframes\ncargo fframes new my-video\ncd my-video && cargo run --release -- preview"
+  },
+  "effects": [
+    "動画制作の反復を高速化",
+    "レンダリング時間を短縮（Remotion比30倍超とREADMEに記載）",
+    "エージェント任せでコードから動画を量産できる",
+    "プレビューで調整しながら仕上げられる"
+  ],
+  "domains": [
+    {
+      "area": "マーケティング",
+      "example": "製品紹介のモーション動画を自動生成"
+    },
+    {
+      "area": "教育",
+      "example": "解説アニメーションをコードで作成"
+    },
+    {
+      "area": "SNS運用",
+      "example": "縦型・正方形など複数フォーマットを一括出力"
+    },
+    {
+      "area": "データ可視化",
+      "example": "データから動画レポートを生成"
+    }
+  ],
+  "target_users": "動画をコードで量産・自動化したいRust開発者やエージェント利用者。",
+  "cautions": [
+    "速度比較はREADMEの主張で条件は要確認",
+    "ビルドにffmpegなど外部ライブラリが必要になる場合がある",
+    "Rustの知識があると調整しやすい"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

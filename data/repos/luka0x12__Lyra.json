@@ -1,0 +1,57 @@
+{
+  "full_name": "luka0x12/Lyra",
+  "analyzed_at": "2026-12-03",
+  "title_ja": "RTX 3060 Tiで鍛えた3.26億パラメータLLM",
+  "category": "研究・学術",
+  "summary_ja": "14歳の作者がRTX 3060 Ti 1枚でゼロから学習した、3.26億パラメータのデコーダ型Transformer。事前学習、SFT、ターミナルチャットまでの全パイプラインを公開している。",
+  "features": [
+    "64億トークンでの事前学習",
+    "約7.8万件でのSFT",
+    "独自のGPT構造（RMSNorm、SwiGLUなど）",
+    "ターミナルチャットUI",
+    "9件のバグを記録した失敗台帳"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Hugging FaceからInstructモデルを取得",
+      "依存ライブラリをインストール",
+      "chat.pyを起動して対話"
+    ],
+    "code": "git clone https://huggingface.co/luka0x12/Lyra-326M-Instruct\ncd Lyra-326M-Instruct\npip install torch sentencepiece safetensors numpy\npython chat.py"
+  },
+  "effects": [
+    "小規模GPUでのLLM学習の具体例を学べる",
+    "学習パイプライン全体を参照できる",
+    "失敗事例から落とし穴を把握できる",
+    "小型モデルを手元で動かせる"
+  ],
+  "domains": [
+    {
+      "area": "教育",
+      "example": "LLMの学習工程の教材"
+    },
+    {
+      "area": "個人研究",
+      "example": "限られたGPUでの事前学習の再現"
+    },
+    {
+      "area": "ホビー開発",
+      "example": "ローカルチャットの試作"
+    },
+    {
+      "area": "研究",
+      "example": "小型モデルの検証"
+    }
+  ],
+  "target_users": "少ない計算資源でLLMを一から作ってみたい学習者・個人開発者。",
+  "cautions": [
+    "小型モデルのため回答品質には限界がある",
+    "公開直後の新しいリポジトリ",
+    "ライセンスはリポジトリで確認が必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

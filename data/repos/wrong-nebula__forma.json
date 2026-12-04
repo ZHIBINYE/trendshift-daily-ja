@@ -1,0 +1,58 @@
+{
+  "full_name": "wrong-nebula/forma",
+  "analyzed_at": "2026-12-03",
+  "title_ja": "AIエージェント向け超軽量3Dモデリング",
+  "category": "AIエージェント",
+  "summary_ja": "ヘッドレスBlenderの3Dモデリング機能をAIエージェント向けにRustで書き直した、1.7MB程度の単一バイナリ。CLI・WASM・MCPサーバーとして使え、宣言的なパイプ言語でモデルを組み立てる。",
+  "features": [
+    "Forma-Pipe言語による宣言的な3D形状の記述",
+    "ブーリアン演算・ベベル・ロフトなどの形状カーネル",
+    "GPU不要のスタジオ風PNGレンダリングと寸法付きSVG図面",
+    "glb・obj・stl・step・3mfなどの入出力",
+    "MCPサーバーとしてエージェントから直接呼び出し可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npxでWASM版を実行するか、リポジトリをcloneしてcargo buildする",
+      "Forma-Pipe形式のスクリプトを用意する",
+      "forma evalでglbなどへ書き出し、レンダリング画像や図面も同時に出力",
+      "MCPサーバーとしてエージェントに接続して使う"
+    ],
+    "code": "npx -y forma-3d eval --strict --out flange.glb --render flange.png --draw flange.svg script.forma\n# または\ngit clone https://github.com/wrong-nebula/forma.git\ncd forma\ncargo build --release"
+  },
+  "effects": [
+    "Blender導入に比べ起動が大幅に速く、README掲載値で約77〜89倍",
+    "インストール容量と使用メモリを大きく削減",
+    "エージェントの出力トークンを削減し成功率を向上（README記載のベンチマーク値）",
+    "インデックス指定に頼らない意味的セレクタで編集ミスを減らせる"
+  ],
+  "domains": [
+    {
+      "area": "製造・設計",
+      "example": "フランジなど機械部品の形状をスクリプトで生成し図面を出力"
+    },
+    {
+      "area": "3Dプリント",
+      "example": "stl・3mfを自動生成して造形データを量産"
+    },
+    {
+      "area": "ゲーム・CG制作",
+      "example": "アセットの簡易モデルをエージェントに作らせる"
+    },
+    {
+      "area": "EC・プロダクト",
+      "example": "商品の3Dプレビュー用glbを自動生成"
+    }
+  ],
+  "target_users": "3Dモデリング作業をAIエージェントに任せたい開発者・デザイナー。",
+  "cautions": [
+    "ベンチマーク値はREADME自身の主張で、独立検証されたものではない",
+    "STEP出力は平面ポリゴンのみの簡易形式で、円柱やNURBSは扱えない",
+    "公開直後の新しいリポジトリで成熟度は未知"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

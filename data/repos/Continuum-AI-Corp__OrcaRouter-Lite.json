@@ -1,0 +1,58 @@
+{
+  "full_name": "Continuum-AI-Corp/OrcaRouter-Lite",
+  "analyzed_at": "2026-12-03",
+  "title_ja": "コーディングエージェントの予算管理ルーター",
+  "category": "AI開発ツール",
+  "summary_ja": "Claude CodeやCodexなどのコーディングエージェントの利用料を可視化し上限を設けるツール。個人向けメニューバーアプリと、チーム向けのセルフホスト型OpenAI互換ルーターがある。プロンプトは手元から外に出ないと説明する。",
+  "features": [
+    "日次予算に対する利用額の表示",
+    "多数のコーディングエージェントに対応",
+    "OpenAI互換のセルフホストルーター",
+    "自分のAPIキー（BYOK）利用とストリーミング",
+    "メニューバーアプリ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "macOSならbrewでデスクトップアプリを導入、またはdocker composeでルーターを起動",
+      "自分のAPIキーを設定",
+      "エージェントの接続先をルーターへ向ける",
+      "予算を設定して利用額を確認"
+    ],
+    "code": "brew install --cask continuum-ai-corp/tap/orcarouter-lite\n# または\ndocker compose up"
+  },
+  "effects": [
+    "エージェントの費用の使い過ぎを防ぐ",
+    "プロバイダー横断で費用を把握",
+    "チームで共通の上限を運用",
+    "障害時のフォールバックで安定性を高める"
+  ],
+  "domains": [
+    {
+      "area": "開発チーム",
+      "example": "メンバー全体のAI利用費に上限設定"
+    },
+    {
+      "area": "個人開発",
+      "example": "日次予算を決めて安心して利用"
+    },
+    {
+      "area": "スタートアップ",
+      "example": "複数プロバイダーの費用を一元管理"
+    },
+    {
+      "area": "社内基盤",
+      "example": "OpenAI互換の共通ゲートウェイ"
+    }
+  ],
+  "target_users": "AIコーディングエージェントのコストを管理したい個人・チーム。",
+  "cautions": [
+    "APIキーを預かるためセルフホスト環境のセキュリティ管理が必要",
+    "Dockerイメージは次回リリースで公開予定との記載があり、整合を確認する",
+    "上位機能は別のホスト版（OrcaRouter）側"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

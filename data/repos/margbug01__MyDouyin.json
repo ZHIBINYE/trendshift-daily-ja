@@ -1,0 +1,61 @@
+{
+  "full_name": "margbug01/MyDouyin",
+  "analyzed_at": "2026-12-03",
+  "title_ja": "動画7サービス対応の軽量デスクトップ",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "抖音（Douyin）・TikTok・Bilibili・YouTubeなど7種の動画サービスを1つのウィンドウで見られる、GoとMyGo製のネイティブデスクトップクライアント。Electronやエミュレータを使わず、システムのハードウェアデコードで再生する。",
+  "features": [
+    "抖音・紅果短劇・TikTok・Bilibili・YouTubeなど7モード",
+    "非Electronの軽量ネイティブ実装",
+    "弾幕・コメント表示",
+    "ログイン不要で閲覧可能なモードが多い",
+    "macOS・Windowsに対応（Linux・Android TVは実験的）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "GitHub Releasesから自分のOS用インストーラーを入手",
+      "インストールして起動",
+      "SmartScreenやGatekeeperの警告が出たら手順に従い許可",
+      "好みのモードを選んで視聴"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "複数の動画サービスを一つのアプリで視聴",
+    "Electron版より軽く動く（READMEの主張）",
+    "FFmpegなど追加ソフトが不要",
+    "海外サービスだけ個別にプロキシ経由にできる"
+  ],
+  "domains": [
+    {
+      "area": "個人の動画視聴",
+      "example": "PCで抖音や短編ドラマを見る"
+    },
+    {
+      "area": "語学学習",
+      "example": "複数国の動画で言語に触れる"
+    },
+    {
+      "area": "リサーチ",
+      "example": "各国のトレンド動画を確認"
+    },
+    {
+      "area": "デスクトップアプリ開発",
+      "example": "GoとMyGoの実装例として参照"
+    }
+  ],
+  "target_users": "PCで複数国の動画サービスを手軽に見たい中国語圏コンテンツの視聴者。",
+  "cautions": [
+    "非公式クライアントで、各サービスの利用規約に抵触する可能性がある",
+    "配布はインストーラーのダウンロード実行形式で、未署名の警告を回避する操作が案内されている。公式Releasesから入手し、SHA256を確認する",
+    "一部モードは外部のプロキシや第三者の配信元に依存する"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "配布の中心がReleasesのexe・dmgなどのバイナリで、未署名警告の回避操作を案内している",
+      "非公式に各動画サービスへアクセスするクライアント"
+    ]
+  }
+}
