@@ -1,0 +1,57 @@
+{
+  "title_ja": "金融リサーチ向けマルチエージェント端末",
+  "category": "AIエージェント",
+  "summary_ja": "株式・マクロ・クオンツ・リスクの専門エージェントが連携して金融リサーチを行うターミナル型ツール。論文 arXiv:2412.20138 に基づく。調査と回答を行うもので、売買注文は出さない。",
+  "features": [
+    "Equity Research・Macro・Quant・Risk の専門エージェント",
+    "DCF・決算レビュー・リスク評価などのスキル",
+    "Markdown でエージェント／スキルを追加可能",
+    "OpenAI・Anthropic・Google・DeepSeek・Ollama など複数プロバイダ対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Tauric の API キーを作成（他社モデルなら各社のキー）",
+      "インストーラまたは npm でインストール",
+      "tradingagents を起動",
+      "質問を入力してリサーチを開始"
+    ],
+    "code": "curl -fsSL https://tauric.ai/tradingagents/install.sh | sh\n# または\nnpm i -g @tauric/tradingagents\ntradingagents"
+  },
+  "effects": [
+    "企業分析・バリュエーションの下調べ時間を短縮",
+    "マクロとリスクの観点を並行して整理",
+    "定型リサーチ手順をスキルとして再利用",
+    "ローカルモデルでも動かせる"
+  ],
+  "domains": [
+    {
+      "area": "証券・投資調査",
+      "example": "決算プレビューと企業スナップショットの作成"
+    },
+    {
+      "area": "資産運用",
+      "example": "ポートフォリオレビューとリスク評価の下書き"
+    },
+    {
+      "area": "事業会社の財務・IR",
+      "example": "競合の財務比較とセクターレビュー"
+    },
+    {
+      "area": "金融教育・研究",
+      "example": "エージェント型金融リサーチの手法を学ぶ"
+    }
+  ],
+  "target_users": "金融リサーチを AI で効率化したいアナリスト・個人投資家・研究者。",
+  "cautions": [
+    "投資判断の根拠にせず、出力は必ず自分で検証すること",
+    "売買は行わないが、出力の誤りによる損失リスクは利用者の責任",
+    "Tauric 利用時は API キー（アカウント）が必要。install.sh のパイプ実行は内容確認を推奨"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "full_name": "TauricResearch/TradingAgents",
+  "analyzed_at": "2026-12-04"
+}

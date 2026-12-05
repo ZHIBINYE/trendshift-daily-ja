@@ -1,0 +1,57 @@
+{
+  "title_ja": "mpv ベースの Rust 製メディアプレイヤー",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Rust と Slint で作られ、mpv を再生エンジンに使う Linux / macOS / Windows 対応のメディアプレイヤー。Jellyfin クライアントとアカウント不要の YouTube クライアントを備える。機能は開発途中。",
+  "features": [
+    "mpv による再生とハードウェアデコード",
+    "プレイリスト・チャプター・字幕の自動検出",
+    "mpv の input.conf 形式のキーバインド（IINA 用も利用可）",
+    "Jellyfin と YouTube クライアント",
+    "patina:// リンクと再生履歴"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README の案内でビルドまたは配布物を入手",
+      "動画や音楽を開く",
+      "プレファレンスでキーバインドや字幕を設定",
+      "Jellyfin サーバや YouTube を追加"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "軽快なプレイヤーで動画・音楽を再生",
+    "自宅の Jellyfin サーバと同じ画面で視聴",
+    "IINA 風の設定を他 OS でも再現"
+  ],
+  "domains": [
+    {
+      "area": "ホームメディア",
+      "example": "Jellyfin の映画・音楽を一つのアプリで再生"
+    },
+    {
+      "area": "語学学習",
+      "example": "字幕の自動検出と A-B ループで反復視聴"
+    },
+    {
+      "area": "動画編集の素材確認",
+      "example": "トラックやコーデックを Media Info で確認"
+    },
+    {
+      "area": "Linux デスクトップ",
+      "example": "mpv 資産を活かした GUI プレイヤー"
+    }
+  ],
+  "target_users": "mpv の再生品質と GUI の使いやすさを両立させたい利用者。",
+  "cautions": [
+    "機能は開発途中で、macOS は未検証の項目がある",
+    "視聴するコンテンツの権利は利用者が確認すること",
+    "インストール手順は README 本文の続きで確認が必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "full_name": "jzbz/patina",
+  "analyzed_at": "2026-12-04"
+}

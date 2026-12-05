@@ -1,0 +1,57 @@
+{
+  "title_ja": "AIによる解析から自社成果物を守る防御ツール",
+  "category": "セキュリティ",
+  "summary_ja": "JS/TS・Electron ASAR・WASM・ネイティブバイナリなど26形式の成果物に、形式ごとのダミー構造（デコイ）を加える Node.js 製 CLI / MCP サーバ。AI リバースエンジニアリング・エージェントによる解析を遅く、高コストにすることを狙う。暗号化ではなく、解析コストを上げる防御と README に明記。",
+  "features": [
+    "26種類の成果物形式に対応したハードニング",
+    "31個の MCP ツールでコーディングエージェントから操作可能",
+    "Vite などのバンドラープラグイン",
+    "--dry-run・--apply・--restore による安全な適用と復元"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js（^22.23.4 または 24 以上）を用意し、先にプロジェクトをビルド",
+      "harden --dry-run で対象ファイルを確認",
+      "harden で .bla-hardened/ に出力",
+      "--apply で反映し、自分のテストを実行。問題があれば --restore"
+    ],
+    "code": "npx -y bla-agents@3.8.0 harden . --dry-run\nnpx -y bla-agents@3.8.0 harden .\nnpx -y bla-agents@3.8.0 harden . --apply"
+  },
+  "effects": [
+    "クライアント側に置く独自ロジックの解析コストを引き上げ",
+    "AI 解析エージェントのトークン消費を増やす（README の研究では 1.86〜3.58 倍）",
+    "ビルド後の成果物に後付けで防御を追加",
+    "適用前のプレビューと復元で運用リスクを低減"
+  ],
+  "domains": [
+    {
+      "area": "Webフロントエンド開発",
+      "example": "ビルド済み JS に独自アルゴリズムが含まれる SaaS の配布物を保護"
+    },
+    {
+      "area": "デスクトップアプリ開発",
+      "example": "Electron アプリの ASAR を難読化して配布"
+    },
+    {
+      "area": "モバイルアプリ開発",
+      "example": "Android DEX に含まれるライセンス判定ロジックの保護"
+    },
+    {
+      "area": "AI モデル配布",
+      "example": "GGUF / Safetensors 形式の成果物に防御を追加"
+    }
+  ],
+  "target_users": "クライアント端末に独自ロジックを配布する開発者・プロダクトチーム。",
+  "cautions": [
+    "自分が所有、または改変・配布の権限を持つソフトウェアにのみ使うこと",
+    "秘密鍵や API キーの秘匿にはならない。サーバ側管理が前提",
+    "成果物サイズや起動時間が増える可能性があり、必ず自前のテストを行うこと"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "full_name": "qybaihe/bla",
+  "analyzed_at": "2026-12-04"
+}

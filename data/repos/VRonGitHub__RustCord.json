@@ -1,0 +1,57 @@
+{
+  "title_ja": "Rust 製の軽量な非公式 Discord クライアント",
+  "category": "その他",
+  "summary_ja": "Electron を使わない Rust 製のネイティブ Discord クライアント（Windows / Linux / macOS）。待機時 RAM 約 50MB をうたう。非公式で、Discord 利用規約に反しアカウントが警告・制限される可能性を README 自身が警告している。",
+  "features": [
+    "ネイティブ単一プロセスで軽量",
+    "Discord に近い UI",
+    "音声通話・Rich Presence",
+    "Rencord（拡張）",
+    "Windows は画面共有・カメラ対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releases から OS に合うファイルを入手",
+      "SHA-256 を照合",
+      "Windows はインストーラを実行、Linux は install.sh、macOS は dmg を使用",
+      "Discord アカウントでログイン"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "クライアントのメモリ使用量を抑えられる",
+    "低スペック PC でも軽快に使える",
+    "拡張で見た目や機能を調整"
+  ],
+  "domains": [
+    {
+      "area": "低スペック PC",
+      "example": "古い PC で Discord を軽く動かす"
+    },
+    {
+      "area": "Rust 学習",
+      "example": "egui ネイティブアプリの実装例を読む"
+    },
+    {
+      "area": "コミュニティ運営",
+      "example": "常駐型クライアントとして利用"
+    }
+  ],
+  "target_users": "Electron 版が重いと感じるが、規約上のリスクを承知できる Discord 利用者。",
+  "cautions": [
+    "サードパーティクライアントは Discord 利用規約違反でアカウント停止の可能性（README も警告）",
+    "インストーラは署名・公証なし。SmartScreen / Gatekeeper の警告を回避させる手順がある",
+    "ライセンスは PolyForm Noncommercial（商用不可）。作成から数日の新しいプロジェクト"
+  ],
+  "license": "PolyForm Noncommercial",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "署名なしの exe / dmg を実行させる形式で、OS の警告を回避する手順を案内",
+      "作成が2026-12-02で、数日しか経っていない",
+      "ログイン情報を扱う非公式クライアント"
+    ]
+  },
+  "full_name": "VRonGitHub/RustCord",
+  "analyzed_at": "2026-12-04"
+}

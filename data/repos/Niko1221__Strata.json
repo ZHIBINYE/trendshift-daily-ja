@@ -1,0 +1,60 @@
+{
+  "title_ja": "手元のPCで動かすローカルLLM推論エンジン",
+  "category": "AI開発ツール",
+  "summary_ja": "Qwen や Hy4 などの LLM を一般的な GPU / Mac で動かす C++ 製の推論エンジンとデスクトップアプリ。OpenAI / Anthropic 互換 API をローカルに立て、Claude Code・Codex CLI などから使える。アカウント不要を謳う。",
+  "features": [
+    "Windows / Linux / Mac 向けデスクトップアプリとターミナル版",
+    "OpenAI・Anthropic 互換のローカル API",
+    "VRAM 容量に合わせたモデルパック（Compact / Balanced / Ultra）",
+    "NVIDIA・AMD・Intel Arc・Apple Silicon に対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releases からインストーラを入手、またはターミナル版をインストール",
+      "strata launch を実行",
+      "案内に従いモデルをダウンロードして起動",
+      "対応ツールからローカル API を指定して利用"
+    ],
+    "code": "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\nstrata launch"
+  },
+  "effects": [
+    "クラウドに送らずローカルで LLM を実行できる",
+    "6 GiB 程度の GPU や 16 GiB の Mac でも起動を試せる",
+    "既存のコーディングツールを API 差し替えだけで利用",
+    "API 利用料を抑えられる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "社外にコードを出せない案件で Claude Code 等をローカルモデルに接続"
+    },
+    {
+      "area": "個人利用",
+      "example": "ゲーミング PC でチャットや画像入力を試す"
+    },
+    {
+      "area": "研究・検証",
+      "example": "量子化パックの精度・速度を自分のハードで比較"
+    },
+    {
+      "area": "社内 PoC",
+      "example": "OpenAI 互換 API として社内ツールのバックエンドに試験利用"
+    }
+  ],
+  "target_users": "手元の GPU / Mac でオープンモデルを動かしたい開発者・愛好家。",
+  "cautions": [
+    "実行形式のインストーラや curl | sh / irm | iex 形式のスクリプトを取得して実行する。内容を確認してから使うこと",
+    "作成（2026-09）から約2か月でスターが約5万と急増しており、実際の評価は自分で確認するのが望ましい",
+    "モデルごとにライセンス・必要メモリが異なる"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "配布が exe / AppImage / dmg のインストーラとスクリプト実行形式（Releases 経由）",
+      "作成から約2か月でスターが約5万と急増している"
+    ]
+  },
+  "full_name": "Niko1221/Strata",
+  "analyzed_at": "2026-12-04"
+}

@@ -1,0 +1,60 @@
+{
+  "title_ja": "Burp Suite 風のオープンな Web 診断スイート",
+  "category": "セキュリティ",
+  "summary_ja": "OWASP ZAP のエンジン上に、Burp Suite に近い操作感（傍受プロキシ、Repeater、Intruder、Collaborator）を載せた AGPL-3.0 の Web アプリ診断ツール。AI 機能は設計上搭載しないと明記。Linux 向け。",
+  "features": [
+    "傍受プロキシと HTTP 履歴",
+    "Repeater・Intruder・Collaborator",
+    "サイトマップとスコープ管理",
+    "ZAP エンジンによる自動スキャン",
+    "全リクエストのログ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "AppImage をダウンロード",
+      "実行権限を付与",
+      "起動してブラウザのプロキシを設定",
+      "スコープを設定してクロール・診断"
+    ],
+    "code": "f=opensuite-x86_64.appimage \\\n  && wget https://github.com/scottsturrock/open-suite/releases/latest/download/$f \\\n  && chmod +x $f \\\n  && ./$f"
+  },
+  "effects": [
+    "商用ツールなしで Burp 風のワークフローを利用",
+    "手動診断と自動診断を1つの画面で実施",
+    "診断の全通信をログで追跡"
+  ],
+  "domains": [
+    {
+      "area": "脆弱性診断",
+      "example": "自社 Web アプリの手動・自動診断"
+    },
+    {
+      "area": "バグバウンティ",
+      "example": "許可されたスコープ内での検証"
+    },
+    {
+      "area": "AppSec",
+      "example": "CI 前のリクエスト改変テスト"
+    },
+    {
+      "area": "セキュリティ教育",
+      "example": "プロキシ診断の演習環境"
+    }
+  ],
+  "target_users": "商用ライセンスなしでプロキシ型の Web 診断を行いたい診断者・学生。",
+  "cautions": [
+    "許可された対象にのみ使用すること。無許可の診断は不正アクセスにあたり得る",
+    "Releases の AppImage をダウンロードして実行する形式。入手元を確認すること",
+    "作成から約2か月の新しいプロジェクトで成熟度は未知。AGPL-3.0"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "配布が Releases の AppImage をダウンロードして実行する形式",
+      "作成（2026-10）から約2か月で成長が急"
+    ]
+  },
+  "full_name": "scottsturrock/open-suite",
+  "analyzed_at": "2026-12-04"
+}

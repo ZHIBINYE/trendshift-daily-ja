@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-04",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "wrong-nebula/forma",
+      "slug": "wrong-nebula__forma",
+      "github_url": "https://github.com/wrong-nebula/forma",
+      "trendshift_url": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 7628,
+      "forks": 582,
+      "stars_gained": 2684,
+      "forks_gained": 187,
+      "score": 18934,
+      "created_at": "2026-12-02T18:09:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "VoltAgent/awesome-design-md",
+      "slug": "VoltAgent__awesome-design-md",
+      "github_url": "https://github.com/VoltAgent/awesome-design-md",
+      "trendshift_url": "https://trendshift.io/repositories/25016",
+      "language": "",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 133250,
+      "forks": 15220,
+      "stars_gained": 1217,
+      "forks_gained": 10,
+      "score": 9537,
+      "created_at": "2026-03-31T16:37:01Z",
+      "tags": [
+        "AI skills",
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "luka0x12/Lyra",
+      "slug": "luka0x12__Lyra",
+      "github_url": "https://github.com/luka0x12/Lyra",
+      "trendshift_url": "https://trendshift.io/repositories/394017",
+      "language": "Python",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
+      "stars": 1351,
+      "forks": 131,
+      "stars_gained": 860,
+      "forks_gained": 74,
+      "score": 7028,
+      "created_at": "2026-12-02T20:52:39Z",
+      "tags": [
+        "LLM training"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "mxhm11cr/WSM",
+      "slug": "mxhm11cr__WSM",
+      "github_url": "https://github.com/mxhm11cr/WSM",
+      "trendshift_url": "https://trendshift.io/repositories/392740",
+      "language": "C++",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "stars": 3124,
+      "forks": 181,
+      "stars_gained": 983,
+      "forks_gained": 44,
+      "score": 6897,
+      "created_at": "2026-12-02T08:36:55Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "dickwu/apple-design-skill",
+      "slug": "dickwu__apple-design-skill",
+      "github_url": "https://github.com/dickwu/apple-design-skill",
+      "trendshift_url": "https://trendshift.io/repositories/226806",
+      "language": "JavaScript",
+      "description": "Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+      "stars": 6049,
+      "forks": 447,
+      "stars_gained": 792,
+      "forks_gained": 30,
+      "score": 6396,
+      "created_at": "2026-02-27T21:02:01Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "microsoft/FreeHand",
+      "slug": "microsoft__FreeHand",
+      "github_url": "https://github.com/microsoft/FreeHand",
+      "trendshift_url": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "description": "",
+      "stars": 1708,
+      "forks": 133,
+      "stars_gained": 617,
+      "forks_gained": 47,
+      "score": 5032,
+      "created_at": "2026-11-17T09:07:41Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "tyr0nsur/Darner",
+      "slug": "tyr0nsur__Darner",
+      "github_url": "https://github.com/tyr0nsur/Darner",
+      "trendshift_url": "https://trendshift.io/repositories/393147",
+      "language": "Rust",
+      "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository.",
+      "stars": 1198,
+      "forks": 139,
+      "stars_gained": 593,
+      "forks_gained": 66,
+      "score": 4876,
+      "created_at": "2026-11-25T00:06:55Z",
+      "tags": [
+        "Emulator"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "qybaihe/bla",
+      "slug": "qybaihe__bla",
+      "github_url": "https://github.com/qybaihe/bla",
+      "trendshift_url": "https://trendshift.io/repositories/323569",
+      "language": "TypeScript",
+      "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+      "stars": 8179,
+      "forks": 990,
+      "stars_gained": 599,
+      "forks_gained": 28,
+      "score": 4853,
+      "created_at": "2026-10-25T05:25:45Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "EL4CTEO/fast-anything",
+      "slug": "EL4CTEO__fast-anything",
+      "github_url": "https://github.com/EL4CTEO/fast-anything",
+      "trendshift_url": "https://trendshift.io/repositories/371252",
+      "language": "Rust",
+      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R.",
+      "stars": 6431,
+      "forks": 495,
+      "stars_gained": 654,
+      "forks_gained": 39,
+      "score": 4517,
+      "created_at": "2026-11-21T14:40:27Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 156362,
+      "forks": 10948,
+      "stars_gained": 2258,
+      "forks_gained": 34,
+      "score": 4512,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "MiniMax-AI/MiniMax-M4",
+      "slug": "MiniMax-AI__MiniMax-M4",
+      "github_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "trendshift_url": "https://trendshift.io/repositories/394523",
+      "language": "",
+      "description": "",
+      "stars": 875,
+      "forks": 30,
+      "stars_gained": 546,
+      "forks_gained": 16,
+      "score": 4400,
+      "created_at": "2026-12-03T07:05:26Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "thesysdev/openui",
+      "slug": "thesysdev__openui",
+      "github_url": "https://github.com/thesysdev/openui",
+      "trendshift_url": "https://trendshift.io/repositories/22357",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "stars": 17122,
+      "forks": 1205,
+      "stars_gained": 541,
+      "forks_gained": 2,
+      "score": 4332,
+      "created_at": "2024-12-02T10:40:06Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "Niko1221/Strata",
+      "slug": "Niko1221__Strata",
+      "github_url": "https://github.com/Niko1221/Strata",
+      "trendshift_url": "https://trendshift.io/repositories/259708",
+      "language": "C++",
+      "description": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.",
+      "stars": 50986,
+      "forks": 5828,
+      "stars_gained": 630,
+      "forks_gained": 39,
+      "score": 4214,
+      "created_at": "2026-09-24T16:40:20Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 339452,
+      "forks": 30379,
+      "stars_gained": 909,
+      "forks_gained": 12,
+      "score": 4139,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "TauricResearch/TradingAgents",
+      "slug": "TauricResearch__TradingAgents",
+      "github_url": "https://github.com/TauricResearch/TradingAgents",
+      "trendshift_url": "https://trendshift.io/repositories/16192",
+      "language": "TypeScript",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "stars": 125043,
+      "forks": 25020,
+      "stars_gained": 454,
+      "forks_gained": 7,
+      "score": 3646,
+      "created_at": "2024-12-28T03:31:08Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "RX-003/g1-multiline-research",
+      "slug": "RX-003__g1-multiline-research",
+      "github_url": "https://github.com/RX-003/g1-multiline-research",
+      "trendshift_url": "https://trendshift.io/repositories/395431",
+      "language": "Shell",
+      "description": "Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单",
+      "stars": 729,
+      "forks": 357,
+      "stars_gained": 406,
+      "forks_gained": 137,
+      "score": 3522,
+      "created_at": "2026-12-03T15:07:52Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "DEEIX-AI/cpui",
+      "slug": "DEEIX-AI__cpui",
+      "github_url": "https://github.com/DEEIX-AI/cpui",
+      "trendshift_url": "https://trendshift.io/repositories/387700",
+      "language": "Rust",
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "stars": 977,
+      "forks": 43,
+      "stars_gained": 430,
+      "forks_gained": 15,
+      "score": 3475,
+      "created_at": "2026-11-28T09:44:59Z",
+      "tags": [
+        "UI framework"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "scottsturrock/open-suite",
+      "slug": "scottsturrock__open-suite",
+      "github_url": "https://github.com/scottsturrock/open-suite",
+      "trendshift_url": "https://trendshift.io/repositories/312848",
+      "language": "Java",
+      "description": "A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+      "stars": 1866,
+      "forks": 121,
+      "stars_gained": 450,
+      "forks_gained": 46,
+      "score": 3294,
+      "created_at": "2026-10-19T03:29:08Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "margbug01/MyDouyin",
+      "slug": "margbug01__MyDouyin",
+      "github_url": "https://github.com/margbug01/MyDouyin",
+      "trendshift_url": "https://trendshift.io/repositories/381502",
+      "language": "Go",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "stars": 1442,
+      "forks": 141,
+      "stars_gained": 408,
+      "forks_gained": 23,
+      "score": 3227,
+      "created_at": "2026-11-15T15:51:05Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 4102,
+      "forks": 169,
+      "stars_gained": 370,
+      "forks_gained": 9,
+      "score": 2980,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "janestreet/agent_skills",
+      "slug": "janestreet__agent_skills",
+      "github_url": "https://github.com/janestreet/agent_skills",
+      "trendshift_url": "https://trendshift.io/repositories/340099",
+      "language": "",
+      "description": "Agent skills",
+      "stars": 16001,
+      "forks": 1051,
+      "stars_gained": 732,
+      "forks_gained": 22,
+      "score": 2912,
+      "created_at": "2026-11-03T16:50:21Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "jzbz/patina",
+      "slug": "jzbz__patina",
+      "github_url": "https://github.com/jzbz/patina",
+      "trendshift_url": "https://trendshift.io/repositories/393160",
+      "language": "Rust",
+      "description": "A media player for Linux, macOS and Windows, powered by mpv, with Jellyfin and YouTube clients",
+      "stars": 526,
+      "forks": 31,
+      "stars_gained": 474,
+      "forks_gained": 23,
+      "score": 2878,
+      "created_at": "2026-10-26T21:22:37Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 23,
+      "full_name": "Nutlope/hallmark",
+      "slug": "Nutlope__hallmark",
+      "github_url": "https://github.com/Nutlope/hallmark",
+      "trendshift_url": "https://trendshift.io/repositories/33587",
+      "language": "CSS",
+      "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
+      "stars": 66864,
+      "forks": 3825,
+      "stars_gained": 690,
+      "forks_gained": 10,
+      "score": 2851,
+      "created_at": "2026-04-27T20:47:10Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "isaac-btw/AmericasLauncher",
+      "slug": "isaac-btw__AmericasLauncher",
+      "github_url": "https://github.com/isaac-btw/AmericasLauncher",
+      "trendshift_url": "https://trendshift.io/repositories/380102",
+      "language": "C#",
+      "description": "A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+      "stars": 1631,
+      "forks": 124,
+      "stars_gained": 400,
+      "forks_gained": 12,
+      "score": 2786,
+      "created_at": "2026-11-25T11:02:41Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "VRonGitHub/RustCord",
+      "slug": "VRonGitHub__RustCord",
+      "github_url": "https://github.com/VRonGitHub/RustCord",
+      "trendshift_url": "https://trendshift.io/repositories/395460",
+      "language": "Rust",
+      "description": "Unofficial Discord Client Rewritten Natively In Rust.",
+      "stars": 442,
+      "forks": 33,
+      "stars_gained": 341,
+      "forks_gained": 22,
+      "score": 2776,
+      "created_at": "2026-12-02T18:00:25Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    }
+  ]
+}
