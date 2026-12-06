@@ -1,0 +1,59 @@
+{
+  "full_name": "openai/mcpfs",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "MCPサーバーを読み取り専用ファイルシステム化",
+  "category": "AI開発ツール",
+  "summary_ja": "1つ以上のMCPサーバーを読み取り専用のファイルシステムとして公開するRust製ツール。Linux FUSEまたはvirtio-fsでマウントし、通常のUNIXツールでリソースを開き、ツールをシェルコマンドとして実行できる。",
+  "features": [
+    "FUSEによるローカルマウント",
+    "vhost-user virtio-fs経由でLinuxゲストへ提供",
+    "複数MCPサーバーのマージ表示（tools・resources・skills）",
+    "ツールを名前付きオプションまたはJSON入力で実行",
+    "Streamable HTTPとstdioのサーバーに対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux上でRustとCargoでワークスペースをビルド",
+      "マウント先ディレクトリを作成",
+      "mcpfs-fusefsでMCPサーバーのURLをマウント",
+      "toolsディレクトリのスクリプトを実行",
+      "終了時にfusermount3でアンマウント"
+    ],
+    "code": "cargo build --workspace --locked --release\nmkdir -p /tmp/openai-docs\ntarget/release/mcpfs-fusefs mount https://developers.openai.com/mcp /tmp/openai-docs\nfusermount3 -u -- /tmp/openai-docs"
+  },
+  "effects": [
+    "MCPのツールやリソースをシェルから扱える",
+    "エージェントがファイル操作の延長でMCPを利用しやすくなる",
+    "複数サーバーを1つのディレクトリ構造にまとめられる"
+  ],
+  "domains": [
+    {
+      "area": "AIエージェント開発",
+      "example": "エージェントにMCPツールをファイルとして見せる"
+    },
+    {
+      "area": "開発者ツール",
+      "example": "MCPサーバーの動作確認をシェルで実施"
+    },
+    {
+      "area": "仮想マシン運用",
+      "example": "ゲストVMへMCPのカタログを共有"
+    },
+    {
+      "area": "ドキュメント検索",
+      "example": "OpenAIドキュメントMCPをマウントして検索"
+    }
+  ],
+  "target_users": "MCPサーバーをUNIXツールやエージェントから手軽に使いたい開発者。",
+  "cautions": [
+    "開発者向けデモで本番利用は想定されないとREADMEに明記",
+    "信頼できるMCPサーバーのみ使う（マウント時にカタログが即処理される）",
+    "Bearerトークンはhttpsでのみ送る（httpでは平文）",
+    "Linux専用（FUSE 3等が必要）"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

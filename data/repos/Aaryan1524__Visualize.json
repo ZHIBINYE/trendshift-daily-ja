@@ -1,0 +1,58 @@
+{
+  "full_name": "Aaryan1524/Visualize",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "一言から対話型の可視化解説を作るスキル",
+  "category": "AI開発ツール",
+  "summary_ja": "一行の依頼から、ステップごとに進める視覚的な解説ページを生成するAgent Skill。シミュレーションモデルで検証した図や音声解説を組み合わせ、機械は3Dカットアウェイ、アルゴリズムは触れる計器風の表現にする。",
+  "features": [
+    "WebGLの3D断面図や操作可能な解説ページの生成",
+    "テスト済みシミュレーションモデルに基づく図",
+    "ヘッドレスChromeでの検証",
+    "Claude Code・Codex・Antigravityに対応",
+    "ライト／ダーク表示"
+  ],
+  "how_to_use": {
+    "steps": [
+      "使うエージェントのskillsフォルダにリポジトリをclone",
+      "クローン先でnpm installを実行",
+      "新しいエージェントセッションを開始",
+      "/visualizeに続けて解説したい内容を入力"
+    ],
+    "code": "git clone https://github.com/Aaryan1524/Visualize.git ~/.claude/skills/visualize && cd ~/.claude/skills/visualize && npm install"
+  },
+  "effects": [
+    "説明資料の作成時間を短縮",
+    "仕組みを動きで理解しやすくなる",
+    "検証工程で誤った図を減らせる",
+    "教育コンテンツの試作が簡単になる"
+  ],
+  "domains": [
+    {
+      "area": "教育",
+      "example": "ジェットエンジンなどの仕組み解説"
+    },
+    {
+      "area": "エンジニア研修",
+      "example": "アルゴリズムの動きの可視化"
+    },
+    {
+      "area": "製品説明",
+      "example": "装置の内部構造のデモ"
+    },
+    {
+      "area": "技術発信",
+      "example": "記事用のインタラクティブ図の作成"
+    }
+  ],
+  "target_users": "仕組みを視覚的に説明したい教育者・技術者・コンテンツ制作者。",
+  "cautions": [
+    "Node.js 24以上が必要",
+    "生成物の正確さは検証工程があっても最終確認が必要",
+    "Codexのサンドボックスではヘッドレス検証が制限される場合がある"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

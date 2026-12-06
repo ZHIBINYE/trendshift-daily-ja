@@ -1,0 +1,58 @@
+{
+  "full_name": "Infisical/infisical",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "シークレットや証明書を一元管理するOSS基盤",
+  "category": "セキュリティ",
+  "summary_ja": "シークレット、証明書、鍵、特権アクセス、AIエージェントのアクセスを1つのプラットフォームで管理するオープンソース基盤。クラウド版とセルフホストの両方がある。",
+  "features": [
+    "環境別のシークレット管理（バージョン管理・ローテーション）",
+    "GitHub・Vercel・AWS等へのシークレット同期",
+    "PKI／証明書管理とコード署名",
+    "ローカルのシークレット検出とpre-commitフック",
+    "Agent Vault（プロキシで認証情報を付与）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "GitとDockerを用意",
+      "リポジトリをcloneして.env.exampleを.envにコピー",
+      "docker composeで起動",
+      "http://localhost:80でアカウントを作成",
+      "必要に応じてCLIのscan機能でpre-commitフックを導入"
+    ],
+    "code": "git clone https://github.com/Infisical/infisical && cd infisical && cp .env.example .env && docker compose -f docker-compose.prod.yml up\ninfisical scan install --pre-commit-hook"
+  },
+  "effects": [
+    "シークレットの散在や漏えいリスクを減らせる",
+    "環境変数の配布と更新の手間を削減",
+    "証明書やアクセス権の運用を一元化",
+    "AIエージェントにシークレットを直接渡さずに済む"
+  ],
+  "domains": [
+    {
+      "area": "DevOps",
+      "example": "CI/CDや本番環境へのシークレット同期"
+    },
+    {
+      "area": "セキュリティ運用",
+      "example": "証明書の発行と監査ログの管理"
+    },
+    {
+      "area": "開発チーム",
+      "example": "コミット前の機密情報検出"
+    },
+    {
+      "area": "AI活用",
+      "example": "エージェントのAPIアクセスを仲介"
+    }
+  ],
+  "target_users": "シークレット管理を整えたい開発・SREチーム。",
+  "cautions": [
+    "eeディレクトリの機能は別ライセンス（Infisicalライセンス）が必要",
+    "本番運用ではセルフホストの設計と鍵管理を別途確認する"
+  ],
+  "license": "MIT（eeディレクトリを除く）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

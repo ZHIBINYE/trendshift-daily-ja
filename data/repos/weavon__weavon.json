@@ -1,0 +1,59 @@
+{
+  "full_name": "weavon/weavon",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "Rust製のPandoc互換ドキュメント変換",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "Pandoc 3.13のドロップイン置き換えを目指す、単一バイナリのRust製ドキュメント変換ツール。Markdown・HTML・Word・LaTeXなど多数の形式を変換でき、Pandoc互換モードを備える。",
+  "features": [
+    "pandocとして使える互換モード（READMEでは基準テストの99.93%一致）",
+    "TeX不要の組込みPDF出力",
+    "WebAssemblyフィルタとLua対応",
+    "weavon mcp／lsp／previewなどの周辺機能",
+    "抽出・伏せ字（redact）・本の一括ビルド"
+  ],
+  "how_to_use": {
+    "steps": [
+      "インストーラまたはHomebrewでweavonを導入",
+      "必要なら--as-pandocでpandoc互換にする",
+      "変換したいファイルを指定して形式を選ぶ",
+      "PDFは--pdf-engine=embeddedで出力",
+      "weavon initでテンプレートから始める"
+    ],
+    "code": "curl -fsSL https://weavon.org/install.sh | sh"
+  },
+  "effects": [
+    "TeXなしでPDF生成でき環境構築が軽くなる",
+    "既存のPandocスクリプトを流用できる",
+    "小さな単一バイナリで配布しやすい",
+    "AIツール向けの抽出機能を使える"
+  ],
+  "domains": [
+    {
+      "area": "技術文書",
+      "example": "Markdownから仕様書をPDF・DOCXへ変換"
+    },
+    {
+      "area": "出版",
+      "example": "1つの定義から本をEPUB・PDF化"
+    },
+    {
+      "area": "研究",
+      "example": "引用処理つきの論文作成"
+    },
+    {
+      "area": "AI活用",
+      "example": "文書のチャンク化や機密情報のマスク"
+    }
+  ],
+  "target_users": "Pandocの代替や軽量な文書変換基盤を探している開発者・書き手。",
+  "cautions": [
+    "Pandocとの差異が一部あるため、README記載の既知の差分を確認する",
+    "curlでスクリプトを取得して実行するインストールは、内容確認を推奨",
+    "新しいプロジェクトで成熟度は未知数"
+  ],
+  "license": "MIT または Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

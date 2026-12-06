@@ -1,0 +1,516 @@
+{
+  "date": "2026-12-05",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "RinDig/icm-architect",
+      "slug": "RinDig__icm-architect",
+      "github_url": "https://github.com/RinDig/icm-architect",
+      "trendshift_url": "https://trendshift.io/repositories/87490",
+      "language": "Python",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 5818,
+      "forks": 364,
+      "stars_gained": 3463,
+      "forks_gained": 10,
+      "score": 27724,
+      "created_at": "2026-07-18T14:11:04Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "MisaZhu/ewokos",
+      "slug": "MisaZhu__ewokos",
+      "github_url": "https://github.com/MisaZhu/ewokos",
+      "trendshift_url": "https://trendshift.io/repositories/115694",
+      "language": "C",
+      "description": "A microkernel os for ARM, well ported on Raspberry Pi(s)",
+      "stars": 3120,
+      "forks": 50,
+      "stars_gained": 2846,
+      "forks_gained": 0,
+      "score": 22768,
+      "created_at": "2018-02-18T13:23:13Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "openai/mcpfs",
+      "slug": "openai__mcpfs",
+      "github_url": "https://github.com/openai/mcpfs",
+      "trendshift_url": "https://trendshift.io/repositories/392590",
+      "language": "Rust",
+      "description": "MCP Filesystem Tools",
+      "stars": 1522,
+      "forks": 36,
+      "stars_gained": 1352,
+      "forks_gained": 21,
+      "score": 10858,
+      "created_at": "2026-12-01T22:52:12Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "wrong-nebula/forma",
+      "slug": "wrong-nebula__forma",
+      "github_url": "https://github.com/wrong-nebula/forma",
+      "trendshift_url": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 9652,
+      "forks": 700,
+      "stars_gained": 1992,
+      "forks_gained": 74,
+      "score": 9411,
+      "created_at": "2026-12-02T18:09:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "gamingwithhomie/larp",
+      "slug": "gamingwithhomie__larp",
+      "github_url": "https://github.com/gamingwithhomie/larp",
+      "trendshift_url": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 1305,
+      "forks": 15,
+      "stars_gained": 1512,
+      "forks_gained": 0,
+      "score": 9072,
+      "created_at": "2026-12-05T11:09:19Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 5194,
+      "forks": 174,
+      "stars_gained": 1090,
+      "forks_gained": 4,
+      "score": 8730,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "VoltAgent/awesome-design-md",
+      "slug": "VoltAgent__awesome-design-md",
+      "github_url": "https://github.com/VoltAgent/awesome-design-md",
+      "trendshift_url": "https://trendshift.io/repositories/25016",
+      "language": "",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 134678,
+      "forks": 15352,
+      "stars_gained": 1385,
+      "forks_gained": 16,
+      "score": 8309,
+      "created_at": "2026-03-31T16:37:01Z",
+      "tags": [
+        "AI skills",
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "thesysdev/openui",
+      "slug": "thesysdev__openui",
+      "github_url": "https://github.com/thesysdev/openui",
+      "trendshift_url": "https://trendshift.io/repositories/22357",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "stars": 18115,
+      "forks": 1273,
+      "stars_gained": 1018,
+      "forks_gained": 14,
+      "score": 8172,
+      "created_at": "2024-12-02T10:40:06Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "Niko1221/Strata",
+      "slug": "Niko1221__Strata",
+      "github_url": "https://github.com/Niko1221/Strata",
+      "trendshift_url": "https://trendshift.io/repositories/259708",
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 51945,
+      "forks": 5938,
+      "stars_gained": 950,
+      "forks_gained": 52,
+      "score": 7556,
+      "created_at": "2026-09-24T16:40:20Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "microsoft/FreeHand",
+      "slug": "microsoft__FreeHand",
+      "github_url": "https://github.com/microsoft/FreeHand",
+      "trendshift_url": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "description": "",
+      "stars": 2478,
+      "forks": 169,
+      "stars_gained": 778,
+      "forks_gained": 27,
+      "score": 6280,
+      "created_at": "2026-11-17T09:07:41Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "xerj-org/xerj",
+      "slug": "xerj-org__xerj",
+      "github_url": "https://github.com/xerj-org/xerj",
+      "trendshift_url": "https://trendshift.io/repositories/116361",
+      "language": "Rust",
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "stars": 24287,
+      "forks": 2006,
+      "stars_gained": 696,
+      "forks_gained": 1,
+      "score": 5570,
+      "created_at": "2026-06-30T04:32:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "Infisical/infisical",
+      "slug": "Infisical__infisical",
+      "github_url": "https://github.com/Infisical/infisical",
+      "trendshift_url": "https://trendshift.io/repositories/4044",
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 31927,
+      "forks": 2728,
+      "stars_gained": 610,
+      "forks_gained": 11,
+      "score": 4902,
+      "created_at": "2022-08-05T13:50:00Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "ZiChuanLan/freebie-radar",
+      "slug": "ZiChuanLan__freebie-radar",
+      "github_url": "https://github.com/ZiChuanLan/freebie-radar",
+      "trendshift_url": "https://trendshift.io/repositories/356297",
+      "language": "TypeScript",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "stars": 4176,
+      "forks": 591,
+      "stars_gained": 606,
+      "forks_gained": 9,
+      "score": 4866,
+      "created_at": "2026-11-12T09:08:11Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "keklick1337/silent-hill-pc",
+      "slug": "keklick1337__silent-hill-pc",
+      "github_url": "https://github.com/keklick1337/silent-hill-pc",
+      "trendshift_url": "https://trendshift.io/repositories/380226",
+      "language": "C++",
+      "description": "A from-scratch engine that plays Silent Hill",
+      "stars": 741,
+      "forks": 6,
+      "stars_gained": 573,
+      "forks_gained": 0,
+      "score": 4584,
+      "created_at": "2026-11-23T21:49:29Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 15,
+      "full_name": "tyr0nsur/Darner",
+      "slug": "tyr0nsur__Darner",
+      "github_url": "https://github.com/tyr0nsur/Darner",
+      "trendshift_url": "https://trendshift.io/repositories/393147",
+      "language": "Rust",
+      "description": "Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository.",
+      "stars": 1744,
+      "forks": 187,
+      "stars_gained": 538,
+      "forks_gained": 24,
+      "score": 4352,
+      "created_at": "2026-11-25T00:06:55Z",
+      "tags": [
+        "Emulator"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 340417,
+      "forks": 30536,
+      "stars_gained": 946,
+      "forks_gained": 30,
+      "score": 4313,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "seeARMS/keystone",
+      "slug": "seeARMS__keystone",
+      "github_url": "https://github.com/seeARMS/keystone",
+      "trendshift_url": "https://trendshift.io/repositories/395872",
+      "language": "Python",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-party camera detections with local models.",
+      "stars": 1071,
+      "forks": 103,
+      "stars_gained": 471,
+      "forks_gained": 26,
+      "score": 3824,
+      "created_at": "2026-12-01T19:40:17Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "tarpetos/mimvox",
+      "slug": "tarpetos__mimvox",
+      "github_url": "https://github.com/tarpetos/mimvox",
+      "trendshift_url": "https://trendshift.io/repositories/356634",
+      "language": "Rust",
+      "description": "Clone your own voice on your own computer: speak any text in 60+ languages and dub videos into another language in your voice. Fully local. Early version.",
+      "stars": 723,
+      "forks": 12,
+      "stars_gained": 472,
+      "forks_gained": 0,
+      "score": 3776,
+      "created_at": "2026-11-12T15:21:16Z",
+      "tags": [
+        "Text to speech"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "Lemxy/WinRust",
+      "slug": "Lemxy__WinRust",
+      "github_url": "https://github.com/Lemxy/WinRust",
+      "trendshift_url": "https://trendshift.io/repositories/364300",
+      "language": "Rust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 2604,
+      "forks": 157,
+      "stars_gained": 409,
+      "forks_gained": 2,
+      "score": 3276,
+      "created_at": "2026-11-17T14:27:06Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "andrewyng/openworker",
+      "slug": "andrewyng__openworker",
+      "github_url": "https://github.com/andrewyng/openworker",
+      "trendshift_url": "https://trendshift.io/repositories/91434",
+      "language": "Python",
+      "description": "",
+      "stars": 20772,
+      "forks": 3112,
+      "stars_gained": 396,
+      "forks_gained": 10,
+      "score": 3188,
+      "created_at": "2026-07-20T01:52:32Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "weavon/weavon",
+      "slug": "weavon__weavon",
+      "github_url": "https://github.com/weavon/weavon",
+      "trendshift_url": "https://trendshift.io/repositories/397205",
+      "language": "Rust",
+      "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+      "stars": 611,
+      "forks": 12,
+      "stars_gained": 382,
+      "forks_gained": 5,
+      "score": 3066,
+      "created_at": "2026-11-09T20:51:25Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 158148,
+      "forks": 11085,
+      "stars_gained": 1792,
+      "forks_gained": 14,
+      "score": 3055,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "margbug01/MyDouyin",
+      "slug": "margbug01__MyDouyin",
+      "github_url": "https://github.com/margbug01/MyDouyin",
+      "trendshift_url": "https://trendshift.io/repositories/381502",
+      "language": "Go",
+      "description": "开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+      "stars": 1894,
+      "forks": 165,
+      "stars_gained": 457,
+      "forks_gained": 21,
+      "score": 3046,
+      "created_at": "2026-11-15T15:51:05Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "Aaryan1524/Visualize",
+      "slug": "Aaryan1524__Visualize",
+      "github_url": "https://github.com/Aaryan1524/Visualize",
+      "trendshift_url": "https://trendshift.io/repositories/379465",
+      "language": "TypeScript",
+      "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+      "stars": 643,
+      "forks": 61,
+      "stars_gained": 374,
+      "forks_gained": 27,
+      "score": 3046,
+      "created_at": "2026-11-11T00:46:03Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "debpalash/VoiceStudio",
+      "slug": "debpalash__VoiceStudio",
+      "github_url": "https://github.com/debpalash/VoiceStudio",
+      "trendshift_url": "https://trendshift.io/repositories/28176",
+      "language": "Python",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 123506,
+      "forks": 14169,
+      "stars_gained": 646,
+      "forks_gained": 17,
+      "score": 2986,
+      "created_at": "2026-04-09T21:40:26Z",
+      "tags": [
+        "Text to speech"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

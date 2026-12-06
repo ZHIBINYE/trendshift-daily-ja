@@ -1,0 +1,60 @@
+{
+  "full_name": "andrewyng/openworker",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "日常業務を任せるAIデスクトップアプリとSDK",
+  "category": "AIエージェント",
+  "summary_ja": "調査・執筆・コードレビューなどの日常業務を任せられるデスクトップアプリと、独自のエージェントアプリを作るHarness SDKの2つを提供するプロジェクト。クラウドモデルもOllamaのローカルモデルも使える。",
+  "features": [
+    "調査・執筆・レビューなどを任せるデスクトップアプリ",
+    "権限設定と操作ごとの承認",
+    "NVIDIA OpenShellサンドボックスでのコマンド実行",
+    "TypeScript SDKとRustエンジン",
+    "macOS・Windows向け配布（自動更新）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README記載のリンクからmacOSまたはWindows版を入手",
+      "アプリを開いてモデルのキーを追加（またはOllamaを指定）",
+      "使わせたい連携先を選ぶ",
+      "具体的な依頼を入力",
+      "SDKを使う場合はnpmでパッケージを導入"
+    ],
+    "code": "npm install @openworkerai/harness-sdk"
+  },
+  "effects": [
+    "調査や資料作成の準備時間を短縮",
+    "承認制で操作の安全性を確保",
+    "自社アプリへエージェント機能を組み込める",
+    "ローカルモデルで外部送信を抑えられる"
+  ],
+  "domains": [
+    {
+      "area": "調査・企画",
+      "example": "ブリーフ資料の作成"
+    },
+    {
+      "area": "ソフトウェア開発",
+      "example": "プルリクエストのレビュー"
+    },
+    {
+      "area": "事務作業",
+      "example": "フォルダの整理とファイル処理"
+    },
+    {
+      "area": "プロダクト開発",
+      "example": "SDKによる独自エージェントの実装"
+    }
+  ],
+  "target_users": "AIに実務を任せつつ、権限と承認を管理したい個人・開発チーム。",
+  "cautions": [
+    "オープンベータで、荒い部分が残る可能性がある",
+    "Windows版は未署名でSmartScreenの警告が出る",
+    "モデルのAPIキーが必要（またはローカルモデル）",
+    "連携先に与える権限は最小限にする"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

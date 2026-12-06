@@ -1,0 +1,60 @@
+{
+  "full_name": "ZiChuanLan/freebie-radar",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "無料特典や資源情報を集めるセルフホスト型レーダー",
+  "category": "データ・スクレイピング",
+  "summary_ja": "開発者コミュニティやゲームプラットフォーム、RSSなど100超の情報源から無料特典・値引き・OSS・ニュースを集め、AIで分類・選別してTelegram等へ通知するセルフホスト型の集約ツール。README本文は中国語。",
+  "features": [
+    "116個の内蔵ソースと自定義RSS",
+    "ルール初筛とAI判定による分類・重複除去",
+    "6つの内容形態と複数の通知ルート",
+    "外部検索ページ（結果は保存しない）",
+    "Docker 1コマンドで起動、node:sqliteで外部DB不要"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Dockerを用意",
+      "管理者パスワード（ADMIN_TOKEN）に強いランダム文字列を設定",
+      "docker runでイメージを起動",
+      "ブラウザでローカルポート（8788）にアクセス",
+      "Telegramやプロキシ等は.envまたは環境変数で設定"
+    ],
+    "code": "docker run -d --name radar --restart unless-stopped \\\n  -p 127.0.0.1:8788:8788 \\\n  -v \"$PWD/data:/data\" \\\n  -e TZ=Asia/Shanghai \\\n  -e ADMIN_TOKEN=<自分で決めたランダム文字列> \\\n  zichuanlan/freebie-radar:latest"
+  },
+  "effects": [
+    "散らばった特典情報を1か所で追える",
+    "AI選別でノイズを減らせる",
+    "条件に合う情報だけを即時通知できる",
+    "自前運用でデータを手元に残せる"
+  ],
+  "domains": [
+    {
+      "area": "個人の情報収集",
+      "example": "ゲームの無料配布やセール情報の通知"
+    },
+    {
+      "area": "開発者",
+      "example": "OSSやコミュニティの新着の収集"
+    },
+    {
+      "area": "コミュニティ運営",
+      "example": "チャンネルへの自動配信"
+    },
+    {
+      "area": "価格監視",
+      "example": "VPSやセール情報の条件通知"
+    }
+  ],
+  "target_users": "国内外のコミュニティや特典情報を自動で追いたいセルフホスト志向の個人。",
+  "cautions": [
+    "ADMIN_TOKENは必ず強いものにし、公開環境ではリバースプロキシ等で保護する",
+    "AI判定にはAPIキーや利用枠が必要になり得る",
+    "収集元サイトの利用規約・アクセス制限を確認する",
+    "UIや主要文書は中国語中心"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

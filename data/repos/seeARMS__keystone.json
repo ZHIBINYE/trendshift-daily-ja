@@ -1,0 +1,59 @@
+{
+  "full_name": "seeARMS/keystone",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "UniFi Protect用の無料の仮想AI Key",
+  "category": "AIエージェント",
+  "summary_ja": "UniFi ProtectのAI Key／AI Portの代わりに動くフリーのソフトウェア。自然言語検索、イベント説明、顔・ナンバー認識、ONVIFカメラの検知を、手元のコンピュータとオープンモデルで実現するとされる。",
+  "features": [
+    "自然文・写真での検索（Find Anything）",
+    "視覚モデルによるイベント説明（Ollama等が必要）",
+    "仮想AI PortでONVIFカメラのスマート検知",
+    "顔認識とナンバー認識（既定ではオフ）",
+    "Home Assistant・Docker Compose・Homebrewで導入可"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linuxホストにdocker composeとPython 3を用意",
+      "docker-compose.ymlとsetup-compose.pyを取得",
+      "setup-compose.pyでProtectのIPなどを入力",
+      "docker compose up -dで起動",
+      "Protectの機器画面でKeystoneをアダプト"
+    ],
+    "code": "mkdir keystone && cd keystone\ncurl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/docker-compose.yml\ncurl -fsSLO https://raw.githubusercontent.com/seeARMS/keystone/main/scripts/setup-compose.py\npython3 setup-compose.py\ndocker compose up -d"
+  },
+  "effects": [
+    "専用ハードを買わずにAI機能を使える",
+    "映像が外部クラウドへ送られない構成にできる",
+    "検索で必要な映像を素早く見つけられる",
+    "他社カメラも一元管理できる"
+  ],
+  "domains": [
+    {
+      "area": "ホームセキュリティ",
+      "example": "自宅カメラの映像を自然文で検索"
+    },
+    {
+      "area": "小規模店舗",
+      "example": "来客や荷物のイベント説明"
+    },
+    {
+      "area": "スマートホーム",
+      "example": "Home Assistant上での運用"
+    },
+    {
+      "area": "ネットワーク管理",
+      "example": "ONVIFカメラの検知統合"
+    }
+  ],
+  "target_users": "UniFi Protectを使い、AI機能を自前で動かしたい自宅・小規模運用者。",
+  "cautions": [
+    "非公式プロジェクトでUbiquitiとは無関係。動作確認済みのProtectバージョンを確認する",
+    "顔・ナンバー認識は個人情報・プライバシー関連の法令や規約に配慮する",
+    "macOS/WindowsのDockerではNATで接続に問題が出る場合がある"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "MisaZhu/ewokos",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "ARM向けにゼロから書いたマイクロカーネルOS",
+  "category": "インフラ・DevOps",
+  "summary_ja": "Raspberry PiやQEMU、RISC-Vなど幅広い機器で動くマイクロカーネルOS。Linuxの派生ではなく、カーネルからGUI、Cライブラリまで独自実装とされる。",
+  "features": [
+    "ドライバやサービスをユーザー空間のプロセスとして実行し、実行時に差し替え可能",
+    "X風のウィンドウシステムとデスクトップアプリ",
+    "SSH・HTTPなどのネットワークツール",
+    "GLES2/EGLやVulkan等のGPU APIスタック",
+    "機種ごとの移植（QEMU、Raspberry Pi、x86、RISC-V等）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "QEMU用ターゲット（porting.qemu/system）でrootfsをビルド",
+      "porting.qemu/kernelでカーネルをビルド",
+      "同じ場所でmake runを実行してQEMUで起動",
+      "サブモジュールが必要な場合は事前に取得"
+    ],
+    "code": "cd porting.qemu/system\nmake x\nmake sd\ncd ../kernel\nmake\nmake run"
+  },
+  "effects": [
+    "OSの仕組みを小さなコードで学べる",
+    "エミュレータ上でビルド→起動→検証の短いサイクルを回せる",
+    "組込み機器向けOSを構成ごと組み替えられる",
+    "ドライバの不具合がカーネル全体に波及しにくい構造を試せる"
+  ],
+  "domains": [
+    {
+      "area": "OS教育",
+      "example": "マイクロカーネルの構造を読んで学ぶ教材"
+    },
+    {
+      "area": "組込み開発",
+      "example": "Raspberry Pi上の独自機器の基盤OS"
+    },
+    {
+      "area": "エッジAI",
+      "example": "ボード上での量子化LLM推論の実験"
+    },
+    {
+      "area": "ハードウェア立ち上げ",
+      "example": "新規ボードのドライバ開発の検証環境"
+    }
+  ],
+  "target_users": "OS自作やボード立ち上げに関心のある低レイヤ開発者。",
+  "cautions": [
+    "実機での検証の深さは機種によって異なるとREADMEに記載",
+    "一部機能はサブモジュール（hardwares、projects）の取得が前提",
+    "ライセンスはLICENSEファイル参照（README上に種別の記載なし）"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

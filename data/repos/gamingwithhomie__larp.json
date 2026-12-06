@@ -1,0 +1,63 @@
+{
+  "full_name": "gamingwithhomie/larp",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "Xbox Series向けタイトルをWindowsで動かす互換層",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "Xbox Series向けのタイトルを、ユーザーが用意したファイルからWindows上でネイティブ実行する互換レイヤ（VIctoryの派生版）。リポジトリ自体にゲームのファイルやコード、アセットは含まれないとされる。",
+  "features": [
+    "D3D12互換レイヤとしてWindowsで実行",
+    "NVIDIA向け・AMD向けのビルドと、Linux（Proton）向けzip",
+    "DualSense対応やシェーダヒープ設定（nv-profile）",
+    "VRAMプリセット（series-s／series-x）",
+    "Codebergへのバックアップミラー"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releasesから自分のGPU向けのFULL zipを入手して展開",
+      "configure.cmdを実行し、自分で用意したゲームフォルダを指定",
+      "NVIDIAでは管理者PowerShellでnv-profileを一度実行",
+      "ノートPCは設定でlarp.exeを高性能GPUに指定",
+      "series-s.cmdまたはseries-x.cmdで起動し、シェーダコンパイル完了まで待つ"
+    ],
+    "code": "& \"C:\\path\\to\\Larp\\bin\\larp.exe\" nv-profile --mb 2048"
+  },
+  "effects": [
+    "対応GPU上で対象タイトルをPC環境で動かせる可能性がある",
+    "メモリ設定の調整でクラッシュを抑えられる",
+    "トラブルシュート表で終了コードごとの対処を確認できる"
+  ],
+  "domains": [
+    {
+      "area": "ゲーム互換技術",
+      "example": "D3D12互換レイヤの実装を調べる"
+    },
+    {
+      "area": "グラフィックス研究",
+      "example": "シェーダ置換やアップスケーラ統合の挙動確認"
+    },
+    {
+      "area": "入力デバイス",
+      "example": "DualSenseのネイティブ対応の参照"
+    },
+    {
+      "area": "コミュニティ検証",
+      "example": "AMD・Linux環境での動作報告"
+    }
+  ],
+  "target_users": "自分で正規に所有するゲームの互換動作を試したい、上級のゲームPCユーザー。",
+  "cautions": [
+    "正規に所有するソフトのみ使うこと。ゲームの入手方法や権利関係に法的リスクがある",
+    "Releasesのexe入りzipを実行する形式のため、配布物の出所とSHA-256を確認する",
+    "管理者権限でのコマンド実行を求められる手順がある",
+    "非公式の派生版であり、ゲームの開発元・販売元とは無関係"
+  ],
+  "license": "GPL-3.0-or-later",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "Releasesのexe入りzipをダウンロードして実行する使い方",
+      "作者による派生版で、ゲームの権利・入手方法に関わる法的グレーゾーンがある",
+      "一方でHLSLなどのソースコードは公開されている"
+    ]
+  }
+}

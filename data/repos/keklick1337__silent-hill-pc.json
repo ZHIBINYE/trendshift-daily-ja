@@ -1,0 +1,59 @@
+{
+  "full_name": "keklick1337/silent-hill-pc",
+  "analyzed_at": "2026-12-06",
+  "title_ja": "サイレントヒルをPCで遊ぶ自作エンジン",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "初代PlayStation版Silent Hillを、ユーザー自身のディスクイメージからWindows・Linux・macOSで遊べるようにする、ゼロから書かれたエンジン。エミュレータでも逆コンパイルビルドでもないとされる。",
+  "features": [
+    "初回起動時にディスクイメージからモデルや音声等を取り込み",
+    "OpenGLまたはVulkan（レイトレ・HDR・アップスケール）",
+    "Lua製のゲームルールとMOD対応",
+    "Windows・Linux・macOS・Androidのビルド",
+    "英語テキスト以外のゲームデータは非同梱"
+  ],
+  "how_to_use": {
+    "steps": [
+      "ReleasesからOS用パッケージを入手して展開",
+      "自分のディスクイメージ（.cue/.bin）を実行ファイルの隣かdata/に置く",
+      "SilentHillPCを起動して初回セットアップ",
+      "画面でレンダラやグラフィック設定を選ぶ"
+    ],
+    "code": "./SilentHillPC --image <ディスクイメージのパス>"
+  },
+  "effects": [
+    "現代的な環境で原作に近い体験ができる",
+    "高解像度や光の表現を向上できる",
+    "MODや翻訳を追加しやすい",
+    "ゲーム再実装の学習材料になる"
+  ],
+  "domains": [
+    {
+      "area": "ゲーム保存",
+      "example": "旧作を現行OSで動かす"
+    },
+    {
+      "area": "MOD制作",
+      "example": "Luaスクリプトでの改造"
+    },
+    {
+      "area": "翻訳",
+      "example": "言語データの追加・確認"
+    },
+    {
+      "area": "エンジン開発",
+      "example": "一からの再実装の参考"
+    }
+  ],
+  "target_users": "自分で所有するディスクイメージで原作を遊びたい人や、MOD・エンジン開発に関心のある人。",
+  "cautions": [
+    "正規に所有するディスクイメージのみ使うこと",
+    "KonamiのSilent Hillとは無関係の非公式個人プロジェクト",
+    "開発中で、原作1:1の再現を目標とする途中段階",
+    "macOS版は未公証のため初回起動に手動許可が必要"
+  ],
+  "license": "GPL-3.0以降",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}
