@@ -1,0 +1,56 @@
+{
+  "full_name": "superdurable/dex",
+  "title_ja": "依存ゼロの軽量Durable Execution",
+  "category": "インフラ・DevOps",
+  "summary_ja": "AIエージェントやワークフロー向けの軽量な永続実行基盤。通常のコードをFlow（StepとRPC）として書くと、障害やデプロイ、長い待機をまたいで実行が継続される。IndeedのiWFからのフォーク。",
+  "features": [
+    "ReplayなしのDurable Execution",
+    "S3などオブジェクトストレージのみで動作（DB・MQ不要）",
+    "単一プロセス・ローカルディスクのシングルノード運用",
+    "Rust製の小型バイナリ",
+    "AIエージェント構築への対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "公式ドキュメントでセットアップ手順を確認",
+      "Flowとして処理をStepとRPCで記述",
+      "オブジェクトストレージを用意してサーバーを起動"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "クラッシュしても処理が途中から再開",
+    "運用する依存サービスを削減",
+    "長時間待機するエージェント処理を安定化"
+  ],
+  "domains": [
+    {
+      "area": "AIエージェント基盤",
+      "example": "長時間のエージェント処理を中断に強くする"
+    },
+    {
+      "area": "業務ワークフロー",
+      "example": "承認待ちを含む多段処理の自動化"
+    },
+    {
+      "area": "バックエンド",
+      "example": "ジョブの再実行管理"
+    },
+    {
+      "area": "データ処理",
+      "example": "長時間バッチの継続実行"
+    }
+  ],
+  "target_users": "DBやキューを増やさずに耐障害性のある処理基盤を作りたいバックエンド開発者。",
+  "cautions": [
+    "ライセンスはSustainable Use License 1.0で、商用利用の条件を確認する",
+    "READMEからは具体的な導入コマンドを確認できず、ドキュメント参照が必要",
+    "性能数値はREADME内の主張であり自環境で検証する"
+  ],
+  "license": "Sustainable Use License 1.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-06"
+}

@@ -1,0 +1,56 @@
+{
+  "full_name": "magnitudedev/magnitude",
+  "title_ja": "手元のPCでオープンモデルを動かす推論エンジン",
+  "category": "AI開発ツール",
+  "summary_ja": "モデルをGPU・RAM・SSDに分散配置し、一般的なMacやPCでも大きなオープンモデルを動かせるオープンソースの推論エンジン。Apple Silicon、NVIDIA、AMD、Intel、CPUのみの環境に対応する。",
+  "features": [
+    "GPU・RAM・SSDにモデルを分散して実行",
+    "ハードウェアごとにカーネルを最適化",
+    "設定なしで自動構成",
+    "使用中のエージェントへワンクリック接続",
+    "Docker導入にも対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "公式サイトからOS別インストーラをダウンロード",
+      "サーバー用途ならCLIのみをインストール",
+      "対応するエージェントに接続してモデルを実行"
+    ],
+    "code": "curl -fsSL https://magnitude.dev/install.sh | sh     # macOS / Linux\nirm https://magnitude.dev/install.ps1 | iex          # Windows PowerShell"
+  },
+  "effects": [
+    "高価なGPUなしで大型モデルを試せる",
+    "クラウドAPI費用の削減につながる",
+    "ローカル実行でデータを外部に出さずに済む"
+  ],
+  "domains": [
+    {
+      "area": "個人開発",
+      "example": "手持ちのMacでコーディングエージェントを動かす"
+    },
+    {
+      "area": "社内AI基盤",
+      "example": "データを外に出さないローカル推論"
+    },
+    {
+      "area": "研究・検証",
+      "example": "複数のオープンモデルの比較実験"
+    },
+    {
+      "area": "オフライン環境",
+      "example": "ネットワーク制限下でのAI利用"
+    }
+  ],
+  "target_users": "高性能GPUを持たずにローカルでオープンモデルを使いたい開発者。",
+  "cautions": [
+    "SSDやRAMを使うため速度はモデルと環境に依存すると考えられる",
+    "curl/irmでスクリプトを直接実行する方式のため、内容を確認してから実行する",
+    "ライセンスはREADMEから確認できず、リポジトリで要確認"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-06"
+}

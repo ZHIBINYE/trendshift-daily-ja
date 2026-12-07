@@ -1,0 +1,56 @@
+{
+  "full_name": "google-deepmind/formal-papers",
+  "title_ja": "Lean 4で機械検証された論文形式化集",
+  "category": "研究・学術",
+  "summary_ja": "数学・計算機科学の論文をLean 4で形式化し、機械検証した成果の集合。共通ライブラリPaperLibを土台にする。AIが自律的に生成した内容で、誤りがあり得るとREADMEが明記している。",
+  "features": [
+    "Lean 4による論文の形式化集",
+    "再利用可能な定義・定理の共通ライブラリPaperLib",
+    "未証明の既知定理をmegatheoremとして追跡",
+    "lake exe axiomsで依存公理を確認",
+    "Mathlibなどの上に構築"
+  ],
+  "how_to_use": {
+    "steps": [
+      "elanでLean環境を導入",
+      "リポジトリを取得してlakeでビルド",
+      "lake exe axiomsで論文ごとの公理依存を確認"
+    ],
+    "code": "curl https://elan.lean-lang.org/elan-init.sh -sSf | sh"
+  },
+  "effects": [
+    "論文の主張の検証を機械的に確認",
+    "形式化の際の背景理論の再構築負担を軽減",
+    "公理依存を可視化して信頼範囲を把握"
+  ],
+  "domains": [
+    {
+      "area": "数学研究",
+      "example": "論文の定理の形式検証の出発点"
+    },
+    {
+      "area": "計算機科学",
+      "example": "アルゴリズムの正しさの形式化"
+    },
+    {
+      "area": "AI研究",
+      "example": "AI生成証明の品質評価"
+    },
+    {
+      "area": "教育",
+      "example": "Leanによる証明記述の学習教材"
+    }
+  ],
+  "target_users": "Leanで形式検証を行う研究者や、AIによる定理証明に関心がある人。",
+  "cautions": [
+    "AI生成のため定義や定理の記述が意図とずれている可能性がある",
+    "megatheoremは未証明で、記述の誤りは証明検査で捕捉されない",
+    "Leanとlakeの環境構築が必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-06"
+}

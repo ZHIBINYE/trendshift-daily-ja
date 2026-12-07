@@ -1,0 +1,60 @@
+{
+  "full_name": "zheznanohana/nekodrop",
+  "title_ja": "WindowsでAirDropを送受信",
+  "category": "その他",
+  "summary_ja": "ノートPC内蔵の無線LANカードだけでWindows上のAirDrop送受信を実現するC++製アプリ。Wi-Fi接続を保ったまま使え、Quick ShareやLocalSendなど他の共有方式とも連携するとREADMEは説明する。",
+  "features": [
+    "内蔵無線LANでAirDropを送受信（USBアダプタ不要）",
+    "Wi-Fiでのインターネット接続を維持",
+    "Android系の共有機能やGoogle Quick Share、LocalSendとの連携",
+    "対応ネットワークカードの互換性資料",
+    "多言語README（日本語含む）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Windows 10/11 x64で対応の無線LANカード（Intel、Realtek RTL8852CE、MediaTek MT7902）か確認",
+      "Releasesから配布物を入手",
+      "互換性ドキュメントを見ながら設定して利用"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "MacやiPhoneとのファイル受け渡しを追加機材なしで実現",
+    "Windows・Android・Appleをまたぐファイル共有を一本化",
+    "外付けアダプタや仮想マシンの手間を削減"
+  ],
+  "domains": [
+    {
+      "area": "個人利用",
+      "example": "iPhoneの写真をWindows PCへ直接送る"
+    },
+    {
+      "area": "クリエイティブ制作",
+      "example": "MacとWindows混在環境での素材受け渡し"
+    },
+    {
+      "area": "オフィス",
+      "example": "端末の種類を問わない資料共有"
+    },
+    {
+      "area": "開発・検証",
+      "example": "共有プロトコルの動作確認"
+    }
+  ],
+  "target_users": "WindowsとApple端末の間でケーブルなしにファイルをやり取りしたい人。",
+  "cautions": [
+    "ソースはあるがReleasesの実行ファイルをダウンロードして実行する形式のため、配布元と署名を確認する",
+    "対応無線LANカードが限定的で、ネットワークの低レベル機能に触れるため環境への影響に注意",
+    "オーナーが使い捨てに見える名前で新しいリポジトリのため、成熟度は未知数",
+    "ライセンスはGPL-2.0とバッジに表示"
+  ],
+  "license": "GPL-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "Releasesの実行ファイルをダウンロードして使う形式",
+      "作成から約3週間で急にスターが増加しており、オーナー名が無作為な文字列に見える"
+    ]
+  },
+  "analyzed_at": "2026-12-06"
+}

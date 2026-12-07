@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-06",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "gamingwithhomie/larp",
+      "slug": "gamingwithhomie__larp",
+      "github_url": "https://github.com/gamingwithhomie/larp",
+      "trendshift_url": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 5439,
+      "forks": 755,
+      "stars_gained": 3949,
+      "forks_gained": 492,
+      "score": 28245,
+      "created_at": "2026-12-05T11:09:19Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 7038,
+      "forks": 222,
+      "stars_gained": 1848,
+      "forks_gained": 36,
+      "score": 14857,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "Niko1221/Strata",
+      "slug": "Niko1221__Strata",
+      "github_url": "https://github.com/Niko1221/Strata",
+      "trendshift_url": "https://trendshift.io/repositories/259708",
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 53713,
+      "forks": 6138,
+      "stars_gained": 1789,
+      "forks_gained": 67,
+      "score": 14448,
+      "created_at": "2026-09-24T16:40:20Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "ibelick/skills",
+      "slug": "ibelick__skills",
+      "github_url": "https://github.com/ibelick/skills",
+      "trendshift_url": "https://trendshift.io/repositories/394512",
+      "language": "TypeScript",
+      "description": "Making things with agents.",
+      "stars": 1651,
+      "forks": 53,
+      "stars_gained": 1263,
+      "forks_gained": 42,
+      "score": 10188,
+      "created_at": "2026-11-30T08:15:42Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "RinDig/icm-architect",
+      "slug": "RinDig__icm-architect",
+      "github_url": "https://github.com/RinDig/icm-architect",
+      "trendshift_url": "https://trendshift.io/repositories/87490",
+      "language": "Python",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 7215,
+      "forks": 565,
+      "stars_gained": 1354,
+      "forks_gained": 22,
+      "score": 8762,
+      "created_at": "2026-07-18T14:11:04Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "thesysdev/openui",
+      "slug": "thesysdev__openui",
+      "github_url": "https://github.com/thesysdev/openui",
+      "trendshift_url": "https://trendshift.io/repositories/22357",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "stars": 19173,
+      "forks": 1409,
+      "stars_gained": 1072,
+      "forks_gained": 7,
+      "score": 8364,
+      "created_at": "2024-12-02T10:40:06Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "slug": "lukasz-madon__awesome-remote-job",
+      "github_url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "trendshift_url": "https://trendshift.io/repositories/11914",
+      "language": "",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "stars": 52488,
+      "forks": 4979,
+      "stars_gained": 975,
+      "forks_gained": 0,
+      "score": 7800,
+      "created_at": "2015-01-02T00:31:34Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "bilalgursen/liquid-glass",
+      "slug": "bilalgursen__liquid-glass",
+      "github_url": "https://github.com/bilalgursen/liquid-glass",
+      "trendshift_url": "https://trendshift.io/repositories/373023",
+      "language": "TypeScript",
+      "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "stars": 1673,
+      "forks": 86,
+      "stars_gained": 956,
+      "forks_gained": 41,
+      "score": 7731,
+      "created_at": "2026-10-29T23:55:02Z",
+      "tags": [
+        "UI components"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "openai/mcpfs",
+      "slug": "openai__mcpfs",
+      "github_url": "https://github.com/openai/mcpfs",
+      "trendshift_url": "https://trendshift.io/repositories/392590",
+      "language": "Rust",
+      "description": "MCP Filesystem Tools",
+      "stars": 2531,
+      "forks": 126,
+      "stars_gained": 950,
+      "forks_gained": 49,
+      "score": 7698,
+      "created_at": "2026-12-01T22:52:12Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "microsoft/FreeHand",
+      "slug": "microsoft__FreeHand",
+      "github_url": "https://github.com/microsoft/FreeHand",
+      "trendshift_url": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "description": "",
+      "stars": 3415,
+      "forks": 235,
+      "stars_gained": 983,
+      "forks_gained": 43,
+      "score": 7494,
+      "created_at": "2026-11-17T09:07:41Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "xerj-org/xerj",
+      "slug": "xerj-org__xerj",
+      "github_url": "https://github.com/xerj-org/xerj",
+      "trendshift_url": "https://trendshift.io/repositories/116361",
+      "language": "Rust",
+      "description": "AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora.",
+      "stars": 25120,
+      "forks": 2011,
+      "stars_gained": 814,
+      "forks_gained": 0,
+      "score": 6512,
+      "created_at": "2026-06-30T04:32:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "magnitudedev/magnitude",
+      "slug": "magnitudedev__magnitude",
+      "github_url": "https://github.com/magnitudedev/magnitude",
+      "trendshift_url": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 10540,
+      "forks": 769,
+      "stars_gained": 768,
+      "forks_gained": 7,
+      "score": 6158,
+      "created_at": "2026-06-12T09:06:26Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "tt-a1i/archify",
+      "slug": "tt-a1i__archify",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "trendshift_url": "https://trendshift.io/repositories/31352",
+      "language": "JavaScript",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 104523,
+      "forks": 7626,
+      "stars_gained": 861,
+      "forks_gained": 17,
+      "score": 5968,
+      "created_at": "2026-04-15T05:27:37Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "zheznanohana/nekodrop",
+      "slug": "zheznanohana__nekodrop",
+      "github_url": "https://github.com/zheznanohana/nekodrop",
+      "trendshift_url": "https://trendshift.io/repositories/374013",
+      "language": "C++",
+      "description": "用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac",
+      "stars": 1966,
+      "forks": 133,
+      "stars_gained": 707,
+      "forks_gained": 40,
+      "score": 5758,
+      "created_at": "2026-11-17T00:12:03Z",
+      "tags": [
+        "File sharing"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "BetterDB-inc/monitor",
+      "slug": "BetterDB-inc__monitor",
+      "github_url": "https://github.com/BetterDB-inc/monitor",
+      "trendshift_url": "https://trendshift.io/repositories/40075",
+      "language": "TypeScript",
+      "description": "Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis",
+      "stars": 2009,
+      "forks": 135,
+      "stars_gained": 698,
+      "forks_gained": 0,
+      "score": 5584,
+      "created_at": "2025-12-29T16:47:38Z",
+      "tags": [
+        "Monitoring"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "debpalash/VoiceStudio",
+      "slug": "debpalash__VoiceStudio",
+      "github_url": "https://github.com/debpalash/VoiceStudio",
+      "trendshift_url": "https://trendshift.io/repositories/28176",
+      "language": "Python",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 124475,
+      "forks": 14257,
+      "stars_gained": 973,
+      "forks_gained": 11,
+      "score": 5535,
+      "created_at": "2026-04-09T21:40:26Z",
+      "tags": [
+        "Text to speech"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "google-deepmind/formal-papers",
+      "slug": "google-deepmind__formal-papers",
+      "github_url": "https://github.com/google-deepmind/formal-papers",
+      "trendshift_url": "https://trendshift.io/repositories/398679",
+      "language": "Lean",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "stars": 841,
+      "forks": 68,
+      "stars_gained": 636,
+      "forks_gained": 51,
+      "score": 5190,
+      "created_at": "2026-12-04T17:14:54Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "ZiChuanLan/freebie-radar",
+      "slug": "ZiChuanLan__freebie-radar",
+      "github_url": "https://github.com/ZiChuanLan/freebie-radar",
+      "trendshift_url": "https://trendshift.io/repositories/356297",
+      "language": "TypeScript",
+      "description": "白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送",
+      "stars": 4821,
+      "forks": 628,
+      "stars_gained": 636,
+      "forks_gained": 27,
+      "score": 5143,
+      "created_at": "2026-11-12T09:08:11Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "okimesem1983/blender-ai-mcp-addon",
+      "slug": "okimesem1983__blender-ai-mcp-addon",
+      "github_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "trendshift_url": "https://trendshift.io/repositories/397798",
+      "language": "",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
+      "stars": 1577,
+      "forks": 4,
+      "stars_gained": 634,
+      "forks_gained": 2,
+      "score": 5076,
+      "created_at": "2026-12-04T15:18:15Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "Infisical/infisical",
+      "slug": "Infisical__infisical",
+      "github_url": "https://github.com/Infisical/infisical",
+      "trendshift_url": "https://trendshift.io/repositories/4044",
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 32552,
+      "forks": 2881,
+      "stars_gained": 618,
+      "forks_gained": 3,
+      "score": 4950,
+      "created_at": "2022-08-05T13:50:00Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "superdurable/dex",
+      "slug": "superdurable__dex",
+      "github_url": "https://github.com/superdurable/dex",
+      "trendshift_url": "https://trendshift.io/repositories/244986",
+      "language": "Rust",
+      "description": "Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator. ",
+      "stars": 1095,
+      "forks": 20,
+      "stars_gained": 570,
+      "forks_gained": 4,
+      "score": 4609,
+      "created_at": "2023-09-07T16:37:07Z",
+      "tags": [
+        "Workflow automation"
+      ],
+      "social": []
+    },
+    {
+      "rank": 22,
+      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
+      "slug": "rinbayconra1977__mit-institute-free-ai-api",
+      "github_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+      "trendshift_url": "https://trendshift.io/repositories/398082",
+      "language": "",
+      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+      "stars": 1533,
+      "forks": 16,
+      "stars_gained": 574,
+      "forks_gained": 0,
+      "score": 4592,
+      "created_at": "2026-12-04T15:01:52Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "wrong-nebula/forma",
+      "slug": "wrong-nebula__forma",
+      "github_url": "https://github.com/wrong-nebula/forma",
+      "trendshift_url": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 11148,
+      "forks": 871,
+      "stars_gained": 1469,
+      "forks_gained": 93,
+      "score": 4544,
+      "created_at": "2026-12-02T18:09:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "open-embodied/deephand",
+      "slug": "open-embodied__deephand",
+      "github_url": "https://github.com/open-embodied/deephand",
+      "trendshift_url": "https://trendshift.io/repositories/397434",
+      "language": "Python",
+      "description": "DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源",
+      "stars": 1081,
+      "forks": 129,
+      "stars_gained": 547,
+      "forks_gained": 1,
+      "score": 4378,
+      "created_at": "2026-11-25T10:11:36Z",
+      "tags": [
+        "Robotics"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "andrewyng/openworker",
+      "slug": "andrewyng__openworker",
+      "github_url": "https://github.com/andrewyng/openworker",
+      "trendshift_url": "https://trendshift.io/repositories/91434",
+      "language": "Python",
+      "description": "",
+      "stars": 21318,
+      "forks": 3193,
+      "stars_gained": 539,
+      "forks_gained": 21,
+      "score": 4354,
+      "created_at": "2026-07-20T01:52:32Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

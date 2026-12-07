@@ -1,0 +1,51 @@
+{
+  "full_name": "okimesem1983/blender-ai-mcp-addon",
+  "title_ja": "BlenderのAIアシスタントとMCPサーバー",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "BlenderにAIアシスタントとMCPサーバーを組み込むと説明するアドオン。シーン確認、オブジェクト作成、マテリアル編集などを会話で実行できるとされる。ただし配布はWindows向けRelease主体で、ソースコードが見当たらない。",
+  "features": [
+    "シーンやオブジェクトの確認（READMEの記載）",
+    "会話ベースの作業ワークスペース",
+    "MCPサーバー内蔵とされる",
+    "複数のAIプロバイダやOllamaに接続できるとされる"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [
+    "（READMEの説明上）3D制作の反復作業の省力化",
+    "（READMEの説明上）AIツールとBlenderの連携"
+  ],
+  "domains": [
+    {
+      "area": "3D制作",
+      "example": "シーン構築の自動化（READMEの記載）"
+    },
+    {
+      "area": "プロダクト表示",
+      "example": "展示レイアウト作成（READMEの記載）"
+    },
+    {
+      "area": "テクニカルアート",
+      "example": "反復作業の自動化（READMEの記載）"
+    }
+  ],
+  "target_users": "判定上、利用は推奨できない。内容を調べる場合も実行は避けるべき。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "ソースコードが無くReleasesのバイナリ配布のみに見える",
+    "スター数に対しフォーク数が極端に少ない"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "languageが空で、ソースコードが無くReleasesのWindows配布物が中心",
+      "Releasesのファイルをダウンロードして実行させる形式",
+      "オーナー名が「名前＋数字」で使い捨てアカウントに見える",
+      "作成2日で1,577スター、フォーク4と不自然な比率"
+    ]
+  },
+  "analyzed_at": "2026-12-06"
+}

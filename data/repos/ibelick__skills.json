@@ -1,0 +1,55 @@
+{
+  "full_name": "ibelick/skills",
+  "title_ja": "UI制作向けエージェントskill集",
+  "category": "AI開発ツール",
+  "summary_ja": "コーディングエージェント向けのskillを集めたリポジトリ。UIの改善、デザイン抽出、製品映像・モックアップ作成などを扱うskillが並ぶ。npxで追加できる。",
+  "features": [
+    "サイトや画像からパレット・フォントを抽出するextract-taste",
+    "UIの監査と実装計画を作るimprove-ui",
+    "アクセシビリティやメタデータの修正skill",
+    "デバイスフレームや製品映像の作成skill",
+    "過去のエージェントセッションをリール化するskill"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npxでskillをリポジトリから追加",
+      "エージェントに用途のskillを指定して依頼",
+      "必要ならローカルチェックアウトからも追加可能"
+    ],
+    "code": "npx skills add ibelick/skills"
+  },
+  "effects": [
+    "UIの余白・階層・タイポグラフィ調整を定型化",
+    "アクセシビリティ問題の発見と修正を効率化",
+    "製品紹介用の映像や画像制作の手間を削減"
+  ],
+  "domains": [
+    {
+      "area": "フロントエンド開発",
+      "example": "baseline-uiで画面の余白と階層を整える"
+    },
+    {
+      "area": "プロダクトデザイン",
+      "example": "create-design-mdで既存製品のデザイントークンを文書化"
+    },
+    {
+      "area": "マーケティング",
+      "example": "filming-softwareで製品紹介フィルムを制作"
+    },
+    {
+      "area": "Webサイト運用",
+      "example": "fixing-metadataで検索プレビューやSNSカードを修正"
+    }
+  ],
+  "target_users": "AIエージェントでUI開発やデザイン作業を進めたい開発者・デザイナー。",
+  "cautions": [
+    "個々のskillの内容は各SKILL.mdで確認してから使う",
+    "エージェントに実行させる前にskillの指示内容を把握する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-06"
+}

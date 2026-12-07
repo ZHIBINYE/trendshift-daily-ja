@@ -1,0 +1,56 @@
+{
+  "full_name": "BetterDB-inc/monitor",
+  "title_ja": "Valkey/Redis向けリアルタイム監視",
+  "category": "インフラ・DevOps",
+  "summary_ja": "ValkeyとRedisの監視ツール。通常は失われるスローログやコマンド傾向、クライアント活動、異常シグナルを保存し、過去の障害を後から調査できる。Valkey 8.xをネイティブ対応し、Redis 6以降も利用可能。",
+  "features": [
+    "スローログの永続化と分析",
+    "コマンドパターンやクライアント活動の記録",
+    "異常シグナルの検出",
+    "Valkey 8.xのCOMMANDLOGなどに対応",
+    "Dockerイメージとnpmパッケージで提供"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Dockerでコンテナを起動し、ポート3001を公開",
+      "接続先のホストやパスワードを環境変数で指定",
+      "ブラウザでダッシュボードにアクセス"
+    ],
+    "code": "docker run -d --name betterdb -p 3001:3001 betterdb/monitor:latest"
+  },
+  "effects": [
+    "深夜に起きた障害の原因を後から追跡できる",
+    "遅いコマンドの特定でチューニングを効率化",
+    "監査証跡でアクセス状況を把握"
+  ],
+  "domains": [
+    {
+      "area": "SRE・運用",
+      "example": "Valkeyの性能劣化の原因調査"
+    },
+    {
+      "area": "Webサービス",
+      "example": "キャッシュ層の異常検知"
+    },
+    {
+      "area": "セキュリティ監査",
+      "example": "クライアントアクセスの証跡確認"
+    },
+    {
+      "area": "クラウド移行",
+      "example": "RedisからValkeyへの移行時の挙動比較"
+    }
+  ],
+  "target_users": "ValkeyやRedisを本番運用するSRE・バックエンドチーム。",
+  "cautions": [
+    "ライセンスはMITと商用の併用（バッジ表示）で、機能により条件が異なる可能性",
+    "本番DBのパスワードを渡すため、接続権限は最小限にする",
+    "監視データの保存先と保持期間を事前に確認する"
+  ],
+  "license": "MIT + Commercial",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-06"
+}

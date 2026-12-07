@@ -1,0 +1,57 @@
+{
+  "full_name": "bilalgursen/liquid-glass",
+  "title_ja": "WebGLで描くガラス質感Reactコンポーネント",
+  "category": "開発ツール",
+  "summary_ja": "ボタン、スイッチ、スライダーなどを屈折するガラスのレンズとしてWebGL2で描画するReactコンポーネント集。ファイルをコピーして使う方式で、バネ物理の動きを持つ。",
+  "features": [
+    "GlassButtonなど押下で膨らむボタン",
+    "選択がレンズとして移動するGlassTabs",
+    "スライドで確定するGlassSlideToConfirm",
+    "背景を屈折させるGlassCard",
+    "shadcn CLIで導入可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "React 19・Tailwind CSS v4・@/エイリアスの環境を用意",
+      "shadcn CLIでコンポーネントを追加、またはディレクトリをコピー",
+      "GlassButtonなどをimportして配置",
+      "一部コンポーネントは@ui-sdk/coreと@ui-sdk/reactが必要"
+    ],
+    "code": "npx shadcn@latest add https://liquidglass.onemorethink.dev/r/liquid-glass.json"
+  },
+  "effects": [
+    "iOS風のガラスUIを少ないコードで導入",
+    "動きのある操作感でUIの印象を向上",
+    "必要なファイルだけ取り込める"
+  ],
+  "domains": [
+    {
+      "area": "Webアプリ",
+      "example": "設定画面にガラス質感のスイッチを採用"
+    },
+    {
+      "area": "ランディングページ",
+      "example": "ガラスのCTAボタンで訴求"
+    },
+    {
+      "area": "ダッシュボード",
+      "example": "タブ切替をレンズ表現で演出"
+    },
+    {
+      "area": "決済・承認UI",
+      "example": "スライド確定で誤操作を抑止"
+    }
+  ],
+  "target_users": "React/TailwindでリッチなビジュアルUIを作りたいフロントエンド開発者。",
+  "cautions": [
+    "WebGL2対応ブラウザが必要で、低性能端末では負荷に注意",
+    "Apple公式ではないデザインの再現",
+    "外部のドキュメントサイトからの導入コマンドは内容を確認してから実行"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-06"
+}
