@@ -1,0 +1,57 @@
+{
+  "full_name": "MiniMax-AI/MFlashKV",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "GPUからNVMe SSDへ直接4KiB入出力するKVライブラリ",
+  "category": "インフラ・DevOps",
+  "summary_ja": "アクセラレータ（NVIDIA CUDA、Ascend 950）のカーネルから、NVMe SSDの4KiBブロックを直接読み書きするためのライブラリ。LLMのKVキャッシュ退避などを想定していると考えられる。",
+  "features": [
+    "GPUワープがRoCEv2経由でNVMeキューを駆動（DOCA GPUNetIO）",
+    "Ascend 950 AIVからUDMA/URMAでSSDへアクセス",
+    "共通のバッチ記述子とステータス形式",
+    "SSD側で動くカーネルモジュール mflashkv_target.ko",
+    "CUDA Graphで動く read/write サンプル"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux x86-64とHopper以上のGPU、RoCEv2 NICなどの要件を確認する",
+      "make でターゲット一覧を確認する",
+      "CUDAイニシエータとSSDターゲットをビルドする",
+      "対象SSDを切り離し、サンプル read/write を実行する"
+    ],
+    "code": "make -j cuda DEPTH=256\nmake target TRANSPORT=verbs"
+  },
+  "effects": [
+    "CPUを介さずGPUからSSDにアクセスできる",
+    "大容量データの入出力レイテンシ削減が期待できる",
+    "CUDAとAscendで同じ記述子形式を使える"
+  ],
+  "domains": [
+    {
+      "area": "LLM推論基盤",
+      "example": "KVキャッシュをSSDへ退避して長文脈に対応"
+    },
+    {
+      "area": "HPC",
+      "example": "GPU直結のストレージI/O研究"
+    },
+    {
+      "area": "ストレージ開発",
+      "example": "NVMeキューのユーザー空間制御の検証"
+    },
+    {
+      "area": "クラウドインフラ",
+      "example": "GPUサーバーのストレージ階層設計"
+    }
+  ],
+  "target_users": "GPU・NVMe・RDMAに詳しいインフラ/システム研究開発者。",
+  "cautions": [
+    "ターゲットモジュールはNVMeコントローラを占有し、writeサンプルは指定ブロックを上書きする。専用のオフラインSSDでのみ試すこと",
+    "Hopper以上のGPU、DOCA 3.4、RoCEv2 NICなど特殊なハード環境が必須",
+    "公開直後で実運用の成熟度は不明"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

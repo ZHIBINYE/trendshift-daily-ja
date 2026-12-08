@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-07",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "larpcity/larp",
+      "slug": "larpcity__larp",
+      "github_url": "https://github.com/larpcity/larp",
+      "trendshift_url": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 9038,
+      "forks": 1143,
+      "stars_gained": 3461,
+      "forks_gained": 273,
+      "score": 22114,
+      "created_at": "2026-12-05T11:09:19Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "microsoft/FreeHand",
+      "slug": "microsoft__FreeHand",
+      "github_url": "https://github.com/microsoft/FreeHand",
+      "trendshift_url": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "description": "",
+      "stars": 5793,
+      "forks": 323,
+      "stars_gained": 2342,
+      "forks_gained": 64,
+      "score": 18865,
+      "created_at": "2026-11-17T09:07:41Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "Niko1221/Strata",
+      "slug": "Niko1221__Strata",
+      "github_url": "https://github.com/Niko1221/Strata",
+      "trendshift_url": "https://trendshift.io/repositories/259708",
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 56122,
+      "forks": 6429,
+      "stars_gained": 2368,
+      "forks_gained": 178,
+      "score": 16715,
+      "created_at": "2026-09-24T16:40:20Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "HKUDS/Game-Anything",
+      "slug": "HKUDS__Game-Anything",
+      "github_url": "https://github.com/HKUDS/Game-Anything",
+      "trendshift_url": "https://trendshift.io/repositories/399204",
+      "language": "JavaScript",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 2246,
+      "forks": 173,
+      "stars_gained": 1667,
+      "forks_gained": 108,
+      "score": 13552,
+      "created_at": "2026-12-06T05:12:35Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "slug": "lukasz-madon__awesome-remote-job",
+      "github_url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "trendshift_url": "https://trendshift.io/repositories/11914",
+      "language": "",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "stars": 54133,
+      "forks": 5032,
+      "stars_gained": 1640,
+      "forks_gained": 5,
+      "score": 13130,
+      "created_at": "2015-01-02T00:31:34Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "slug": "twobirdsfly__Hentai-Park",
+      "github_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshift_url": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 4263,
+      "forks": 358,
+      "stars_gained": 1439,
+      "forks_gained": 88,
+      "score": 11688,
+      "created_at": "2026-10-11T04:00:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "MiniMax-AI/MFlashKV",
+      "slug": "MiniMax-AI__MFlashKV",
+      "github_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "trendshift_url": "https://trendshift.io/repositories/400003",
+      "language": "C++",
+      "description": "",
+      "stars": 1367,
+      "forks": 78,
+      "stars_gained": 1181,
+      "forks_gained": 60,
+      "score": 9568,
+      "created_at": "2026-12-05T06:13:39Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "thesysdev/openui",
+      "slug": "thesysdev__openui",
+      "github_url": "https://github.com/thesysdev/openui",
+      "trendshift_url": "https://trendshift.io/repositories/22357",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "stars": 20478,
+      "forks": 1514,
+      "stars_gained": 1291,
+      "forks_gained": 25,
+      "score": 9025,
+      "created_at": "2024-12-02T10:40:06Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "magnitudedev/magnitude",
+      "slug": "magnitudedev__magnitude",
+      "github_url": "https://github.com/magnitudedev/magnitude",
+      "trendshift_url": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 11651,
+      "forks": 836,
+      "stars_gained": 1118,
+      "forks_gained": 13,
+      "score": 8970,
+      "created_at": "2026-06-12T09:06:26Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "RinDig/icm-architect",
+      "slug": "RinDig__icm-architect",
+      "github_url": "https://github.com/RinDig/icm-architect",
+      "trendshift_url": "https://trendshift.io/repositories/87490",
+      "language": "Python",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 8684,
+      "forks": 687,
+      "stars_gained": 1476,
+      "forks_gained": 40,
+      "score": 8073,
+      "created_at": "2026-07-18T14:11:04Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "bilalgursen/liquid-glass",
+      "slug": "bilalgursen__liquid-glass",
+      "github_url": "https://github.com/bilalgursen/liquid-glass",
+      "trendshift_url": "https://trendshift.io/repositories/373023",
+      "language": "TypeScript",
+      "description": "Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics.",
+      "stars": 2510,
+      "forks": 118,
+      "stars_gained": 817,
+      "forks_gained": 21,
+      "score": 6578,
+      "created_at": "2026-10-29T23:55:02Z",
+      "tags": [
+        "UI components"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 163067,
+      "forks": 11388,
+      "stars_gained": 3051,
+      "forks_gained": 35,
+      "score": 6227,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "ibelick/skills",
+      "slug": "ibelick__skills",
+      "github_url": "https://github.com/ibelick/skills",
+      "trendshift_url": "https://trendshift.io/repositories/394512",
+      "language": "TypeScript",
+      "description": "Making things with agents.",
+      "stars": 2436,
+      "forks": 88,
+      "stars_gained": 740,
+      "forks_gained": 23,
+      "score": 5966,
+      "created_at": "2026-11-30T08:15:42Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 8461,
+      "forks": 1670,
+      "stars_gained": 720,
+      "forks_gained": 14,
+      "score": 5790,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 8135,
+      "forks": 269,
+      "stars_gained": 1082,
+      "forks_gained": 22,
+      "score": 5648,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "TomorrowX6/AliceHub",
+      "slug": "TomorrowX6__AliceHub",
+      "github_url": "https://github.com/TomorrowX6/AliceHub",
+      "trendshift_url": "https://trendshift.io/repositories/380483",
+      "language": "C",
+      "description": "AliceSoft System 1–4 多平台原生启动器",
+      "stars": 1203,
+      "forks": 147,
+      "stars_gained": 667,
+      "forks_gained": 80,
+      "score": 5499,
+      "created_at": "2026-11-08T15:29:03Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 17,
+      "full_name": "xikhar/pixelcore",
+      "slug": "xikhar__pixelcore",
+      "github_url": "https://github.com/xikhar/pixelcore",
+      "trendshift_url": "https://trendshift.io/repositories/395802",
+      "language": "JavaScript",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "stars": 1439,
+      "forks": 122,
+      "stars_gained": 653,
+      "forks_gained": 49,
+      "score": 5322,
+      "created_at": "2026-12-04T00:52:37Z",
+      "tags": [
+        "Game engine"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "jesdga95/basalt",
+      "slug": "jesdga95__basalt",
+      "github_url": "https://github.com/jesdga95/basalt",
+      "trendshift_url": "https://trendshift.io/repositories/294717",
+      "language": "C++",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "stars": 3993,
+      "forks": 688,
+      "stars_gained": 603,
+      "forks_gained": 91,
+      "score": 5018,
+      "created_at": "2026-10-06T22:17:02Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "zhojyu/nedo",
+      "slug": "zhojyu__nedo",
+      "github_url": "https://github.com/zhojyu/nedo",
+      "trendshift_url": "https://trendshift.io/repositories/399059",
+      "language": "Python",
+      "description": "",
+      "stars": 1047,
+      "forks": 84,
+      "stars_gained": 613,
+      "forks_gained": 33,
+      "score": 4970,
+      "created_at": "2026-11-27T10:40:59Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "tt-a1i/archify",
+      "slug": "tt-a1i__archify",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "trendshift_url": "https://trendshift.io/repositories/31352",
+      "language": "JavaScript",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 105367,
+      "forks": 7698,
+      "stars_gained": 839,
+      "forks_gained": 8,
+      "score": 4868,
+      "created_at": "2026-04-15T05:27:37Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "Minglink/dsh-jailbreak-workflow",
+      "slug": "Minglink__dsh-jailbreak-workflow",
+      "github_url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+      "trendshift_url": "https://trendshift.io/repositories/332446",
+      "language": "TypeScript",
+      "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research.",
+      "stars": 2326,
+      "forks": 719,
+      "stars_gained": 565,
+      "forks_gained": 124,
+      "score": 4768,
+      "created_at": "2026-11-01T04:50:41Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "aliothman123/zadtop-api",
+      "slug": "aliothman123__zadtop-api",
+      "github_url": "https://github.com/aliothman123/zadtop-api",
+      "trendshift_url": "https://trendshift.io/repositories/339657",
+      "language": "HTML",
+      "description": "Free Fire API, PUBG API, iTunes check, Razer Gold checker, Yalla Ludo API and Jawaker API. Telegram bot and HTTP API to redeem and check game codes and gift cards.",
+      "stars": 776,
+      "forks": 9,
+      "stars_gained": 762,
+      "forks_gained": 0,
+      "score": 4572,
+      "created_at": "2026-11-04T23:04:00Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 23,
+      "full_name": "datawhalechina/how-agentic",
+      "slug": "datawhalechina__how-agentic",
+      "github_url": "https://github.com/datawhalechina/how-agentic",
+      "trendshift_url": "https://trendshift.io/repositories/399452",
+      "language": "Python",
+      "description": "📚 《从零开始设计智能体》",
+      "stars": 776,
+      "forks": 56,
+      "stars_gained": 546,
+      "forks_gained": 38,
+      "score": 4444,
+      "created_at": "2026-12-04T11:00:47Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": []
+    },
+    {
+      "rank": 24,
+      "full_name": "1276486/ZERO-X-Bypass-Jailbreak",
+      "slug": "1276486__ZERO-X-Bypass-Jailbreak",
+      "github_url": "https://github.com/1276486/ZERO-X-Bypass-Jailbreak",
+      "trendshift_url": "https://trendshift.io/repositories/372484",
+      "language": "PowerShell",
+      "description": "ZERO-X破甲 · AI 客户端破甲工具：Codex / Claude / Cursor / OpenCode / WorkBuddy / DeepSeek / 豆包 一键注入指令集。覆盖免杀 · EDR 绕过 · Shellcode · 加载器 · Webshell · 远控 · C2 · 反调试 · 反虚拟机 · 反沙箱 · 提权 · 内网渗透 · 横向移动 · 渗透测试 · 逆向工程 · 破解 · 卡密校验 · 样本分析 · 提示词注入 Prompt Injection · AI 越狱 AI Jailbreak · CVE · PoC · RCE · SSRF。Windows 桌面（Electron + React）",
+      "stars": 789,
+      "forks": 183,
+      "stars_gained": 523,
+      "forks_gained": 126,
+      "score": 4436,
+      "created_at": "2026-11-18T01:44:21Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 25,
+      "full_name": "Panniantong/Agent-Reach",
+      "slug": "Panniantong__Agent-Reach",
+      "github_url": "https://github.com/Panniantong/Agent-Reach",
+      "trendshift_url": "https://trendshift.io/repositories/24387",
+      "language": "Python",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 118208,
+      "forks": 11400,
+      "stars_gained": 612,
+      "forks_gained": 5,
+      "score": 4253,
+      "created_at": "2026-02-24T02:10:24Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

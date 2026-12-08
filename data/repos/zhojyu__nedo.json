@@ -1,0 +1,58 @@
+{
+  "full_name": "zhojyu/nedo",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "学習済みで布や弾性体を動かすニューラル最適化器",
+  "category": "研究・学術",
+  "summary_ja": "Neural Deformable Optimizerの簡易実装。自己教師あり学習した事前学習済みチェックポイントで、衣服や弾性体の変形シミュレーションを推論できる。学習コードなどは含まれず、完全版は今後公開予定。",
+  "features": [
+    "衣服の多層シミュレーション（階段、バスケ、ブレイクダンス等）",
+    "縫い合わせパネルや体積弾性体など未学習条件への対応例",
+    "Frankaロボットによる畳み込み例",
+    "infer.py と render.py による推論・動画化",
+    "RTX 4090で98分学習した事前学習済み重み"
+  ],
+  "how_to_use": {
+    "steps": [
+      "LinuxとNVIDIA GPU（CUDA 12）を用意する",
+      "conda環境を作成して有効化する",
+      "READMEのリンクからサンプルデータを入手し隣に展開する",
+      "infer.py でシミュレーションを実行する",
+      "render.py で結果を動画化する"
+    ],
+    "code": "conda env create -f environment.yml\nconda activate nedo\npython infer.py --config examples/configs/two-layers.yaml --weights checkpoints/2026-12-05.pt --output outputs/two-layers\npython render.py outputs/two-layers"
+  },
+  "effects": [
+    "布シミュレーションの結果を高速に得られる",
+    "未知の弾性条件への汎化を確認できる",
+    "論文の手法を手元で再現できる"
+  ],
+  "domains": [
+    {
+      "area": "アパレル",
+      "example": "服の動きや重ね着の検証"
+    },
+    {
+      "area": "CG/アニメーション",
+      "example": "キャラクター衣装の物理シミュレーション"
+    },
+    {
+      "area": "ロボティクス",
+      "example": "布操作タスクの検証"
+    },
+    {
+      "area": "研究",
+      "example": "物理ベースの最適化手法の比較"
+    }
+  ],
+  "target_users": "物理シミュレーションや深層学習の研究者・CG技術者。",
+  "cautions": [
+    "簡易版で学習コードや履歴設定は未公開",
+    "サンプルデータは外部（Dropbox）から別途取得する",
+    "CUDA 12対応のLinux GPU環境が必要"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

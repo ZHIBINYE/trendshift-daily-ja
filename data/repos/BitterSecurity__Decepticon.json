@@ -1,0 +1,57 @@
+{
+  "full_name": "BitterSecurity/Decepticon",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "レッドチーム向け自律ハッキングエージェント",
+  "category": "セキュリティ",
+  "summary_ja": "レッドチーム演習を自律的に進めるAIエージェント。Docker Composeでローカルにサービス群を立ち上げ、ターミナルCLIから操作する。現在はRustへの移植が進行中と説明されている。",
+  "features": [
+    "ターミナルCLI/TUIによる対話操作と /plan などのコマンド",
+    "LiteLLM、PostgreSQL、Neo4j、LangGraphなどを含むコアスタック",
+    "BloodHound CE、Sliver C2、Ghidraなどを必要時に起動",
+    "Redモードと調査用のBlueモード",
+    "セッションの保存と再開"
+  ],
+  "how_to_use": {
+    "steps": [
+      "DockerとDocker Compose v2を用意する",
+      "READMEのインストールコマンドを実行する",
+      "decepticon onboard でプロバイダとAPIキーを設定する",
+      "decepticon でCLIを起動し、演習の指示を出す"
+    ],
+    "code": "curl -fsSL https://decepticon.red/install | bash\ndecepticon onboard\ndecepticon"
+  },
+  "effects": [
+    "偵察から報告までの定型作業を自動化できる",
+    "レッドチーム演習の準備時間を短縮できる",
+    "攻撃手法の検証を再現可能な形で記録できる"
+  ],
+  "domains": [
+    {
+      "area": "セキュリティ診断",
+      "example": "許可を得た環境での侵入テストの自動化"
+    },
+    {
+      "area": "レッドチーム演習",
+      "example": "攻撃シナリオの実行と記録"
+    },
+    {
+      "area": "SOC/ブルーチーム",
+      "example": "検知検証のための攻撃再現"
+    },
+    {
+      "area": "教育・CTF",
+      "example": "演習環境での攻撃手法の学習"
+    }
+  ],
+  "target_users": "許可された範囲で演習・診断を行うセキュリティ専門家やチーム。",
+  "cautions": [
+    "許可された対象にのみ使用すること。無許可の攻撃は違法",
+    "インストールはcurlでスクリプトを取得してbashに渡す方式のため、実行前に内容を確認する",
+    "LLMのAPIキー、Docker環境、リソースが必要"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

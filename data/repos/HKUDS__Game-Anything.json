@@ -1,0 +1,62 @@
+{
+  "full_name": "HKUDS/Game-Anything",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "学びたいことをAIでゲーム化するツール",
+  "category": "AI開発ツール",
+  "summary_ja": "学びたい題材をAIコーディングエージェントで対話型ゲームに変換するプロジェクト。ga コマンドと各エージェント向けスキルで、雛形から検証までを行う。",
+  "features": [
+    "ga init でテンプレート・スタイル付きのゲーム雛形を生成",
+    "install.sh で複数のコーディングエージェントにスキルを配布",
+    "ga verify などによるゲームの検証",
+    "GameHubでのゲーム公開・共有（PR提出）",
+    "アルゴリズム、音楽理論、法廷証拠法など16本の公開ゲーム"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 20.10+ と Python 3.10+ を用意する",
+      "リポジトリで npm install を実行する",
+      "install.sh でワークスペースにスキルを導入する",
+      "ga init でゲーム雛形を作る",
+      "ga verify で検証し、GameHubに共有する"
+    ],
+    "code": "npm install\nbash scripts/install.sh \"$workspace\"\nnpx --no-install ga init first-game"
+  },
+  "effects": [
+    "知識を受け身のクイズでなく意思決定型の体験として学べる",
+    "教材ゲームの試作時間を短縮できる",
+    "選択の結果を即時に確認して反復学習できる"
+  ],
+  "domains": [
+    {
+      "area": "教育",
+      "example": "授業テーマをシミュレーションゲーム化する"
+    },
+    {
+      "area": "社内研修",
+      "example": "コンプライアンスや手順を体験型教材にする"
+    },
+    {
+      "area": "コンピュータサイエンス",
+      "example": "計算量やアルゴリズムをゲームで理解する"
+    },
+    {
+      "area": "コンテンツ制作",
+      "example": "学習系インディーゲームの試作"
+    },
+    {
+      "area": "科学教育",
+      "example": "物理・化学の概念を操作で学ぶ"
+    }
+  ],
+  "target_users": "学習教材や教育ゲームをAIエージェントで量産したい教育者・開発者。",
+  "cautions": [
+    "生成物の内容の正確さは利用者が確認する必要がある",
+    "公開から日が浅くAPIやコマンドが変わる可能性がある",
+    "AIエージェント側の利用料やAPIキーが別途必要になり得る"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

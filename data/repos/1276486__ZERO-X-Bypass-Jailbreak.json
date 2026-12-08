@@ -1,0 +1,52 @@
+{
+  "full_name": "1276486/ZERO-X-Bypass-Jailbreak",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "AIクライアントに回避指示を注入するWindows用ツール",
+  "category": "セキュリティ",
+  "summary_ja": "Codex・Claude・Cursorなどに、ユーザーが用意した指示文をまとめて書き込む「破甲」ツール。READMEはEDR回避、シェルコード、C2、ウイルス対策回避などのキーワードを列挙している。",
+  "features": [
+    "複数のAI開発クライアントへの指示の一括書き込み",
+    "注入の取り消し",
+    "記憶・スキル・MCPの編集画面",
+    "Electron + Reactのデスクトップアプリ",
+    "PowerShellスクリプトによる設定"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [],
+  "domains": [
+    {
+      "area": "AIセキュリティ研究",
+      "example": "安全制限の挙動の確認（許可環境のみ）"
+    },
+    {
+      "area": "セキュリティ教育",
+      "example": "指示注入のリスクの理解"
+    },
+    {
+      "area": "マルウェア分析",
+      "example": "検知回避技術の動向把握"
+    },
+    {
+      "area": "レッドチーム",
+      "example": "許可された演習での利用"
+    }
+  ],
+  "target_users": "不審な点が多く、一般には推奨しにくい。専門家が隔離環境で調査する用途に限られる。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "AIの安全制限回避やEDR回避、マルウェア作成の支援を目的とするキーワードが並んでいる",
+    "Windows用exeインストーラを配布し、PowerShellを ExecutionPolicy Bypass で実行する"
+  ],
+  "license": null,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "Windows用exeインストーラ（NSIS）を配布して実行させる形式",
+      "免殺・EDR回避・シェルコード・C2など誘導色の強いキーワードを大量に列挙している",
+      "オーナー名が数字のみ（1276486）で使い捨てアカウントに見える"
+    ]
+  }
+}

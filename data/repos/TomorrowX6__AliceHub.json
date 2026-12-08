@@ -1,0 +1,60 @@
+{
+  "full_name": "TomorrowX6/AliceHub",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "AliceSoft旧作をスマホ・Switchで動かすランチャー",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "AliceSoftのSystem 1〜4のゲームを、Android・iOS・Nintendo Switch（Homebrew）・Linuxでネイティブに動かすオープンソースのランチャー。ゲーム本体は含まれない。",
+  "features": [
+    "system3-sdl2・xsystem35・xsystem4の3エンジンを自動判別",
+    "フォルダ・zip/rar/7z・iso/mdf形式からのインポート",
+    "ゲームごとのセーブの分離とバックアップ/復元",
+    "Android/iOS/Switch/Linux向けパッケージ",
+    "F-Droid・SideStore・HBAS向けの自前ソース"
+  ],
+  "how_to_use": {
+    "steps": [
+      "公式サイトまたは最新Releaseから自分の端末用パッケージを入手する",
+      "Androidはapk、iOSはipaを自己署名で導入、SwitchはNROを /switch/ に置く",
+      "自分が利用権を持つゲームファイルをインポートする",
+      "ランチャーから起動する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "Wineやx86変換なしで古いタイトルを動かせる",
+    "複数端末でゲームを楽しめる",
+    "セーブの管理が容易になる"
+  ],
+  "domains": [
+    {
+      "area": "レトロゲーム愛好家",
+      "example": "所有するAliceSoft作品をスマホで遊ぶ"
+    },
+    {
+      "area": "ゲーム保存",
+      "example": "手持ち媒体のイメージ管理"
+    },
+    {
+      "area": "ハンディPC",
+      "example": "Steam Deckで旧作を動かす"
+    },
+    {
+      "area": "エンジン研究",
+      "example": "xsystem系の挙動学習"
+    }
+  ],
+  "target_users": "自分で正規に所有するAliceSoft作品を携帯機器で遊びたい人。",
+  "cautions": [
+    "自分に利用権のあるゲームのみ使用すること",
+    "iOSのipaは未署名で自己署名の側面読み込みが必要。非公式ソースの導入は自己責任",
+    "作成から約1か月で新しく、成熟度は不明"
+  ],
+  "license": "GPL v2",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "Releasesのapk・ipa・zip・AppImageなどの実行ファイルを入手して導入する形式",
+      "リポジトリ作成が2026-11-08で、短期間にスターが増加している"
+    ]
+  }
+}

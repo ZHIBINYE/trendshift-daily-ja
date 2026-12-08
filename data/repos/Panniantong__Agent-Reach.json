@@ -1,0 +1,56 @@
+{
+  "full_name": "Panniantong/Agent-Reach",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "AIエージェントにネット閲覧・検索の目を与えるCLI",
+  "category": "AIエージェント",
+  "summary_ja": "Twitter(X)、Reddit、YouTube、GitHub、Bilibili、小紅書など各サイトを、AIエージェントが読み・検索できるようにするCLI。APIの利用料なしで使えると説明されている。",
+  "features": [
+    "X・Reddit・YouTube・小紅書などの検索と閲覧",
+    "単一のCLIから複数プラットフォームを操作",
+    "エージェントへの一言の指示でインストール・更新",
+    "Python 3.10+ で動作",
+    "Discordコミュニティ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.10+ とAIエージェントを用意する",
+      "エージェントにインストール手順のURLを渡して導入を依頼する",
+      "導入後、エージェントに各サイトの検索・閲覧を指示する"
+    ],
+    "code": "帮我安装 Agent Reach：https://raw.githubusercontent.com/Panniantong/Agent-Reach/main/docs/install.md"
+  },
+  "effects": [
+    "エージェントがログイン壁のあるサイトの情報を調べられる",
+    "情報収集・調査の作業時間を短縮できる",
+    "API料金を抑えて多数のサイトを横断検索できる"
+  ],
+  "domains": [
+    {
+      "area": "マーケティング",
+      "example": "SNSの話題・競合調査"
+    },
+    {
+      "area": "リサーチ",
+      "example": "動画・投稿の横断的な情報収集"
+    },
+    {
+      "area": "開発者",
+      "example": "エージェントへの情報取得能力の追加"
+    },
+    {
+      "area": "コンテンツ制作",
+      "example": "トレンドの把握"
+    }
+  ],
+  "target_users": "AIエージェントに外部サイトの検索・閲覧をさせたい開発者・調査担当者。",
+  "cautions": [
+    "各サイトの利用規約やスクレイピング規制に従う必要がある",
+    "導入手順はエージェントにURL先の文書を実行させる方式のため、内容を確認してから許可する",
+    "ログイン情報やCookieの扱いに注意する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

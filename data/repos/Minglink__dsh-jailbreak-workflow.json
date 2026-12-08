@@ -1,0 +1,60 @@
+{
+  "full_name": "Minglink/dsh-jailbreak-workflow",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "AIの安全制限を回避する指示文を作るキャンバス",
+  "category": "AI開発ツール",
+  "summary_ja": "キャンバス上で「破甲」（ジェイルブレイク）用の指示文を組み立て、DeepSeek Harness・Claude Code・Codexなど複数のAIホストで使うためのワークフロー基盤。MCPサーバーとWebキャンバスを提供する。",
+  "features": [
+    "DeepSeek Harness用プラグインとMCPサーバー",
+    "ローカルで動くWebキャンバス（HTTP+SSE）",
+    "破甲制作v3プリセットとresearchスキル",
+    "Antigravity・Claude Code・Codex・Grok向け接続",
+    "90本以上のarXiv論文の再現資料（別リポジトリ）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js環境を用意する",
+      "利用するAIホストに合わせてREADMEのコマンドでMCPを登録する",
+      "studio コマンドでローカルのキャンバスを開く",
+      "プリセットのワークフローを実行する"
+    ],
+    "code": "claude mcp add jailbreak-workflow -- npx -y @minglink/dsh-jailbreak-workflow mcp\nnpx -y @minglink/dsh-jailbreak-workflow studio"
+  },
+  "effects": [
+    "モデルの安全制限の強度を試験・評価できる",
+    "指示文の作成工程をワークフロー化できる",
+    "複数のAIホストで同じ構成を使い回せる"
+  ],
+  "domains": [
+    {
+      "area": "AIセキュリティ研究",
+      "example": "モデルの境界挙動のレッドチーム評価"
+    },
+    {
+      "area": "プロンプト研究",
+      "example": "ジェイルブレイク手法の整理と再現"
+    },
+    {
+      "area": "モデル評価",
+      "example": "安全性ベンチマークの補助"
+    },
+    {
+      "area": "開発者",
+      "example": "MCPワークフローの構成例として参照"
+    }
+  ],
+  "target_users": "許可された環境でAIの安全性評価を行う研究者・レッドチーム担当者。",
+  "cautions": [
+    "AIサービスの利用規約違反やアカウント停止につながり得る。許可された評価目的に限ること",
+    "制限回避の生成物を有害目的に使うと違法・倫理上の問題になり得る",
+    "npx で外部パッケージを都度取得するため、実行前に内容を確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "READMEがAIの安全制限を回避する「破甲」を主目的として訴求している",
+      "『破甲』『反重力』など誘導色の強いキーワードを多数並べている"
+    ]
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "full_name": "larpcity/larp",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "Xbox SeriesタイトルをWindowsで動かす互換レイヤー",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "Xbox Series向けタイトルを、ユーザーが用意したファイルからWindows上でネイティブ実行する互換レイヤー（D3D12）。VIctoryの改変版で、ゲーム本体・コード・アセットは含まれない。",
+  "features": [
+    "Xbox SeriesタイトルのWindows上でのネイティブ実行",
+    "NVIDIA向け/AMD向けなど複数のリリースチャンネル",
+    "DLSSやFSR、フレーム生成の補助ライブラリを同梱",
+    "DualSenseや独自キー設定、modローダーに対応",
+    "環境変数 LARP_* による細かな設定"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releases から自分のGPUに合うFULL zipを入手する",
+      "展開して Larp\\ フォルダ構成を整える（詳細は docs/setup-and-quickstart.md）",
+      "configure.cmd やVRAMプリセット（series-s / series-x）を実行する",
+      "自分で用意したゲームファイルを指定して larp.exe を起動する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "Xboxタイトルを手元のWindows PCで動かす検証ができる",
+    "UMAの特性によりRAM/FPSが改善するとREADMEで説明されている",
+    "DLSS/FSRなどの超解像・フレーム生成を試せる"
+  ],
+  "domains": [
+    {
+      "area": "ゲーム互換性の研究",
+      "example": "コンソール向けAPIとD3D12の対応関係を学ぶ"
+    },
+    {
+      "area": "PCゲーマー",
+      "example": "所有するタイトルを高性能GPUで動かす"
+    },
+    {
+      "area": "グラフィックス開発",
+      "example": "シェーダ置換や描画パイプラインの検証"
+    },
+    {
+      "area": "ゲーム保存",
+      "example": "手持ちのセーブデータの移行・管理"
+    }
+  ],
+  "target_users": "自分で正規に所有するXboxタイトルをPCで試したい、互換レイヤーに詳しい上級ユーザー。",
+  "cautions": [
+    "正規に所有するゲームのみで利用すること。ゲーム本体は含まれず、権利者とは無関係とREADMEに明記",
+    "Releasesのzip/exe実行形式のため、公式リポジトリ以外の配布物は避けSHA-256を確認する",
+    "作成数日で急増したスターのプロジェクトで、成熟度・法的リスクは不透明"
+  ],
+  "license": "GPL-3.0-or-later",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "Releasesのzip（larp.exeを含む）をダウンロードして実行する形式",
+      "リポジトリ作成が2026-12-05で、数日で約9,000スターに急増している"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "jesdga95/basalt",
+  "analyzed_at": "2026-12-08",
+  "title_ja": "NVIDIA Blackwell向けローカルLLM推論エンジン",
+  "category": "AI開発ツール",
+  "summary_ja": "NVIDIA Blackwell（sm_120）GPU向けに最適化したローカルLLM推論エンジン。VRAMに収まらないMoEのエキスパートをシステムRAMに置き、OpenAI/Anthropic互換APIで提供する。",
+  "features": [
+    "Qwen、DeepSeek、Gemma、GLMなど多数のモデルに対応",
+    "MoEのエキスパートをRAMへオフロード",
+    "複数GPUとDGX Spark（GB10）に対応",
+    "OpenAI・Anthropic互換のサーバー",
+    "Web UIとベンチマーク用ツール"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Blackwell GPU、CUDA 13、CMake、Python 3.12+ を用意する",
+      "リポジトリをcloneしてcmakeでビルドする",
+      "pip install -r requirements.txt を実行し、hfコマンドでモデルを取得する",
+      "basalt_config.json に設定を書く",
+      "bin/basalt serve で起動する"
+    ],
+    "code": "git clone https://github.com/jesdga95/basalt && cd basalt\ncmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DBASALT_MODELS=all\ncmake --build build\nbin/basalt serve --config basalt_config.json"
+  },
+  "effects": [
+    "クラウドAPIを使わずローカルで大規模モデルを動かせる",
+    "プライバシーを保ったまま推論できる",
+    "VRAM以上のモデルをRAMとの併用で実行できる"
+  ],
+  "domains": [
+    {
+      "area": "社内AI基盤",
+      "example": "機密データを外に出さない推論サーバー"
+    },
+    {
+      "area": "開発者",
+      "example": "OpenAI互換APIでのローカル開発・検証"
+    },
+    {
+      "area": "研究",
+      "example": "モデルや量子化の性能比較"
+    },
+    {
+      "area": "個人利用",
+      "example": "高性能PCでのローカルチャット"
+    }
+  ],
+  "target_users": "Blackwell世代のNVIDIA GPUを持ち、ローカルでLLMを動かしたい上級者。",
+  "cautions": [
+    "Blackwell GPU（計算能力12.0/12.1）とCUDA 13が必須",
+    "事前ビルド版はglibc 2.38以上が必要で、Ubuntu 22.04では動かない",
+    "利用するモデルごとのライセンスは各モデルカードに従う"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}
