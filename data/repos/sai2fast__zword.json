@@ -1,0 +1,59 @@
+{
+  "full_name": "sai2fast/zword",
+  "title_ja": "AI エージェント向け高速リバースエンジニアリング",
+  "category": "セキュリティ",
+  "summary_ja": "実行ファイルやライブラリ、ファームウェア、アプリパッケージを解析し、関数を C 風の疑似コードに逆コンパイルする Rust 製エンジン。MCP サーバーを備え、AI エージェントから根拠つきで問い合わせられる。",
+  "features": [
+    "バイナリ全体の高速な逆コンパイル（README では Ghidra 比で大幅に高速と報告）",
+    "MCP ネイティブ（find / decompile / callers / strings / diff など）",
+    "各回答に元バイトへの根拠と complete/partial の状態を付与",
+    "IPSW・APK・IPA・ディスクイメージ等にも対応",
+    "単一の Rust バイナリで Linux / macOS / Windows に対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Rust をインストールし、cargo でビルド・インストール",
+      "zword-mcp setup で Claude Code / Desktop / Cursor に登録",
+      "エージェントに解析したいバイナリと質問を伝える",
+      "ターミナルから zword コマンドを直接使うことも可能"
+    ],
+    "code": "cargo install --locked --path . --bin zword --bin zword-mcp\nzword-mcp setup"
+  },
+  "effects": [
+    "バイナリ解析の待ち時間を短縮",
+    "エージェントが根拠つきで関数の挙動を説明でき、確認が容易",
+    "大きな関数もページ分割で扱えコンテキストに収まる"
+  ],
+  "domains": [
+    {
+      "area": "セキュリティ調査",
+      "example": "マルウェアや不審バイナリの挙動調査（許可された範囲で）"
+    },
+    {
+      "area": "脆弱性研究",
+      "example": "自社製品・許可対象の脆弱性探索"
+    },
+    {
+      "area": "レガシー資産の解析",
+      "example": "ソースが失われたライブラリの動作把握"
+    },
+    {
+      "area": "互換性調査",
+      "example": "相互運用のためのファイル形式・API の調査"
+    }
+  ],
+  "target_users": "バイナリ解析を AI エージェントと組み合わせて行いたいセキュリティ研究者・リバースエンジニア。",
+  "cautions": [
+    "解析対象は自分が権利を持つもの、または許可された対象に限ること（著作権・利用規約・法令に注意）",
+    "ビルドに Rust 1.98 以上が必要",
+    "作成から日が浅く、成熟度や性能値は README 記載の自己報告で検証が必要"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から 2 日しか経っていないのに、1 日で約 870 スター増加している"
+    ]
+  },
+  "analyzed_at": "2026-12-09"
+}

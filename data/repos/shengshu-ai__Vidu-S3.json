@@ -1,0 +1,61 @@
+{
+  "full_name": "shengshu-ai/Vidu-S3",
+  "title_ja": "リアルタイム対話・編集の動画生成モデル",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Vidu S3 の公開リポジトリ。肖像を音声に合わせて動かす Avatar と、カメラ映像や動画をプロンプトでリアルタイム編集する Editing の推論コード、制御サービス、ブラウザクライアントを含む。モデルの重みは別途取得する。",
+  "features": [
+    "Avatar: リップシンクと身体動作つきのアバター生成",
+    "Editing: テキストや参照画像によるリアルタイム動画編集",
+    "S3-Engine / S3-Director / S3-Studio の 3 コンポーネント",
+    "Pro / Mini の 2 種類のバックボーン",
+    "複数の民生用 GPU での 1080p ストリーミング"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux GPU サーバーに Python 3.14 環境を用意",
+      "リポジトリを clone して依存パッケージをインストール",
+      "SageAttention / FlashAttention のビルド済み wheel を導入",
+      "Hugging Face からモデルのチェックポイントを取得",
+      "S3-Studio（ブラウザ）またはオフライン推論で実行"
+    ],
+    "code": "conda create -n vidu-s3 python=3.14 pip -y\nconda activate vidu-s3\n\ngit clone https://github.com/shengshu-ai/Vidu-S3.git\ncd Vidu-S3\npip install -r requirements.txt"
+  },
+  "effects": [
+    "ライブ配信や会議で背景・服装などをリアルタイムに変更",
+    "音声に合わせて話すバーチャルキャラクターを作成",
+    "動画編集の工程を短縮",
+    "公式のホスト型 API でも試せる"
+  ],
+  "domains": [
+    {
+      "area": "ライブ配信・VTuber",
+      "example": "アバターに話させ、配信映像を即時に加工"
+    },
+    {
+      "area": "広告・マーケティング",
+      "example": "商品や衣装を差し替えた動画の素早い試作"
+    },
+    {
+      "area": "ゲーム開発",
+      "example": "コード駆動のゲーム表現や会話キャラクターの試作"
+    },
+    {
+      "area": "教育・研修",
+      "example": "講師アバターによる解説動画の作成"
+    }
+  ],
+  "target_users": "GPU 環境があり、リアルタイム動画生成を研究・プロダクトに組み込みたい開発者。",
+  "cautions": [
+    "Vidu S3 Community Model License で、Acceptable Use Policy を含む独自条件が適用される",
+    "Python 3.14・CUDA 13.0 など要件が厳しく、高性能 GPU が必要",
+    "人物の顔や声を扱うため、肖像権・ディープフェイク対策に留意"
+  ],
+  "license": "Vidu S3 Community Model License",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から 2 日しか経っていないのに、1 日で約 670 スター増加している"
+    ]
+  },
+  "analyzed_at": "2026-12-09"
+}

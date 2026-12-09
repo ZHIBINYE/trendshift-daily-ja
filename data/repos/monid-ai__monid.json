@@ -1,0 +1,58 @@
+{
+  "full_name": "monid-ai/monid",
+  "title_ja": "エージェントツール版 OpenRouter のコネクタ層",
+  "category": "AIエージェント",
+  "summary_ja": "1 つのベース URL とキーで、Web 検索・スクレイピング・企業情報・画像/動画生成など 2,000 以上のツールにエージェントからアクセスできるサービスのコネクタ基盤。宣言的にエンドポイントを定義し、PR で追加できる。",
+  "features": [
+    "discover / inspect / run の 3 動詞（最初の 2 つは無料）",
+    "呼び出しごとの従量課金モデルを各コネクタで宣言",
+    "価格・稼働状況・遅延を踏まえたエンドポイント選択",
+    "TypeScript の defineProvider / defineEndpoint による宣言的コネクタ",
+    "Deno によるリプレイテスト"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Deno 2.x を用意して clone",
+      "deno task check && deno task test でテスト",
+      "ベンダーの API キーを環境変数に設定",
+      "engine:run でエンドポイントを実行",
+      "catalog コマンドでプロバイダ・エンドポイントを調べる"
+    ],
+    "code": "git clone https://github.com/monid-ai/monid.git\ncd monid\ndeno task check && deno task test\n\nexport TINYFISH_CREDENTIALS_API_KEY=...\ndeno task engine:run 'tinyfish#search' \\\n  --query-params '{\"query\":\"solid-state battery suppliers\",\"domain_type\":\"news\"}'"
+  },
+  "effects": [
+    "複数ベンダーの API 連携を 1 つの窓口に統一",
+    "最適なツールを呼び出し時に選べ、ベンダー固定を避けられる",
+    "新規 API の追加を宣言的な定義と PR だけで済ませられる"
+  ],
+  "domains": [
+    {
+      "area": "営業・マーケ",
+      "example": "企業・人物情報の収集をエージェントに任せる"
+    },
+    {
+      "area": "市場調査",
+      "example": "Web 検索・レビュー・市場データを横断取得"
+    },
+    {
+      "area": "コンテンツ制作",
+      "example": "画像・動画・音声生成ツールを 1 つの鍵で利用"
+    },
+    {
+      "area": "API ベンダー",
+      "example": "自社 API をエージェント向けカタログに載せる"
+    }
+  ],
+  "target_users": "多様な外部ツールを使うエージェントを開発する人や、自社 API をエージェントに提供したい事業者。",
+  "cautions": [
+    "リポジトリはコネクタ層で、実際の利用はホスト型の monid.ai サービスと従量課金が前提",
+    "個人・企業情報の収集は各国のプライバシー法・各サービス規約に注意",
+    "ベンダー API キーを自前で用意する場合がある"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-09"
+}

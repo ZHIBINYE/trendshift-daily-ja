@@ -1,0 +1,61 @@
+{
+  "full_name": "andrew-babo/muse4ai",
+  "title_ja": "Muse アカウントを AI 社員化するデスクトップアプリ",
+  "category": "AIエージェント",
+  "summary_ja": "Muse のアカウントごとに、名前・記憶・スキルを持つ「AI 社員」を作り、Claude や ChatGPT、Cursor などから MCP / REST で指示・管理できるローカルのデスクトップアプリ。Windows 向けで Linux 版は実験的。",
+  "features": [
+    "アカウントごとの AI 社員（Identity / Soul / Memory / Skills を Markdown で管理）",
+    "MCP サーバー・REST API・CLI（muse4ai assign など）",
+    "タスクコード付きのタスク管理と成果物のローカル保存",
+    "最新 30 件のバックアップと ZIP エクスポート"
+  ],
+  "how_to_use": {
+    "steps": [
+      "配布ページから Windows 10/11 用インストーラを入手して実行（コード署名なし）",
+      "Accounts → Add account で Muse アカウントにサインイン",
+      "Employees → Create employee で社員を作成",
+      "Settings → API & agent で MCP エージェントを接続",
+      "muse4ai assign でタスクを割り当てる"
+    ],
+    "code": "muse4ai login\nmuse4ai assign scriptwriter \"Write three opening lines for the launch video\" --request-id launch-01 --wait"
+  },
+  "effects": [
+    "画像・動画・文章の制作を役割別の AI 社員に分担できる",
+    "役割・口調・記憶をファイルで保持し、継続的に同じ品質で作業させられる",
+    "外部エージェントから自動で指示できる"
+  ],
+  "domains": [
+    {
+      "area": "個人事業・起業",
+      "example": "1 人で脚本・企画・制作などを AI 社員に分担"
+    },
+    {
+      "area": "動画制作",
+      "example": "台本や冒頭文の案出しを自動化"
+    },
+    {
+      "area": "マーケティング",
+      "example": "キャンペーン素材のたたき台を量産"
+    },
+    {
+      "area": "エージェント開発",
+      "example": "MCP 経由で制作系の作業を外部エージェントに委任"
+    }
+  ],
+  "target_users": "Muse を日常的に使い、複数の AI 役割を自動で回したい個人クリエイター。",
+  "cautions": [
+    "Meta / Muse とは無関係の個人研究プロジェクトで、Muse の利用規約順守は利用者の責任",
+    "商用利用不可、公開ベータ版",
+    "インストーラはコード署名なし（SmartScreen 警告）のため、公式ページの SHA-256 で検証すること",
+    "Muse の Web アカウントにサインインして操作を自動化するため、規約違反やアカウント制限のリスクがある"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約 1 か月で、短期間にスターが急増している",
+      "署名なしのインストーラをダウンロードして実行する形式"
+    ]
+  },
+  "analyzed_at": "2026-12-09"
+}

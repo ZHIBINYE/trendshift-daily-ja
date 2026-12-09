@@ -1,0 +1,59 @@
+{
+  "full_name": "hindsightai/hindsight",
+  "title_ja": "学習して賢くなるエージェント記憶基盤",
+  "category": "AIエージェント",
+  "summary_ja": "会話履歴を思い出すだけでなく、経験から学んで賢くなるエージェントを作るための記憶システム。RAG やナレッジグラフの弱点を補うとされ、長期記憶ベンチマーク LongMemEval で高い性能を報告している。",
+  "features": [
+    "retain / recall / reflect の3操作による記憶の保存・検索・振り返り",
+    "観察（observations）やメンタルモデルによる知識の蓄積",
+    "メモリバンクによる記憶の分離管理",
+    "Python / TypeScript クライアントと MCP サーバー",
+    "25 以上の LLM プロバイダに対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Docker でサーバーを起動し、LLM の API キーを環境変数で渡す",
+      "API（8888）と UI（9999）にアクセスして動作を確認",
+      "Python または Node.js のクライアントをインストールする",
+      "エージェントから retain / recall / reflect を呼び出して記憶を扱う",
+      "必要に応じて LLM ラッパーや各種統合、MCP を使う"
+    ],
+    "code": "export OPENAI_API_KEY=sk-xxx\n\ndocker run -it --pull always --name hindsight --restart unless-stopped -p 8888:8888 -p 9999:9999 \\\n  -e HINDSIGHT_API_LLM_API_KEY=$OPENAI_API_KEY \\\n  -v hindsight-data:/home/hindsight/.pg0 \\\n  images.hindsight.ai/hindsight:latest\n\npip install hindsight-client -U"
+  },
+  "effects": [
+    "エージェントが過去のやり取りから学び、回答の質を継続的に改善できる",
+    "長期の会話・業務文脈を保持でき、毎回の説明の手間が減る",
+    "RAG や自前の記憶実装を作る工数を削減",
+    "ユーザー・案件ごとに記憶を分離して管理できる"
+  ],
+  "domains": [
+    {
+      "area": "カスタマーサポート",
+      "example": "顧客ごとの過去対応を記憶し、次回の対応に活かす"
+    },
+    {
+      "area": "社内アシスタント",
+      "example": "部署・個人の好みや業務ルールを学習して回答に反映"
+    },
+    {
+      "area": "コーディングエージェント",
+      "example": "プロジェクトの規約や過去の修正方針を記憶して再利用"
+    },
+    {
+      "area": "教育・学習支援",
+      "example": "学習者の理解度の履歴を保持して指導を調整"
+    }
+  ],
+  "target_users": "長期記憶を持つ AI エージェントを自作・運用する開発者やチーム。",
+  "cautions": [
+    "動作に外部 LLM の API キー（または自前のローカル LLM）が必要",
+    "記憶に個人情報が蓄積され得るため、保管・削除ポリシーの設計が必要",
+    "ベンチマーク結果は README 記載の報告値であり、自環境での再検証が望ましい"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-09"
+}

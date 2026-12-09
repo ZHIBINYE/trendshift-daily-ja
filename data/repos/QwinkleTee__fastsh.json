@@ -1,0 +1,61 @@
+{
+  "full_name": "QwinkleTee/fastsh",
+  "title_ja": "Windows で AI エージェントを高速化する実行基盤",
+  "category": "AI開発ツール",
+  "summary_ja": "AI コーディングエージェントのコマンド実行を、常駐する 1 つの Rust 製 .exe に集約して Windows での遅延を減らすツール。50 以上の組み込みコマンド、バッチ実行、Web 出力の要約機能を持つ MCP サーバーとしても動く。",
+  "features": [
+    "シェルを都度起動せず、組み込みコマンド（rg / fd / awk / jq など）を直接実行",
+    "run_batch で最大 10〜15 コマンドを一括実行",
+    "背景プロセスの未クローズによる待ちを 150 ms で打ち切り",
+    "smart_digest で Web ページやログを要約しコンテキストを節約",
+    "fastsh ui / stats でローカルの削減効果を確認"
+  ],
+  "how_to_use": {
+    "steps": [
+      "GitHub Releases から fastsh-windows-x86_64.exe を入手",
+      "SHA256SUMS.txt でハッシュを検証",
+      "install --dry-run で変更内容を確認",
+      "問題なければ install --with-rules で導入",
+      "不要になれば fastsh uninstall で元に戻す"
+    ],
+    "code": "Get-FileHash .\\fastsh-windows-x86_64.exe -Algorithm SHA256\n.\\fastsh-windows-x86_64.exe install --dry-run\n.\\fastsh-windows-x86_64.exe install --with-rules"
+  },
+  "effects": [
+    "コマンド実行の待ち時間を大幅に短縮（README 記載のベンチ値）",
+    "呼び出し回数とトークン消費を減らし API 費用を節約",
+    "エージェントの待機・タイムアウトを減らせる"
+  ],
+  "domains": [
+    {
+      "area": "Windows 開発",
+      "example": "Claude Code や Antigravity の応答を高速化"
+    },
+    {
+      "area": "コード調査",
+      "example": "大規模リポジトリの検索・集計を素早く実施"
+    },
+    {
+      "area": "リサーチ",
+      "example": "Web ドキュメントを要約して取得"
+    },
+    {
+      "area": "CI・自動化",
+      "example": "複数コマンドを 1 回の呼び出しでまとめる"
+    }
+  ],
+  "target_users": "Windows 上で AI コーディングエージェントを多用する開発者。",
+  "cautions": [
+    "配布 .exe は Authenticode 署名なしで SmartScreen が警告する。ハッシュ検証や自分でのビルド（cargo build --release --locked）を推奨",
+    "install --with-rules は各エージェントの設定やフック（PreToolUse 等）を書き換えるため、dry-run で確認すること",
+    "--root による制限は OS のサンドボックスではない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約 3 日で、短期間に約 670 スター増加している",
+      "署名なしの .exe を Releases からダウンロードして実行する形式（ソースコードと SHA256 は提供あり）"
+    ]
+  },
+  "analyzed_at": "2026-12-09"
+}

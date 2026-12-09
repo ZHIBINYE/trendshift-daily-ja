@@ -1,0 +1,530 @@
+{
+  "date": "2026-12-08",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "microsoft/FreeHand",
+      "slug": "microsoft__FreeHand",
+      "github_url": "https://github.com/microsoft/FreeHand",
+      "trendshift_url": "https://trendshift.io/repositories/392718",
+      "language": "Python",
+      "description": "",
+      "stars": 8106,
+      "forks": 537,
+      "stars_gained": 2270,
+      "forks_gained": 130,
+      "score": 14841,
+      "created_at": "2026-11-17T09:07:41Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "larpcity/larp",
+      "slug": "larpcity__larp",
+      "github_url": "https://github.com/larpcity/larp",
+      "trendshift_url": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 11801,
+      "forks": 1575,
+      "stars_gained": 2685,
+      "forks_gained": 245,
+      "score": 11960,
+      "created_at": "2026-12-05T11:09:19Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "hindsightai/hindsight",
+      "slug": "hindsightai__hindsight",
+      "github_url": "https://github.com/hindsightai/hindsight",
+      "trendshift_url": "https://trendshift.io/repositories/15603",
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 66838,
+      "forks": 8050,
+      "stars_gained": 1470,
+      "forks_gained": 1,
+      "score": 11762,
+      "created_at": "2025-10-30T11:49:48Z",
+      "tags": [
+        "AI memory"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "magnitudedev/magnitude",
+      "slug": "magnitudedev__magnitude",
+      "github_url": "https://github.com/magnitudedev/magnitude",
+      "trendshift_url": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 12959,
+      "forks": 1029,
+      "stars_gained": 1315,
+      "forks_gained": 64,
+      "score": 10648,
+      "created_at": "2026-06-12T09:06:26Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "usemoss/moss",
+      "slug": "usemoss__moss",
+      "github_url": "https://github.com/usemoss/moss",
+      "trendshift_url": "https://trendshift.io/repositories/31162",
+      "language": "Python",
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "stars": 2390,
+      "forks": 124,
+      "stars_gained": 1195,
+      "forks_gained": 0,
+      "score": 9560,
+      "created_at": "2025-10-04T22:36:49Z",
+      "tags": [
+        "Vector database"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 5768,
+      "forks": 261,
+      "stars_gained": 1154,
+      "forks_gained": 30,
+      "score": 9308,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "slug": "twobirdsfly__Hentai-Park",
+      "github_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshift_url": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 5397,
+      "forks": 542,
+      "stars_gained": 1086,
+      "forks_gained": 117,
+      "score": 8922,
+      "created_at": "2026-10-11T04:00:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "HKUDS/Game-Anything",
+      "slug": "HKUDS__Game-Anything",
+      "github_url": "https://github.com/HKUDS/Game-Anything",
+      "trendshift_url": "https://trendshift.io/repositories/399204",
+      "language": "JavaScript",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 3530,
+      "forks": 354,
+      "stars_gained": 1214,
+      "forks_gained": 129,
+      "score": 8636,
+      "created_at": "2026-12-06T05:12:35Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "andrew-babo/muse4ai",
+      "slug": "andrew-babo__muse4ai",
+      "github_url": "https://github.com/andrew-babo/muse4ai",
+      "trendshift_url": "https://trendshift.io/repositories/336510",
+      "language": "TypeScript",
+      "description": "Muse4AI — let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth.",
+      "stars": 1926,
+      "forks": 287,
+      "stars_gained": 1018,
+      "forks_gained": 9,
+      "score": 8162,
+      "created_at": "2026-11-03T17:45:18Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "MiniMax-AI/MFlashKV",
+      "slug": "MiniMax-AI__MFlashKV",
+      "github_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "trendshift_url": "https://trendshift.io/repositories/400003",
+      "language": "C++",
+      "description": "",
+      "stars": 2334,
+      "forks": 196,
+      "stars_gained": 899,
+      "forks_gained": 77,
+      "score": 7346,
+      "created_at": "2026-12-05T06:13:39Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 9523,
+      "forks": 308,
+      "stars_gained": 1381,
+      "forks_gained": 31,
+      "score": 7282,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "sai2fast/zword",
+      "slug": "sai2fast__zword",
+      "github_url": "https://github.com/sai2fast/zword",
+      "trendshift_url": "https://trendshift.io/repositories/400445",
+      "language": "Rust",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": 1194,
+      "forks": 125,
+      "stars_gained": 874,
+      "forks_gained": 87,
+      "score": 7166,
+      "created_at": "2026-12-07T06:58:03Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "Niko1221/Strata",
+      "slug": "Niko1221__Strata",
+      "github_url": "https://github.com/Niko1221/Strata",
+      "trendshift_url": "https://trendshift.io/repositories/259708",
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 57712,
+      "forks": 6691,
+      "stars_gained": 1560,
+      "forks_gained": 135,
+      "score": 6542,
+      "created_at": "2026-09-24T16:40:20Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 166275,
+      "forks": 11568,
+      "stars_gained": 3204,
+      "forks_gained": 37,
+      "score": 6335,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "lukasz-madon/awesome-remote-job",
+      "slug": "lukasz-madon__awesome-remote-job",
+      "github_url": "https://github.com/lukasz-madon/awesome-remote-job",
+      "trendshift_url": "https://trendshift.io/repositories/11914",
+      "language": "",
+      "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+      "stars": 55116,
+      "forks": 5181,
+      "stars_gained": 935,
+      "forks_gained": 23,
+      "score": 6243,
+      "created_at": "2015-01-02T00:31:34Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 9152,
+      "forks": 1831,
+      "stars_gained": 690,
+      "forks_gained": 24,
+      "score": 5568,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "shengshu-ai/Vidu-S3",
+      "slug": "shengshu-ai__Vidu-S3",
+      "github_url": "https://github.com/shengshu-ai/Vidu-S3",
+      "trendshift_url": "https://trendshift.io/repositories/400709",
+      "language": "Python",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "stars": 833,
+      "forks": 111,
+      "stars_gained": 671,
+      "forks_gained": 82,
+      "score": 5532,
+      "created_at": "2026-12-07T12:41:56Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "RinDig/icm-architect",
+      "slug": "RinDig__icm-architect",
+      "github_url": "https://github.com/RinDig/icm-architect",
+      "trendshift_url": "https://trendshift.io/repositories/87490",
+      "language": "Python",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "stars": 9981,
+      "forks": 882,
+      "stars_gained": 1280,
+      "forks_gained": 57,
+      "score": 5426,
+      "created_at": "2026-07-18T14:11:04Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "QwinkleTee/fastsh",
+      "slug": "QwinkleTee__fastsh",
+      "github_url": "https://github.com/QwinkleTee/fastsh",
+      "trendshift_url": "https://trendshift.io/repositories/400062",
+      "language": "Rust",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "stars": 793,
+      "forks": 38,
+      "stars_gained": 668,
+      "forks_gained": 36,
+      "score": 5418,
+      "created_at": "2026-12-06T10:15:16Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "monid-ai/monid",
+      "slug": "monid-ai__monid",
+      "github_url": "https://github.com/monid-ai/monid",
+      "trendshift_url": "https://trendshift.io/repositories/241546",
+      "language": "TypeScript",
+      "description": "Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8",
+      "stars": 6651,
+      "forks": 1027,
+      "stars_gained": 645,
+      "forks_gained": 31,
+      "score": 5222,
+      "created_at": "2026-08-26T03:45:18Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "tt-a1i/archify",
+      "slug": "tt-a1i__archify",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "trendshift_url": "https://trendshift.io/repositories/31352",
+      "language": "JavaScript",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 106295,
+      "forks": 7818,
+      "stars_gained": 920,
+      "forks_gained": 32,
+      "score": 5196,
+      "created_at": "2026-04-15T05:27:37Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "affaan-m/ECC",
+      "slug": "affaan-m__ECC",
+      "github_url": "https://github.com/affaan-m/ECC",
+      "trendshift_url": "https://trendshift.io/repositories/21488",
+      "language": "JavaScript",
+      "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+      "stars": 319460,
+      "forks": 49313,
+      "stars_gained": 1027,
+      "forks_gained": 30,
+      "score": 5151,
+      "created_at": "2026-01-18T00:51:51Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "flectar/mail",
+      "slug": "flectar__mail",
+      "github_url": "https://github.com/flectar/mail",
+      "trendshift_url": "https://trendshift.io/repositories/218031",
+      "language": "Rust",
+      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+      "stars": 3548,
+      "forks": 325,
+      "stars_gained": 587,
+      "forks_gained": 76,
+      "score": 4848,
+      "created_at": "2026-09-03T00:12:32Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "amosblomqvist/learnharness",
+      "slug": "amosblomqvist__learnharness",
+      "github_url": "https://github.com/amosblomqvist/learnharness",
+      "trendshift_url": "https://trendshift.io/repositories/319002",
+      "language": "TypeScript",
+      "description": "Agent harness for learning difficult things.",
+      "stars": 16757,
+      "forks": 2059,
+      "stars_gained": 701,
+      "forks_gained": 27,
+      "score": 4695,
+      "created_at": "2026-10-16T19:35:33Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "jackwener/OpenCLI",
+      "slug": "jackwener__OpenCLI",
+      "github_url": "https://github.com/jackwener/OpenCLI",
+      "trendshift_url": "https://trendshift.io/repositories/23541",
+      "language": "JavaScript",
+      "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+      "stars": 32724,
+      "forks": 3513,
+      "stars_gained": 578,
+      "forks_gained": 25,
+      "score": 4674,
+      "created_at": "2026-03-14T22:10:23Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

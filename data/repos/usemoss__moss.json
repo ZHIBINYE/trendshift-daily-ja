@@ -1,0 +1,59 @@
+{
+  "full_name": "usemoss/moss",
+  "title_ja": "検索内蔵の低遅延 LLM 推論 API",
+  "category": "AI開発ツール",
+  "summary_ja": "音声・Web・長時間稼働エージェント向けに、検索（リトリーバル）を組み込んだ低遅延の LLM 推論サービス。OpenAI 互換 API を備え、Python と TypeScript の SDK から使える。",
+  "features": [
+    "検索機能を内蔵した LLM 推論（moss/fastlane-1 モデル）",
+    "Python / Node の SDK と REST API",
+    "OpenAI 互換のため既存クライアントのベース URL 変更で移行可能",
+    "ストリーミング応答に対応",
+    "対話型 AI の評価ベンチ CALLM で 1 位と報告"
+  ],
+  "how_to_use": {
+    "steps": [
+      "サインアップしてプロジェクト ID とキーを取得",
+      "環境変数 MOSS_PROJECT_ID / MOSS_PROJECT_KEY を設定",
+      "curl または SDK で responses API を呼び出す",
+      "既存の OpenAI SDK を使う場合はベース URL とキーを差し替える"
+    ],
+    "code": "pip install moss\nnpm install @moss-js/moss\n\ncurl --fail-with-body -sS https://inference.moss.dev/v1/responses \\\n  -H \"Authorization: Bearer ${MOSS_PROJECT_ID}:${MOSS_PROJECT_KEY}\" \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"model\":\"moss/fastlane-1\",\"input\":\"Reply with the word ready.\"}'"
+  },
+  "effects": [
+    "音声エージェントなどで応答遅延（README では中央値 242 ms）を短縮",
+    "検索と推論を別々に組む構成より実装を簡素化",
+    "既存 OpenAI クライアントからの移行コストが小さい"
+  ],
+  "domains": [
+    {
+      "area": "コンタクトセンター",
+      "example": "電話の自動受付で素早い応答と社内情報検索を両立"
+    },
+    {
+      "area": "医療・法務の受付",
+      "example": "予約・問い合わせ対応エージェントの低遅延化"
+    },
+    {
+      "area": "音声アシスタント",
+      "example": "リアルタイム会話での待ち時間を減らす"
+    },
+    {
+      "area": "社内ナレッジ検索",
+      "example": "検索結果を踏まえた回答を 1 つの API で生成"
+    }
+  ],
+  "target_users": "リアルタイム性が重要な AI エージェントを構築する開発者。",
+  "cautions": [
+    "ホスト型サービスで、利用にはサインアップとクレジット課金が必要",
+    "ライセンスは BSD-2-Clause と PolyForm Shield の組み合わせで、利用条件の確認が必要",
+    "ベンチマークは提供元の報告値"
+  ],
+  "license": "BSD-2-Clause + PolyForm Shield",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約 2 か月で、1 日の増加スターが総数の約半分と急増している"
+    ]
+  },
+  "analyzed_at": "2026-12-09"
+}

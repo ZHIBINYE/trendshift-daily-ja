@@ -1,0 +1,58 @@
+{
+  "full_name": "jackwener/OpenCLI",
+  "title_ja": "あらゆるサイトを CLI 化するブラウザ自動化",
+  "category": "AIエージェント",
+  "summary_ja": "ログイン済みの Chrome を使って、あらゆる Web サイトを CLI として操作できるようにするエージェント向けブラウザ自動化ツール。170 以上のサイト用アダプタを内蔵し、出力は既定で JSON。",
+  "features": [
+    "170 以上のサイト用アダプタ（Bilibili、Reddit、HackerNews、Twitter/X など）",
+    "opencli browser による遷移・クリック・入力・抽出・スクリーンショット",
+    "opencli-browser / opencli-adapter-author スキルでエージェントが任意サイトを操作",
+    "JSON 既定の出力と一貫したエラー形式",
+    "Browser Bridge 拡張とローカルデーモンで Chrome に接続"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 20.18.1 以上を用意して npm でインストール",
+      "Chrome の Browser Bridge 拡張を導入",
+      "セットアップを検証",
+      "opencli list や opencli browser でサイトを操作",
+      "必要なら adapter init/check/test で独自アダプタを作成"
+    ],
+    "code": "npm install -g @jackwener/opencli\n\nopencli list --site github\nopencli browser open https://example.com --session research"
+  },
+  "effects": [
+    "ログイン済みサイトの情報取得・操作をスクリプト化して自動化",
+    "エージェントが API の無いサイトでも作業できる",
+    "JSON 出力で他ツールやエージェントと連携しやすい"
+  ],
+  "domains": [
+    {
+      "area": "情報収集",
+      "example": "SNS や掲示板の投稿を定期的に取得・整理"
+    },
+    {
+      "area": "業務自動化",
+      "example": "フォーム入力や定型の画面操作を自動化"
+    },
+    {
+      "area": "開発・QA",
+      "example": "Web 画面の確認やスクリーンショット取得"
+    },
+    {
+      "area": "エージェント開発",
+      "example": "ログイン状態を使うブラウザ操作を AI に任せる"
+    }
+  ],
+  "target_users": "ブラウザ操作を AI エージェントやスクリプトから自動化したい開発者。",
+  "cautions": [
+    "ログイン済みブラウザのセッションを操作するため、エージェントに任せる範囲と権限に注意",
+    "対象サイトの利用規約・スクレイピング規定・自動操作の制限を確認",
+    "Node.js 20.18.1 以上が必要"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-09"
+}
