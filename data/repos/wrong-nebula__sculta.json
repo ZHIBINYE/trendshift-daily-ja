@@ -1,0 +1,61 @@
+{
+  "full_name": "wrong-nebula/sculta",
+  "analyzed_at": "2026-12-09",
+  "title_ja": "AIエージェント向け純Rust製3Dモデリング",
+  "category": "AIエージェント",
+  "summary_ja": "ヘッドレス Blender の代わりに使える、AIエージェント向けの純Rust製3D多面体モデリングエンジン。専用のパイプ言語、CLI、WASM、MCP サーバーを持つ小さな単体バイナリで、レンダリングや図面出力も内蔵する。",
+  "features": [
+    "宣言的なパイプ言語（Sculta-Pipe）と意味的な選択子",
+    "多様体を保つブーリアン演算、ベベル、シェル、ロフト、ねじなどのモデリング",
+    "GPU不要のスタジオ風PNGレンダリングと寸法付きSVG図面",
+    "glb / obj / stl / step / 3mf などの入出力",
+    "npm（WASM）、MCP サーバー、任意の HTTP サーバー"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npx でそのまま実行する（インストール不要）、またはソースを clone して cargo でビルドする",
+      "Sculta-Pipe でモデルを記述して `sculta eval` に渡す",
+      "出力形式（glb、PNG、SVG など）をオプションで指定する",
+      "AIエージェントから使う場合は MCP サーバーとして接続する"
+    ],
+    "code": "npx -y sculta-3d eval --strict --out flange.glb --render flange.png --draw flange.svg"
+  },
+  "effects": [
+    "（README の測定値）Blender 経由より起動と書き出しが大幅に速い",
+    "（README の測定値）インストール容量とメモリ消費が小さい",
+    "エージェントのトークン消費を抑えやすい設計",
+    "GPUなしの環境でも形状確認ができる"
+  ],
+  "domains": [
+    {
+      "area": "AIエージェント開発",
+      "example": "エージェントが3Dパーツを生成・検証する"
+    },
+    {
+      "area": "製造・設計",
+      "example": "簡易な部品モデルと寸法図を自動生成する"
+    },
+    {
+      "area": "3Dプリント",
+      "example": "3mf / stl を出力して試作に回す"
+    },
+    {
+      "area": "CI・サーバレス",
+      "example": "コンテナや Lambda 上で軽量に3D処理を実行する"
+    }
+  ],
+  "target_users": "AIエージェントに3D形状を作らせたい開発者や、軽量な3D処理基盤を探している人。",
+  "cautions": [
+    "性能比較の数値は作者自身の測定で、第三者検証は未確認",
+    "作成から約1週間で15,000超のスターが付いた新しいプロジェクト。成熟度は未知数",
+    "GPL-3.0以降のため、組み込み時はライセンス条件を確認する"
+  ],
+  "license": "GPL-3.0-or-later",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約8日（2026-12-02作成）で15,000超のスターが付いている",
+      "README が curl で取得したドキュメントを読み、その内容でセットアップさせる手順を勧めている"
+    ]
+  }
+}

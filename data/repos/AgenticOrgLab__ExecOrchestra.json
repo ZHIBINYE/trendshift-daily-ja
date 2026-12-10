@@ -1,0 +1,59 @@
+{
+  "full_name": "AgenticOrgLab/ExecOrchestra",
+  "analyzed_at": "2026-12-09",
+  "title_ja": "ツール・モデル・エージェントを計画で束ねる基盤",
+  "category": "AIエージェント",
+  "summary_ja": "ツール、モデル、スキル、エージェントといった異種リソースを、実行可能な計画（プラン）として束ねて複雑なタスクをこなすオーケストレーション枠組み。実行記録や中間成果物が残り、進行の把握や原因調査がしやすい。",
+  "features": [
+    "Direct／Localized／Extended の3つの実行モード（モデルに任せる範囲を使い分け）",
+    "計画に沿ってツールやモデルを呼び出す異種リソースのルーティング",
+    "実行記録・中間成果物・成果物の保存",
+    "埋め込みモデル（既定 Qwen3-Embedding-4B）によるリソースの索引化",
+    "Docker のツール実行環境"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux x86-64、Python 3.11以上、Git、Conda、Docker を用意する",
+      "リポジトリを取得し、Conda環境を作って依存関係を入れる",
+      "Docker のツール環境をビルドする",
+      "埋め込みモデルを用意する（ローカル配置、または既存サービスを指定）",
+      "`.env` に LLM の接続先と API キーを設定して準備コマンドを実行する"
+    ],
+    "code": "git clone https://github.com/AgenticOrgLab/ExecOrchestra.git\ncd ExecOrchestra/execorchestra\nconda create -n execorchestra python=3.11 -y\nconda activate execorchestra\npython -m pip install -r requirements.txt\npython -m scripts.prepare_release init\ntest -f .env || cp .env.example .env"
+  },
+  "effects": [
+    "モデルに任せる範囲を工程ごとに絞り、不要なモデル呼び出しを減らせる",
+    "実行記録から失敗箇所を追跡しやすい",
+    "異なる種類のツールやエージェントを一つの計画に統合できる",
+    "自前アプリへの拡張が行いやすい"
+  ],
+  "domains": [
+    {
+      "area": "AIエージェント開発",
+      "example": "複数のツールとモデルを組み合わせた自動化ワークフローを構築する"
+    },
+    {
+      "area": "データ処理",
+      "example": "スクリプト生成と実行を計画に組み込んで加工を自動化する"
+    },
+    {
+      "area": "研究・学術",
+      "example": "異種リソースの選択・計画に関する実験基盤として使う"
+    },
+    {
+      "area": "業務自動化",
+      "example": "調査から成果物作成までを実行計画として再現可能にする"
+    }
+  ],
+  "target_users": "LLMエージェントや多数のツールを組み合わせた複雑な自動化を設計・検証する開発者や研究者。",
+  "cautions": [
+    "Linux x86-64、Docker、埋め込みモデル用のサービスなど準備が多い",
+    "外部の LLM API とキーが必要で、利用料金が発生する",
+    "ライセンスは README から確認できないため、リポジトリの LICENSE を確認すること"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

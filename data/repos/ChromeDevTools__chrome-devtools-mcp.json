@@ -1,0 +1,58 @@
+{
+  "full_name": "ChromeDevTools/chrome-devtools-mcp",
+  "analyzed_at": "2026-12-09",
+  "title_ja": "コーディングエージェント向けChrome DevTools",
+  "category": "AI開発ツール",
+  "summary_ja": "Claude や Cursor などのコーディングエージェントが、実際の Chrome ブラウザを操作・調査できるようにする MCP サーバー兼 CLI。Chrome DevTools の機能で、自動操作、デバッグ、パフォーマンス分析を行える。",
+  "features": [
+    "パフォーマンストレースの記録と改善点の抽出",
+    "ネットワーク要求の分析、スクリーンショット、コンソールメッセージ（ソースマップ対応）の確認",
+    "Puppeteer による自動操作と結果の自動待機",
+    "MCP サーバーとしても CLI としても利用可能",
+    "スキルと詳細なツールリファレンス"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js（LTS）、現行の安定版 Chrome、npm を用意する",
+      "MCP クライアントの設定に chrome-devtools の定義を追加する",
+      "クライアントを再起動する",
+      "「Check the performance of https://developers.chrome.com」などのプロンプトで動作を確認する"
+    ],
+    "code": "{\n  \"mcpServers\": {\n    \"chrome-devtools\": {\n      \"command\": \"npx\",\n      \"args\": [\"-y\", \"chrome-devtools-mcp@latest\"]\n    }\n  }\n}"
+  },
+  "effects": [
+    "エージェントが実ブラウザで動作を確認でき、フロントエンドの修正と検証が一度に回せる",
+    "性能問題を数値（トレース）にもとづき特定できる",
+    "コンソールエラーやネットワーク不具合の調査を自動化できる",
+    "ブラウザ操作を伴うテストを手作業なしで行える"
+  ],
+  "domains": [
+    {
+      "area": "フロントエンド開発",
+      "example": "エージェントにページ表示を確認させながら修正する"
+    },
+    {
+      "area": "Webパフォーマンス改善",
+      "example": "トレースを取り、LCPなどのボトルネックを洗い出す"
+    },
+    {
+      "area": "QA・テスト",
+      "example": "画面操作とスクリーンショット取得を自動化する"
+    },
+    {
+      "area": "SEO・サイト運用",
+      "example": "公開サイトの読み込み性能を定期的に点検する"
+    }
+  ],
+  "target_users": "AIコーディングエージェントでWebの開発・デバッグ・性能改善を行う開発者。",
+  "cautions": [
+    "ブラウザの内容（閲覧データなど）が MCP クライアントに公開されるため、機密情報を扱わない",
+    "Google が利用統計を既定で収集する（`--no-usage-statistics` で無効化）。性能計測では URL が CrUX API へ送られることがある",
+    "公式対応は Google Chrome と Chrome for Testing のみ"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

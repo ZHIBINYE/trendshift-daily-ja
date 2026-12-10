@@ -1,0 +1,62 @@
+{
+  "full_name": "google/anneal",
+  "analyzed_at": "2026-12-09",
+  "title_ja": "Rustプログラムを形式検証するLean 4ツール",
+  "category": "開発ツール",
+  "summary_ja": "Rust（unsafeコードを含む）を Lean 4 の定理証明器で形式検証するツール。プログラム・仕様・証明を突き合わせ、何が証明済みで何が仮定かを示す人間可読の「レシート」を出力する。アルファ品質。",
+  "features": [
+    "`cargo anneal verify` で Rust の検証を実行",
+    "unsafe Rust や開発者定義の契約（仕様）まで検証対象を拡張",
+    "証明の探索と検査を分離し、小さな信頼計算基盤（TCB）だけを信頼する設計",
+    "証明済み・仮定・未証明を示すレシートと TCB 監査ログ",
+    "AIエージェント向けスキル（cargo-anneal など）を同梱"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README の Rust と Anneal の対比を読み、仕様を Lean モジュールとして書く（現状は Rust 外に記述）",
+      "`cargo anneal verify` を実行して検証する",
+      "出力されるレシートで証明済み・仮定・失敗を確認する",
+      "エージェント利用時は `cargo anneal skill` でスキルの内容を確認する"
+    ],
+    "code": "cargo anneal verify"
+  },
+  "effects": [
+    "unsafe コードの未定義動作（UB）を機械的に検出できる",
+    "「コンパイルが通れば動く」に近い保証を unsafe 領域へ広げられる",
+    "仕様に対する適合を証明として残せる",
+    "バグの有無を判定する補助として使える（アルファ段階）"
+  ],
+  "domains": [
+    {
+      "area": "システムプログラミング",
+      "example": "OSやドライバのunsafeコードの安全性を検証する"
+    },
+    {
+      "area": "暗号・セキュリティ実装",
+      "example": "暗号ライブラリの仕様適合を証明する"
+    },
+    {
+      "area": "組み込み",
+      "example": "メモリ操作の多いファームウェアの不具合を事前に洗い出す"
+    },
+    {
+      "area": "ライブラリ開発",
+      "example": "unsafe を内部に持つ公開クレートの契約を検証する"
+    },
+    {
+      "area": "研究・学術",
+      "example": "形式手法の実践事例として利用する"
+    }
+  ],
+  "target_users": "unsafe Rust を扱い、テストを超える保証を求めるライブラリ・システム開発者。",
+  "cautions": [
+    "アルファ品質で、プログラム正しさの完全な保証としてはまだ信頼できない（README に明記）",
+    "仕様は現状 Lean で別途記述する必要があり、Lean 4 の知識が要る",
+    "Linux では検証をサンドボックス（bwrap など）で実行する前提"
+  ],
+  "license": "BSD-2-Clause / Apache-2.0 / MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

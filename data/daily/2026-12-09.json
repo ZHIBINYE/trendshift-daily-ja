@@ -1,0 +1,521 @@
+{
+  "date": "2026-12-09",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "slug": "RitOnchain__awesome-claude-trading",
+      "github_url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "trendshift_url": "https://trendshift.io/repositories/403809",
+      "language": "Python",
+      "description": "Curated list of awesome Claude trading resources.",
+      "stars": 3425,
+      "forks": 376,
+      "stars_gained": 3038,
+      "forks_gained": 299,
+      "score": 24902,
+      "created_at": "2026-12-08T10:52:45Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "google/anneal",
+      "slug": "google__anneal",
+      "github_url": "https://github.com/google/anneal",
+      "trendshift_url": "https://trendshift.io/repositories/403813",
+      "language": "Lean",
+      "description": "Formal verification for Rust programs in Lean 4",
+      "stars": 2602,
+      "forks": 50,
+      "stars_gained": 1908,
+      "forks_gained": 26,
+      "score": 15323,
+      "created_at": "2026-11-24T18:24:40Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "magnitudedev/magnitude",
+      "slug": "magnitudedev__magnitude",
+      "github_url": "https://github.com/magnitudedev/magnitude",
+      "trendshift_url": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 14660,
+      "forks": 1173,
+      "stars_gained": 1730,
+      "forks_gained": 43,
+      "score": 13926,
+      "created_at": "2026-06-12T09:06:26Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "hindsightai/hindsight",
+      "slug": "hindsightai__hindsight",
+      "github_url": "https://github.com/hindsightai/hindsight",
+      "trendshift_url": "https://trendshift.io/repositories/15603",
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 68302,
+      "forks": 8455,
+      "stars_gained": 1484,
+      "forks_gained": 0,
+      "score": 10281,
+      "created_at": "2025-10-30T11:49:48Z",
+      "tags": [
+        "AI memory"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "AgenticOrgLab/ExecOrchestra",
+      "slug": "AgenticOrgLab__ExecOrchestra",
+      "github_url": "https://github.com/AgenticOrgLab/ExecOrchestra",
+      "trendshift_url": "https://trendshift.io/repositories/364549",
+      "language": "Python",
+      "description": "Heterogeneous Resource Routing and Orchestration",
+      "stars": 3221,
+      "forks": 34,
+      "stars_gained": 1217,
+      "forks_gained": 0,
+      "score": 9739,
+      "created_at": "2026-11-12T12:19:20Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "usemoss/moss",
+      "slug": "usemoss__moss",
+      "github_url": "https://github.com/usemoss/moss",
+      "trendshift_url": "https://trendshift.io/repositories/31162",
+      "language": "Python",
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "stars": 3535,
+      "forks": 713,
+      "stars_gained": 1147,
+      "forks_gained": 0,
+      "score": 9176,
+      "created_at": "2025-10-04T22:36:49Z",
+      "tags": [
+        "Vector database"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 6845,
+      "forks": 301,
+      "stars_gained": 1036,
+      "forks_gained": 34,
+      "score": 7055,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "mrnote-ai/MRNote",
+      "slug": "mrnote-ai__MRNote",
+      "github_url": "https://github.com/mrnote-ai/MRNote",
+      "trendshift_url": "https://trendshift.io/repositories/400981",
+      "language": "TypeScript",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "stars": 1186,
+      "forks": 121,
+      "stars_gained": 823,
+      "forks_gained": 66,
+      "score": 6716,
+      "created_at": "2026-12-02T12:46:30Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "PurpleDoubleD/locally-uncensored",
+      "slug": "PurpleDoubleD__locally-uncensored",
+      "github_url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "trendshift_url": "https://trendshift.io/repositories/110981",
+      "language": "TypeScript",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "stars": 6271,
+      "forks": 917,
+      "stars_gained": 806,
+      "forks_gained": 8,
+      "score": 6464,
+      "created_at": "2026-03-24T21:52:47Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "larpcity/larp",
+      "slug": "larpcity__larp",
+      "github_url": "https://github.com/larpcity/larp",
+      "trendshift_url": "https://trendshift.io/repositories/398496",
+      "language": "HLSL",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "stars": 13961,
+      "forks": 1788,
+      "stars_gained": 2083,
+      "forks_gained": 124,
+      "score": 6211,
+      "created_at": "2026-12-05T11:09:19Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "google-gemini/demolab",
+      "slug": "google-gemini__demolab",
+      "github_url": "https://github.com/google-gemini/demolab",
+      "trendshift_url": "https://trendshift.io/repositories/353510",
+      "language": "",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": 6361,
+      "forks": 351,
+      "stars_gained": 859,
+      "forks_gained": 30,
+      "score": 6003,
+      "created_at": "2026-10-20T10:05:59Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "HKUDS/Game-Anything",
+      "slug": "HKUDS__Game-Anything",
+      "github_url": "https://github.com/HKUDS/Game-Anything",
+      "trendshift_url": "https://trendshift.io/repositories/399204",
+      "language": "JavaScript",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "stars": 4587,
+      "forks": 415,
+      "stars_gained": 1086,
+      "forks_gained": 52,
+      "score": 5999,
+      "created_at": "2026-12-06T05:12:35Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "QwinkleTee/fastsh",
+      "slug": "QwinkleTee__fastsh",
+      "github_url": "https://github.com/QwinkleTee/fastsh",
+      "trendshift_url": "https://trendshift.io/repositories/400062",
+      "language": "Rust",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "stars": 1538,
+      "forks": 74,
+      "stars_gained": 736,
+      "forks_gained": 30,
+      "score": 5950,
+      "created_at": "2026-12-06T10:15:16Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "ChromeDevTools/chrome-devtools-mcp",
+      "slug": "ChromeDevTools__chrome-devtools-mcp",
+      "github_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "trendshift_url": "https://trendshift.io/repositories/15541",
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 62936,
+      "forks": 8908,
+      "stars_gained": 756,
+      "forks_gained": 7,
+      "score": 5289,
+      "created_at": "2025-09-11T10:39:55Z",
+      "tags": [
+        "MCP",
+        "Browser automation"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 169245,
+      "forks": 11793,
+      "stars_gained": 2952,
+      "forks_gained": 42,
+      "score": 5230,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "liebridunin1973/meshmuse",
+      "slug": "liebridunin1973__meshmuse",
+      "github_url": "https://github.com/liebridunin1973/meshmuse",
+      "trendshift_url": "https://trendshift.io/repositories/400980",
+      "language": "",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "stars": 1416,
+      "forks": 13,
+      "stars_gained": 637,
+      "forks_gained": 3,
+      "score": 5102,
+      "created_at": "2026-12-07T01:16:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "wrong-nebula/sculta",
+      "slug": "wrong-nebula__sculta",
+      "github_url": "https://github.com/wrong-nebula/sculta",
+      "trendshift_url": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "stars": 15714,
+      "forks": 1223,
+      "stars_gained": 1891,
+      "forks_gained": 77,
+      "score": 5018,
+      "created_at": "2026-12-02T18:09:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 10720,
+      "forks": 350,
+      "stars_gained": 1198,
+      "forks_gained": 32,
+      "score": 4986,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 9858,
+      "forks": 1942,
+      "stars_gained": 726,
+      "forks_gained": 6,
+      "score": 4884,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "sai2fast/zword",
+      "slug": "sai2fast__zword",
+      "github_url": "https://github.com/sai2fast/zword",
+      "trendshift_url": "https://trendshift.io/repositories/400445",
+      "language": "Rust",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": 1788,
+      "forks": 199,
+      "stars_gained": 560,
+      "forks_gained": 58,
+      "score": 4599,
+      "created_at": "2026-12-07T06:58:03Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "tiann/iDroid",
+      "slug": "tiann__iDroid",
+      "github_url": "https://github.com/tiann/iDroid",
+      "trendshift_url": "https://trendshift.io/repositories/405157",
+      "language": "C++",
+      "description": "",
+      "stars": 1231,
+      "forks": 121,
+      "stars_gained": 738,
+      "forks_gained": 0,
+      "score": 4428,
+      "created_at": "2026-12-09T12:52:57Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "andrew-babo/muse4ai",
+      "slug": "andrew-babo__muse4ai",
+      "github_url": "https://github.com/andrew-babo/muse4ai",
+      "trendshift_url": "https://trendshift.io/repositories/336510",
+      "language": "TypeScript",
+      "description": "Muse4AI — let your AI agent make the pictures and the videos. Local Windows bridge for Muse via REST, MCP, and OAuth.",
+      "stars": 2453,
+      "forks": 291,
+      "stars_gained": 535,
+      "forks_gained": 2,
+      "score": 4284,
+      "created_at": "2026-11-03T17:45:18Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "brianlee0113/hire-your-mck",
+      "slug": "brianlee0113__hire-your-mck",
+      "github_url": "https://github.com/brianlee0113/hire-your-mck",
+      "trendshift_url": "https://trendshift.io/repositories/343558",
+      "language": "Python",
+      "description": "Brief it like a partner. Get the deck in minutes. McKinsey-style decks with editable charts and a source for every number — built by an ex-McKinsey consultant. Not affiliated with McKinsey & Company.",
+      "stars": 725,
+      "forks": 12,
+      "stars_gained": 535,
+      "forks_gained": 0,
+      "score": 4280,
+      "created_at": "2026-11-06T21:10:16Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "slug": "ccch1mneyyy__dsh-Go",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshift_url": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 41759,
+      "forks": 2033,
+      "stars_gained": 899,
+      "forks_gained": 28,
+      "score": 4234,
+      "created_at": "2026-10-25T08:09:52Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "realidkroo/Mochy-Music",
+      "slug": "realidkroo__Mochy-Music",
+      "github_url": "https://github.com/realidkroo/Mochy-Music",
+      "trendshift_url": "https://trendshift.io/repositories/305501",
+      "language": "Kotlin",
+      "description": "A modern, cool, sleek music player. made with <3",
+      "stars": 5603,
+      "forks": 234,
+      "stars_gained": 590,
+      "forks_gained": 11,
+      "score": 4102,
+      "created_at": "2026-06-15T12:13:15Z",
+      "tags": [
+        "Music player"
+      ],
+      "social": [
+        "x"
+      ]
+    }
+  ]
+}
