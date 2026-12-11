@@ -1,0 +1,56 @@
+{
+  "full_name": "Covex-Code/covex-neuron",
+  "title_ja": "AWS Trainium向けvLLM高速化フォーク",
+  "category": "インフラ・DevOps",
+  "summary_ja": "AWS Trainium上でLLMを提供するvllm-neuronの、スループット重視フォーク。同時実行数ごとのP90トークン速度などのベンチマークを掲載し、ASRモデルでは最大1.35倍の改善が示されている。",
+  "features": [
+    "vllm-neuronの派生によるスループット最適化",
+    "Trainium2（trn2.48xlarge）でのベンチマーク結果",
+    "Qwen3-ASRなど複数モデルの再現手順（recipe）",
+    "vLLM互換のAPIで提供"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Trainium対応のインスタンスを用意",
+      "リポジトリをcloneしてpipで導入",
+      "vllm serveでモデルを起動",
+      "ベンチマーク結果を参照して設定を調整"
+    ],
+    "code": "git clone https://github.com/Covex-Code/covex-neuron.git && cd covex-neuron && pip install --extra-index-url=https://pip.repos.neuron.amazonaws.com -e ."
+  },
+  "effects": [
+    "Trainium環境でのLLM推論のスループット向上",
+    "ASRで最大約35%の性能向上（README記載）",
+    "同時実行ごとの性能を事前に把握"
+  ],
+  "domains": [
+    {
+      "area": "LLM推論基盤",
+      "example": "AWS TrainiumでのvLLM運用"
+    },
+    {
+      "area": "音声認識",
+      "example": "Qwen3-ASRの高スループット化"
+    },
+    {
+      "area": "コスト最適化",
+      "example": "トークン当たりコストの比較"
+    }
+  ],
+  "target_users": "AWS Trainiumで大規模にLLMを提供するMLインフラ担当者。",
+  "cautions": [
+    "Trainiumの実機・Neuron SDKが必要",
+    "多くのモデルの性能向上は未計測（表が『–』）で、効果は限定的",
+    "フォーク数がスターの約半数と不自然で、ベンチマークの値は自分の環境で検証する"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約6日で急にスターが増加し、フォーク数が約1470とスターの半数に達している",
+      "説明文が空で、フォーク元との差分の説明が限られる",
+      "ソースコード（Python）とApache-2.0の記載、ベンチマークの文書はある"
+    ]
+  },
+  "analyzed_at": "2026-12-11"
+}

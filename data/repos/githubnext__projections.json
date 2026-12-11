@@ -1,0 +1,58 @@
+{
+  "full_name": "githubnext/projections",
+  "title_ja": "コードを読まずに変更をレビュー",
+  "category": "AI開発ツール",
+  "summary_ja": "コードベースやPRの変更を、依存関係図やスキーマ図などの繰り返し作れる図に変換して確認するGitHub Nextの試作品。抽出・比較・描画の3要素で構成され、AIエージェントに設定を任せることもできる。",
+  "features": [
+    "Extractorでシステムの構造をJSON化",
+    "Comparatorで2時点の差分を算出",
+    "Rendererでブラウザ上に可視化",
+    "公開API、CIパイプライン、セキュリティポリシーなどの組み込み例",
+    "エージェント向けセットアップ手順を用意"
+  ],
+  "how_to_use": {
+    "steps": [
+      "READMEのプロンプトをコーディングエージェントに渡す",
+      "SETUP.mdに沿って自分のコードベースへ導入",
+      "プロジェクションを設定しビューアで表示",
+      "PRごとに変更の図を確認"
+    ],
+    "code": "Set up Projections by following https://github.com/githubnext/projections/blob/main/SETUP.md, configure/implement a few projections specifically for my codebase, and show them to me in the viewer."
+  },
+  "effects": [
+    "大量のAI生成コードの変更を俯瞰して理解",
+    "破壊的な変更や依存関係の変化を早期に発見",
+    "レビューの観点をチームで共通化",
+    "決定的な出力で再現性のあるレビュー資料を作成"
+  ],
+  "domains": [
+    {
+      "area": "コードレビュー",
+      "example": "PRの依存関係の変化を図で確認"
+    },
+    {
+      "area": "API設計",
+      "example": "公開インターフェースの破壊的変更を検知"
+    },
+    {
+      "area": "CI/CD",
+      "example": "パイプラインのステージ依存を可視化"
+    },
+    {
+      "area": "セキュリティ",
+      "example": "ランタイムポリシーの変更範囲を確認"
+    }
+  ],
+  "target_users": "AIが書く大量のコードの変更を、構造面から効率よく把握したい開発チーム。",
+  "cautions": [
+    "READMEで『初期段階の探索的な試作品』と明記されている",
+    "自分のコードベース向けの抽出処理は設定・実装が必要",
+    "ライセンスはREADMEから確認できない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-11"
+}

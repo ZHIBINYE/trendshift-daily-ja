@@ -1,0 +1,58 @@
+{
+  "full_name": "skuza-oss/vodka",
+  "title_ja": "Xbox Series向けタイトルをPCで動かす互換層",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "Xbox Series向けタイトルをWindows x64上のDirect3D 12で動かす互換レイヤーとランチャー。larpのフォークで、フレームレートやVRAM安定性、セットアップの簡便さを重視している。ゲーム本体は含まず、利用者が自分のコピーを用意する。",
+  "features": [
+    "D3D12ベースのXbox Series互換レイヤー",
+    "GUIランチャーとコマンドライン実行",
+    "DLSS（フレーム生成含む）、FidelityFXなどの対応",
+    "キーボード・マウス操作とウルトラワイド対応",
+    "シェーダの事前コンパイル（プリウォーム）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "NVIDIA RTXカードとWindows 10/11 x64の環境を用意",
+      "リリースからvodka-win64.zipとSHA256SUMS.txtを取得しハッシュを照合",
+      "フォルダに展開し、ランチャーでゲームの場所を指定",
+      "ランタイムを導入して起動"
+    ],
+    "code": ".\\scripts\\get-runtimes.ps1 -Components D3D12,DLSS,Streamline,MFG,FSR,SDL3\n.\\vodka.exe run 'F:\\Games\\Xbox Series Title\\game_scarlett_master.exe' --execute --console series-s"
+  },
+  "effects": [
+    "PCでXbox Series向けタイトルを動作させる実験が可能",
+    "DLSSなどでフレームレートを向上",
+    "ランチャーでランタイム導入を自動化"
+  ],
+  "domains": [
+    {
+      "area": "ゲームのエミュレーション研究",
+      "example": "互換レイヤーの挙動や性能を検証"
+    },
+    {
+      "area": "グラフィックス開発",
+      "example": "D3D12・HLSL置換の実装を学ぶ"
+    },
+    {
+      "area": "PCゲーミング",
+      "example": "自分で所有するタイトルの動作を試す"
+    }
+  ],
+  "target_users": "NVIDIA RTX環境で、互換レイヤーの実験や性能比較をしたい上級者。",
+  "cautions": [
+    "正規に所有するソフトのコピーのみを使う。著作権・利用規約に反する使い方は違法となり得る",
+    "NVIDIA RTX限定で、AMD・Intelは非対応と記載されている",
+    "作成から約5日で急に注目された新しいプロジェクトで、成熟度は低い。実行ファイルを配布するためハッシュ検証を行う",
+    "GPL-3.0-or-later"
+  ],
+  "license": "GPL-3.0-or-later",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "Releasesのexe/zipとランチャーをダウンロードして実行する配布形式",
+      "リポジトリ作成から数日で急にスターが増えている",
+      "ソースコード（HLSL等）とGPLライセンスの記載、ハッシュ照合手順はある"
+    ]
+  },
+  "analyzed_at": "2026-12-11"
+}

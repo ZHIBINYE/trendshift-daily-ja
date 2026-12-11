@@ -1,0 +1,58 @@
+{
+  "full_name": "langbot-app/LangBot",
+  "title_ja": "チャットアプリ向けAIボット基盤",
+  "category": "AIエージェント",
+  "summary_ja": "Slack、Discord、Telegram、LINE、WeChatなど複数のチャットアプリに、AIエージェントを接続するオープンソースのプラットフォーム。知識ベースやワークフロー、プラグインを備え、セルフホストもクラウド利用も可能。",
+  "features": [
+    "Discord/Slack/LINE/Telegram/企業微信/飛書など多数のIMに対応",
+    "OpenAI、Claude、Gemini、DeepSeek、Ollamaなど多様なモデルを接続",
+    "Dify・n8n・Coze等の既存エージェントとの連携",
+    "知識ベースによる社内文書・FAQ回答",
+    "ワークフロー（キャンバス）と拡張マーケットプレイス"
+  ],
+  "how_to_use": {
+    "steps": [
+      "LangBot Cloudを使うか、セルフホスト方式を選ぶ",
+      "チャットアプリとAIモデルを設定",
+      "Webダッシュボード（localhost:5300）でボットを作成",
+      "テストメッセージを送って動作を確認"
+    ],
+    "code": "curl -fsSL https://langbot.app/install.sh | bash\n\ngit clone https://github.com/langbot-app/LangBot\ncd LangBot/docker\ndocker compose --profile all up -d"
+  },
+  "effects": [
+    "コミュニティ運営の問い合わせ対応を自動化",
+    "社内チャット上で文書検索や要約を実行",
+    "定型業務（リマインド、通知転送）をワークフロー化",
+    "顧客からのよくある質問への回答を自動化"
+  ],
+  "domains": [
+    {
+      "area": "コミュニティ運営",
+      "example": "DiscordやTelegramで新規メンバーの質問に自動回答"
+    },
+    {
+      "area": "社内業務",
+      "example": "Slackで社内ドキュメントを検索・要約"
+    },
+    {
+      "area": "カスタマーサポート",
+      "example": "企業微信のカスタマーサービスでFAQ回答"
+    },
+    {
+      "area": "業務自動化",
+      "example": "イベント申込やアラート転送を自動化"
+    }
+  ],
+  "target_users": "複数のチャットアプリにAIボットを導入したいコミュニティ運営者や社内システム担当者。",
+  "cautions": [
+    "LLMのAPIキーや各チャットアプリのボット登録が必要",
+    "個人アカウント型のIM連携は各プラットフォームの規約に抵触する可能性がある",
+    "READMEのインストール用スクリプトは実行前に内容を確認する"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-11"
+}

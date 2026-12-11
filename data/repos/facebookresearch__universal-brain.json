@@ -1,0 +1,57 @@
+{
+  "full_name": "facebookresearch/universal-brain",
+  "title_ja": "脳信号を統一的に扱う基盤モデル",
+  "category": "研究・学術",
+  "summary_ja": "EEG、MEG、iEEG、fMRI、fNIRSの5種類の脳計測データを、一つのモデルで扱うMetaの基盤モデル。11.3万時間の記録で事前学習し、ベンチマークNeuralBenchの各デバイスで首位とされる。",
+  "features": [
+    "5種類の計測デバイスを1モデルで処理",
+    "11.3万時間の記録で事前学習",
+    "xtinyからbaseまでのモデルサイズ（largeは公開予定）",
+    "CPUで動くチュートリアルノート",
+    "NeuralBenchによる評価と事前学習コード"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.12以上を用意",
+      "pipでuniversal-brainをインストール",
+      "Hugging Faceから重みを取得し、プロセッサとエンコーダを読み込む",
+      "脳記録ファイルを入力して埋め込みを得る"
+    ],
+    "code": "pip install universal-brain"
+  },
+  "effects": [
+    "デバイスごとのモデル開発の手間を削減",
+    "少ないデータでの脳信号デコード研究を支援",
+    "共通のベンチマークで手法を比較できる"
+  ],
+  "domains": [
+    {
+      "area": "神経科学研究",
+      "example": "EEG/MEGデータの特徴量抽出"
+    },
+    {
+      "area": "脳コンピュータインターフェース",
+      "example": "脳信号からの意図推定の基盤として利用"
+    },
+    {
+      "area": "医療・臨床研究",
+      "example": "fMRIやEEGの解析パイプライン"
+    },
+    {
+      "area": "機械学習研究",
+      "example": "NeuralBenchでの新手法の比較"
+    }
+  ],
+  "target_users": "脳計測データを扱う神経科学・機械学習の研究者。",
+  "cautions": [
+    "コードはMITだが、重みはCC BY-NC 4.0で商用利用不可",
+    "公開済みのチェックポイント(v0.1)は事前学習データの一部で学習したもの",
+    "医療診断への利用は想定されていない研究用途と考えられる"
+  ],
+  "license": "MIT（重みはCC BY-NC 4.0）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-11"
+}
