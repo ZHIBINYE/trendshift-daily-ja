@@ -1,0 +1,58 @@
+{
+  "full_name": "Zagitta/gpu-unlock",
+  "title_ja": "GeForceのテンソル性能制限を解除",
+  "category": "インフラ・DevOps",
+  "summary_ja": "GeForce RTX 20/30/40 シリーズで、FP16・BF16・TF32 のテンソル演算が半速に制限されているのを、起動時に Linux カーネルモジュールで解除すると主張するツール。パッチ済みドライバや VBIOS 書き換えは不要としている。",
+  "features": [
+    "RTX 20/30/40 の FP16/BF16/TF32 テンソル性能を最大約 2 倍にすると主張",
+    "ドライバ読み込み前にブート時に処理を適用",
+    "Arch・Debian/Ubuntu・Fedora 系向けのパッケージ化に対応",
+    "LLM プリフィル・ファインチューニング・画像生成の改善値を掲載",
+    "対応 GPU とステータス（Ampere は安定、他は実験的）を表で提示"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux と対応 GPU（RTX 30 が最も安定）を確認する",
+      "リポジトリを clone して make install を実行する",
+      "カーネルコマンドラインに gpu_unlock.targets=all を追記する",
+      "再起動する",
+      "ベンチマークで効果を確認する"
+    ],
+    "code": "git clone https://github.com/Zagitta/gpu-unlock\ncd gpu-unlock\nmake install"
+  },
+  "effects": [
+    "手元の GeForce で AI 学習・推論の行列演算が高速化する可能性",
+    "LLM のプリフィルや画像生成の時間短縮（README では 25〜55% 程度）",
+    "ハード追加なしで GPU 投資を有効活用できる"
+  ],
+  "domains": [
+    {
+      "area": "個人・研究室のAI開発",
+      "example": "RTX 3090 でのファインチューニングを高速化する"
+    },
+    {
+      "area": "画像生成",
+      "example": "ローカル環境の生成速度を上げる"
+    },
+    {
+      "area": "LLM ローカル推論",
+      "example": "プリフィルの待ち時間を短縮する"
+    },
+    {
+      "area": "GPU ベンチマーク・検証",
+      "example": "制限の有無で性能を比較する"
+    }
+  ],
+  "target_users": "Linux 上の GeForce で AI 学習・推論を行い、性能を引き出したい上級ユーザー。",
+  "cautions": [
+    "カーネルモジュールで GPU の動作を変えるため、保証対象外・不安定化・故障のリスクを自分で負うこと。RTX 40/20 は実験的",
+    "Windows 向けインストーラは作者と無関係と README が警告しており、非公式配布物は使わない",
+    "ノート PC は GPU の電源断で設定が戻ることがある。GPL-2.0 とファームウェアの別ライセンスに注意"
+  ],
+  "license": "GPL-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-12"
+}

@@ -1,0 +1,520 @@
+{
+  "date": "2026-12-11",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "51bodila/all-uncensored-ai",
+      "slug": "51bodila__all-uncensored-ai",
+      "github_url": "https://github.com/51bodila/all-uncensored-ai",
+      "trendshift_url": "https://trendshift.io/repositories/408521",
+      "language": "Python",
+      "description": "One command picks the strongest uncensored AI model your computer can run, then installs and tunes it in Ollama so you can chat offline.",
+      "stars": 4800,
+      "forks": 351,
+      "stars_gained": 3999,
+      "forks_gained": 262,
+      "score": 32516,
+      "created_at": "2026-12-10T16:25:28Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "tiann/iDroid",
+      "slug": "tiann__iDroid",
+      "github_url": "https://github.com/tiann/iDroid",
+      "trendshift_url": "https://trendshift.io/repositories/405157",
+      "language": "C++",
+      "description": "",
+      "stars": 7931,
+      "forks": 741,
+      "stars_gained": 3260,
+      "forks_gained": 169,
+      "score": 22943,
+      "created_at": "2026-12-09T12:52:57Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "slug": "ccch1mneyyy__dsh-Go",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshift_url": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 46787,
+      "forks": 2110,
+      "stars_gained": 2732,
+      "forks_gained": 20,
+      "score": 18634,
+      "created_at": "2026-10-25T08:09:52Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "skuza-oss/vodka",
+      "slug": "skuza-oss__vodka",
+      "github_url": "https://github.com/skuza-oss/vodka",
+      "trendshift_url": "https://trendshift.io/repositories/405394",
+      "language": "HLSL",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "stars": 3308,
+      "forks": 202,
+      "stars_gained": 2226,
+      "forks_gained": 137,
+      "score": 18092,
+      "created_at": "2026-12-06T21:12:44Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "slug": "twobirdsfly__Hentai-Park",
+      "github_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshift_url": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 8123,
+      "forks": 784,
+      "stars_gained": 2150,
+      "forks_gained": 153,
+      "score": 17506,
+      "created_at": "2026-10-11T04:00:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "slug": "RitOnchain__awesome-free-ai-apis",
+      "github_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "trendshift_url": "https://trendshift.io/repositories/408497",
+      "language": "Python",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "stars": 1857,
+      "forks": 139,
+      "stars_gained": 1706,
+      "forks_gained": 123,
+      "score": 13894,
+      "created_at": "2026-12-10T15:21:20Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 9820,
+      "forks": 405,
+      "stars_gained": 1738,
+      "forks_gained": 38,
+      "score": 12666,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "anshpay/simbox",
+      "slug": "anshpay__simbox",
+      "github_url": "https://github.com/anshpay/simbox",
+      "trendshift_url": "https://trendshift.io/repositories/408807",
+      "language": "Python",
+      "description": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "stars": 1885,
+      "forks": 117,
+      "stars_gained": 1859,
+      "forks_gained": 111,
+      "score": 11322,
+      "created_at": "2026-12-08T11:49:20Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "langbot-app/LangBot",
+      "slug": "langbot-app__LangBot",
+      "github_url": "https://github.com/langbot-app/LangBot",
+      "trendshift_url": "https://trendshift.io/repositories/15848",
+      "language": "Python",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "stars": 22967,
+      "forks": 2273,
+      "stars_gained": 1305,
+      "forks_gained": 32,
+      "score": 10504,
+      "created_at": "2022-12-07T08:48:02Z",
+      "tags": [
+        "Messaging bot"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "QwenLM/Qwen-SVG",
+      "slug": "QwenLM__Qwen-SVG",
+      "github_url": "https://github.com/QwenLM/Qwen-SVG",
+      "trendshift_url": "https://trendshift.io/repositories/407003",
+      "language": "",
+      "description": "",
+      "stars": 2586,
+      "forks": 76,
+      "stars_gained": 1220,
+      "forks_gained": 31,
+      "score": 9822,
+      "created_at": "2026-12-08T14:10:15Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "XiaomingX/ai-money-maker-handbook",
+      "slug": "XiaomingX__ai-money-maker-handbook",
+      "github_url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "trendshift_url": "https://trendshift.io/repositories/51662",
+      "language": "CSS",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": 12074,
+      "forks": 1080,
+      "stars_gained": 1156,
+      "forks_gained": 48,
+      "score": 9344,
+      "created_at": "2024-11-12T09:39:58Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "Misakago/langcore-live2d-studio",
+      "slug": "Misakago__langcore-live2d-studio",
+      "github_url": "https://github.com/Misakago/langcore-live2d-studio",
+      "trendshift_url": "https://trendshift.io/repositories/404940",
+      "language": "JavaScript",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "stars": 2606,
+      "forks": 248,
+      "stars_gained": 997,
+      "forks_gained": 105,
+      "score": 8205,
+      "created_at": "2026-12-09T12:17:22Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "cloudflare/security-audit-skill",
+      "slug": "cloudflare__security-audit-skill",
+      "github_url": "https://github.com/cloudflare/security-audit-skill",
+      "trendshift_url": "https://trendshift.io/repositories/64056",
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 85080,
+      "forks": 5899,
+      "stars_gained": 959,
+      "forks_gained": 11,
+      "score": 7694,
+      "created_at": "2026-06-18T14:08:44Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "mksglu/context-mode",
+      "slug": "mksglu__context-mode",
+      "github_url": "https://github.com/mksglu/context-mode",
+      "trendshift_url": "https://trendshift.io/repositories/24012",
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 36670,
+      "forks": 2845,
+      "stars_gained": 915,
+      "forks_gained": 3,
+      "score": 7326,
+      "created_at": "2026-02-23T05:56:28Z",
+      "tags": [
+        "AI coding assistant",
+        "MCP"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "zed-industries/gpui",
+      "slug": "zed-industries__gpui",
+      "github_url": "https://github.com/zed-industries/gpui",
+      "trendshift_url": "https://trendshift.io/repositories/375054",
+      "language": "",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": 5342,
+      "forks": 202,
+      "stars_gained": 886,
+      "forks_gained": 57,
+      "score": 7208,
+      "created_at": "2022-06-20T19:43:39Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 14455,
+      "forks": 459,
+      "stars_gained": 1644,
+      "forks_gained": 33,
+      "score": 5797,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "Clash-Projects/LastWave-Native",
+      "slug": "Clash-Projects__LastWave-Native",
+      "github_url": "https://github.com/Clash-Projects/LastWave-Native",
+      "trendshift_url": "https://trendshift.io/repositories/197973",
+      "language": "Kotlin",
+      "description": "Simple Android YouTube Music client with Material UI, Liquid Glass, Bit-Perfect playback, Automix, Lossless addons & advanced audiophile features.",
+      "stars": 4755,
+      "forks": 281,
+      "stars_gained": 713,
+      "forks_gained": 5,
+      "score": 5714,
+      "created_at": "2026-07-30T11:07:14Z",
+      "tags": [
+        "Music player"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "Zagitta/gpu-unlock",
+      "slug": "Zagitta__gpu-unlock",
+      "github_url": "https://github.com/Zagitta/gpu-unlock",
+      "trendshift_url": "https://trendshift.io/repositories/314044",
+      "language": "C",
+      "description": "Your GeForce runs AI at half speed. This fixes it for 20/30/40 series cards. Up to 2× FP16 / BF16 / TF32 tensor throughput",
+      "stars": 23499,
+      "forks": 2407,
+      "stars_gained": 690,
+      "forks_gained": 24,
+      "score": 5568,
+      "created_at": "2026-10-18T01:28:31Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "hindsightai/hindsight",
+      "slug": "hindsightai__hindsight",
+      "github_url": "https://github.com/hindsightai/hindsight",
+      "trendshift_url": "https://trendshift.io/repositories/15603",
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 70757,
+      "forks": 9043,
+      "stars_gained": 1160,
+      "forks_gained": 17,
+      "score": 5304,
+      "created_at": "2025-10-30T11:49:48Z",
+      "tags": [
+        "AI memory"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "koala73/worldmonitor",
+      "slug": "koala73__worldmonitor",
+      "github_url": "https://github.com/koala73/worldmonitor",
+      "trendshift_url": "https://trendshift.io/repositories/20793",
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 92878,
+      "forks": 15371,
+      "stars_gained": 657,
+      "forks_gained": 14,
+      "score": 5286,
+      "created_at": "2026-01-08T17:26:06Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 175641,
+      "forks": 12223,
+      "stars_gained": 3098,
+      "forks_gained": 62,
+      "score": 5130,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "magnitudedev/magnitude",
+      "slug": "magnitudedev__magnitude",
+      "github_url": "https://github.com/magnitudedev/magnitude",
+      "trendshift_url": "https://trendshift.io/repositories/79752",
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 17506,
+      "forks": 1460,
+      "stars_gained": 1140,
+      "forks_gained": 41,
+      "score": 5019,
+      "created_at": "2026-06-12T09:06:26Z",
+      "tags": [
+        "LLM inference"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "rehihyne1982/cowlick-hair",
+      "slug": "rehihyne1982__cowlick-hair",
+      "github_url": "https://github.com/rehihyne1982/cowlick-hair",
+      "trendshift_url": "https://trendshift.io/repositories/407894",
+      "language": "",
+      "description": "Hair and fur grooming add-on for Blender: apply 48 hairstyle and fur presets, comb hair guides, add clumping and flyaways, and finish with a ready Principled Hair shader and color presets.",
+      "stars": 988,
+      "forks": 1,
+      "stars_gained": 596,
+      "forks_gained": 0,
+      "score": 4768,
+      "created_at": "2026-12-10T06:30:23Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 24,
+      "full_name": "lipszuperna1977/quadloom-retopo",
+      "slug": "lipszuperna1977__quadloom-retopo",
+      "github_url": "https://github.com/lipszuperna1977/quadloom-retopo",
+      "trendshift_url": "https://trendshift.io/repositories/408162",
+      "language": "",
+      "description": "Quadloom Retopo is a Blender add-on for retopology: quad remeshing, poly strips, surface snapping, LOD generation and mesh cleanup in one 3D Viewport panel. Turn a heavy sculpt into a clean, game-ready quad mesh with good edge flow.",
+      "stars": 984,
+      "forks": 1,
+      "stars_gained": 594,
+      "forks_gained": 0,
+      "score": 4752,
+      "created_at": "2026-12-10T06:29:43Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 25,
+      "full_name": "mrnote-ai/MRNote",
+      "slug": "mrnote-ai__MRNote",
+      "github_url": "https://github.com/mrnote-ai/MRNote",
+      "trendshift_url": "https://trendshift.io/repositories/400981",
+      "language": "TypeScript",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "stars": 1803,
+      "forks": 126,
+      "stars_gained": 590,
+      "forks_gained": 2,
+      "score": 4724,
+      "created_at": "2026-12-02T12:46:30Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    }
+  ]
+}

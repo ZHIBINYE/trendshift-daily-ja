@@ -1,0 +1,58 @@
+{
+  "full_name": "cloudflare/security-audit-skill",
+  "title_ja": "コーディングAIを監査役にするスキル",
+  "category": "セキュリティ",
+  "summary_ja": "コーディングエージェントを脆弱性監査役にするスキル。コードベース全体の監査、CI での変更レビュー、隔離エージェントによる 6 フェーズの深掘りを行い、独立検証済みで機械可読な指摘を出す。Cloudflare の脆弱性発見ハーネスの出発点となったもの。",
+  "features": [
+    "リポジトリ全体のセキュリティ監査と脅威モデル作成",
+    "ブランチ差分を監査結果に照らして CI でレビュー",
+    "隔離エージェントによる 6 フェーズ監査と、サンドボックスでの再現",
+    "2 つ目の独立エージェントによる検証と、攻撃経路・影響・修正案つきのレポート",
+    "OpenCode・Claude Code・Codex・Pi に対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 18 以上と git を用意する",
+      "リポジトリを clone する",
+      "使っているエージェントのスキルディレクトリへ skills/security-audit をコピーする",
+      "新しいセッションで security-audit スキルが認識されていることを確認する",
+      "対象リポジトリで「security audit this codebase」などと依頼する"
+    ],
+    "code": "git clone https://github.com/cloudflare/security-audit-skill.git ~/src/security-audit-skill"
+  },
+  "effects": [
+    "脆弱性レビューの初期調査を自動化できる",
+    "指摘ごとに攻撃経路と修正案が揃い、対応判断が早まる",
+    "PR 単位のセキュリティレビューを CI に組み込める"
+  ],
+  "domains": [
+    {
+      "area": "プロダクトセキュリティ",
+      "example": "リリース前の自社コードを一括監査する"
+    },
+    {
+      "area": "CI/CD",
+      "example": "PR ごとに差分をセキュリティ観点でレビューする"
+    },
+    {
+      "area": "OSSメンテナ",
+      "example": "依存や自作コードの弱点を洗い出す"
+    },
+    {
+      "area": "受託開発",
+      "example": "納品前の脆弱性チェックの下調べ"
+    }
+  ],
+  "target_users": "コーディングエージェントを使ってコードの脆弱性を体系的に確認したい開発・セキュリティチーム。",
+  "cautions": [
+    "README によれば、中規模リポジトリの全監査は約 1〜2.5 時間・17〜51 ドルかかる（effort medium の目安）",
+    "指摘は『コードを読んだ推定』であり、行動前に必ず確認すること",
+    "自分が権限を持つコードの監査にのみ使うこと"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-12"
+}

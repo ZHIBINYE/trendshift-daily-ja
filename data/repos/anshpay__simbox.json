@@ -1,0 +1,61 @@
+{
+  "full_name": "anshpay/simbox",
+  "title_ja": "LinuxでApple各OSのシミュレータを動かす",
+  "category": "開発ツール",
+  "summary_ja": "Linux 上で iOS / iPadOS / watchOS / tvOS / visionOS 27.2 のシミュレータを VM なしで動かし、Mac なしで SwiftUI・XCTest 等をビルドできるとする Python 製 CLI。x86sim・reims-vgpu・xtool を統合し、macOS の KVM 即時起動も扱う。",
+  "features": [
+    "VM なしで Apple 各 OS のシミュレータを Linux 上で起動すると説明",
+    "Mac を使わない SwiftUI / XCTest / React Native / Flutter のビルドループ",
+    "macOS 26・27 を KVM で高速に復帰させる機能",
+    "SHA-256 検証付きでエンジンをインストールする仕組み",
+    "ベンチマークとデモ動画を README に掲載"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.12 以上の Linux 環境を用意する",
+      "リポジトリを clone して pip でインストールする",
+      "simbox engine install でシミュレータエンジンを導入する",
+      "simbox native status などで環境の準備状況を確認する",
+      "自分の Xcode から必要コンポーネントを取り出して設定し、シミュレータを起動する"
+    ],
+    "code": "git clone https://github.com/anshpay/simbox.git\ncd simbox\npip install -e .\nsimbox engine install --backend x86sim"
+  },
+  "effects": [
+    "Mac が無い CI や Linux 開発機で Apple 向けの検証ができる可能性がある",
+    "Xcode 常用に比べディスク・起動時間の負担を減らせると README は主張",
+    "クロスプラットフォーム開発のテスト環境を Linux に集約できる"
+  ],
+  "domains": [
+    {
+      "area": "モバイルアプリ開発",
+      "example": "Linux の CI で iOS アプリの UI テストを回す"
+    },
+    {
+      "area": "クロスプラットフォーム開発",
+      "example": "Flutter / React Native の iOS 向け動作を Linux 上で確認する"
+    },
+    {
+      "area": "CI/CD・インフラ",
+      "example": "Mac ビルド機のコストを減らす検証"
+    },
+    {
+      "area": "教育・検証",
+      "example": "手元の Linux で Apple 各 OS の挙動を確認する"
+    }
+  ],
+  "target_users": "Mac を持たない、または Mac ビルド機を減らしたい Linux 中心の開発チーム。",
+  "cautions": [
+    "Apple のソフトウェア利用許諾（Xcode・SDK・OS のライセンス）に反しない範囲で、正規に入手した Xcode のみ使うこと",
+    "作成から数日で急速にスターが増えており、性能・互換性の主張は自分の環境で検証してから採用すること",
+    "外部エンジンをダウンロードして実行する構成のため、取得元と SHA-256 を確認すること"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成が 2026-12-08 で、数日でスターが約 1,900 増加している",
+      "外部エンジンを別途ダウンロードして実行する構成（SHA-256 検証をうたう）"
+    ]
+  },
+  "analyzed_at": "2026-12-12"
+}

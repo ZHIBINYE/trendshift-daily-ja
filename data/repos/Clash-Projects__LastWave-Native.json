@@ -1,0 +1,54 @@
+{
+  "full_name": "Clash-Projects/LastWave-Native",
+  "title_ja": "高音質志向のYouTube Music用Androidクライアント",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Material UI と Liquid Glass 風デザインを備えた Android 向けの YouTube Music クライアント。ビットパーフェクト再生、Automix、ロスレスアドオンなどオーディオ愛好家向けの機能を持つ。Kotlin 製。",
+  "features": [
+    "Material デザインの YouTube Music クライアント",
+    "USB DAC 排他モードによるビットパーフェクト出力",
+    "AutoEQ プリセットによるヘッドホン補正",
+    "24-bit Hi-Res FLAC 再生のロスレスアドオン",
+    "Automix と、ネイティブのオーディオエンジン（C++）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "GitHub Releases から APK を取得する（Android 7.0 以上）",
+      "APK を端末にインストールする",
+      "Settings → Audio でビットパーフェクト出力を設定する",
+      "AutoEQ でヘッドホンを検索してプリセットを適用する",
+      "必要ならロスレスアドオンを有効にする"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "高音質環境で YouTube Music を楽しめる",
+    "DAC やヘッドホンに合わせた音質調整ができる",
+    "公式アプリにない再生機能を使える"
+  ],
+  "domains": [
+    {
+      "area": "オーディオ趣味",
+      "example": "USB DAC とイヤホンで高音質再生する"
+    },
+    {
+      "area": "Android アプリ開発",
+      "example": "Kotlin / Compose の音楽アプリの実装を参考にする"
+    },
+    {
+      "area": "個人利用",
+      "example": "UI を好みに合わせた音楽クライアントとして使う"
+    }
+  ],
+  "target_users": "Android で音質にこだわって YouTube Music を聴きたい人。",
+  "cautions": [
+    "YouTube Music の非公式クライアントであり、サービス利用規約に抵触する可能性がある",
+    "APK は公式配布元（GitHub Releases）のものだけを使うこと",
+    "ライセンスは README から確認できなかった"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-12"
+}

@@ -1,0 +1,59 @@
+{
+  "full_name": "mksglu/context-mode",
+  "title_ja": "ツール出力をコンテキスト外に逃がすプラグイン",
+  "category": "AI開発ツール",
+  "summary_ja": "コーディングエージェントのコンテキストウィンドウに、ツール出力が流れ込むのを防ぐローカルプラグイン。出力をサンドボックスと SQLite FTS5 に保存し、必要部分だけをエージェントに返す。11 種のエージェントに対応し、テレメトリは無いと説明。",
+  "features": [
+    "コマンド・ファイル・Web 取得の出力をローカルの SQLite に索引化",
+    "エージェントが要求した部分だけを返し、コンテキスト消費を削減（README は出力バイトの約 99% 削減と主張）",
+    "データ処理用の短いスクリプトを書かせる Code Mode",
+    "Claude Code・Codex・Gemini CLI・Pi・OpenCode など 11 種に対応",
+    "ゼロテレメトリで、データは ~/.context-mode に保存"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node 24.15.0 以上を用意する",
+      "使うエージェントの README 記載ブロックを開く",
+      "Claude Code の場合はマーケットプレイスを追加する",
+      "プラグインをインストールする",
+      "エージェントを再起動して利用する"
+    ],
+    "code": "claude plugin marketplace add mksglu/context-mode\nclaude plugin install context-mode@context-mode"
+  },
+  "effects": [
+    "長いセッションでもコンテキスト枯渇を遅らせられる",
+    "大量ログ・Web ページを読ませるデバッグが現実的になる",
+    "トークン消費とコストの抑制につながる",
+    "データが手元に残りプライバシーを保てる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "長大なテスト・ビルドログを扱うデバッグ"
+    },
+    {
+      "area": "SRE・運用",
+      "example": "大量のログ・設定ファイルをエージェントに調査させる"
+    },
+    {
+      "area": "調査・リサーチ",
+      "example": "多数の Web ページを取得して検索しながらまとめる"
+    },
+    {
+      "area": "AI活用の社内導入",
+      "example": "エージェント利用のトークンコスト削減"
+    }
+  ],
+  "target_users": "コーディングエージェントを長時間・大量の出力と共に使う開発者。",
+  "cautions": [
+    "ライセンスは Elastic License 2.0（ソース公開型）で、OSS ではなく用途に制限がある",
+    "別途ホスト型の有償サービス Gateway があるが、プラグインとは別物",
+    "削減率はリポジトリ自身のベンチマーク値"
+  ],
+  "license": "Elastic License 2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-12"
+}
