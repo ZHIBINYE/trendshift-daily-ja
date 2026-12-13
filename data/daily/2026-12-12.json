@@ -1,0 +1,525 @@
+{
+  "date": "2026-12-12",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "skuza-oss/vodka",
+      "slug": "skuza-oss__vodka",
+      "github_url": "https://github.com/skuza-oss/vodka",
+      "trendshift_url": "https://trendshift.io/repositories/405394",
+      "language": "HLSL",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "stars": 5587,
+      "forks": 523,
+      "stars_gained": 2384,
+      "forks_gained": 199,
+      "score": 16878,
+      "created_at": "2026-12-06T21:12:44Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "slug": "ccch1mneyyy__dsh-Go",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshift_url": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 49366,
+      "forks": 2177,
+      "stars_gained": 2560,
+      "forks_gained": 38,
+      "score": 12231,
+      "created_at": "2026-10-25T08:09:52Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "gelenmedya/rustyfiles",
+      "slug": "gelenmedya__rustyfiles",
+      "github_url": "https://github.com/gelenmedya/rustyfiles",
+      "trendshift_url": "https://trendshift.io/repositories/346358",
+      "language": "Rust",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "stars": 7522,
+      "forks": 447,
+      "stars_gained": 1344,
+      "forks_gained": 45,
+      "score": 10842,
+      "created_at": "2026-11-07T19:58:59Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "slug": "twobirdsfly__Hentai-Park",
+      "github_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshift_url": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 9724,
+      "forks": 1030,
+      "stars_gained": 1633,
+      "forks_gained": 188,
+      "score": 10121,
+      "created_at": "2026-10-11T04:00:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "tiann/iDroid",
+      "slug": "tiann__iDroid",
+      "github_url": "https://github.com/tiann/iDroid",
+      "trendshift_url": "https://trendshift.io/repositories/405157",
+      "language": "C++",
+      "description": "",
+      "stars": 9963,
+      "forks": 1040,
+      "stars_gained": 2016,
+      "forks_gained": 188,
+      "score": 9281,
+      "created_at": "2026-12-09T12:52:57Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "mksglu/context-mode",
+      "slug": "mksglu__context-mode",
+      "github_url": "https://github.com/mksglu/context-mode",
+      "trendshift_url": "https://trendshift.io/repositories/24012",
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 37831,
+      "forks": 2889,
+      "stars_gained": 1123,
+      "forks_gained": 7,
+      "score": 8998,
+      "created_at": "2026-02-23T05:56:28Z",
+      "tags": [
+        "AI coding assistant",
+        "MCP"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "cloudflare/security-audit-skill",
+      "slug": "cloudflare__security-audit-skill",
+      "github_url": "https://github.com/cloudflare/security-audit-skill",
+      "trendshift_url": "https://trendshift.io/repositories/64056",
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 86231,
+      "forks": 6026,
+      "stars_gained": 1113,
+      "forks_gained": 27,
+      "score": 8396,
+      "created_at": "2026-06-18T14:08:44Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "slug": "ACE-Music__ACE-Music-V1-Flash",
+      "github_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshift_url": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 1201,
+      "forks": 85,
+      "stars_gained": 976,
+      "forks_gained": 73,
+      "score": 7959,
+      "created_at": "2026-12-11T04:21:45Z",
+      "tags": [
+        "Audio production"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "h4ckf0r0day/obscura",
+      "slug": "h4ckf0r0day__obscura",
+      "github_url": "https://github.com/h4ckf0r0day/obscura",
+      "trendshift_url": "https://trendshift.io/repositories/25837",
+      "language": "Rust",
+      "description": "The headless browser for AI agents and web scraping",
+      "stars": 40687,
+      "forks": 3409,
+      "stars_gained": 974,
+      "forks_gained": 19,
+      "score": 7830,
+      "created_at": "2026-04-13T10:31:41Z",
+      "tags": [
+        "Browser automation"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "anshpay/simbox",
+      "slug": "anshpay__simbox",
+      "github_url": "https://github.com/anshpay/simbox",
+      "trendshift_url": "https://trendshift.io/repositories/408807",
+      "language": "Python",
+      "description": "Run Apple's ecosystem at near-native speed on Linux — zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
+      "stars": 2835,
+      "forks": 255,
+      "stars_gained": 901,
+      "forks_gained": 87,
+      "score": 7389,
+      "created_at": "2026-12-08T11:49:20Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "DietrichGebert/ponytail",
+      "slug": "DietrichGebert__ponytail",
+      "github_url": "https://github.com/DietrichGebert/ponytail",
+      "trendshift_url": "https://trendshift.io/repositories/50668",
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 210493,
+      "forks": 13019,
+      "stars_gained": 1218,
+      "forks_gained": 29,
+      "score": 7107,
+      "created_at": "2026-06-12T00:52:37Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "51bodila/awesome-chatgpt-trading",
+      "slug": "51bodila__awesome-chatgpt-trading",
+      "github_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "trendshift_url": "https://trendshift.io/repositories/410777",
+      "language": "Python",
+      "description": "",
+      "stars": 816,
+      "forks": 81,
+      "stars_gained": 841,
+      "forks_gained": 77,
+      "score": 6882,
+      "created_at": "2026-12-11T21:31:11Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 11128,
+      "forks": 461,
+      "stars_gained": 1306,
+      "forks_gained": 34,
+      "score": 6544,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "mrnote-ai/MRNote",
+      "slug": "mrnote-ai__MRNote",
+      "github_url": "https://github.com/mrnote-ai/MRNote",
+      "trendshift_url": "https://trendshift.io/repositories/400981",
+      "language": "TypeScript",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "stars": 2476,
+      "forks": 247,
+      "stars_gained": 699,
+      "forks_gained": 120,
+      "score": 5832,
+      "created_at": "2026-12-02T12:46:30Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "anomalyco/blood",
+      "slug": "anomalyco__blood",
+      "github_url": "https://github.com/anomalyco/blood",
+      "trendshift_url": "https://trendshift.io/repositories/411221",
+      "language": "",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "stars": 991,
+      "forks": 1,
+      "stars_gained": 917,
+      "forks_gained": 0,
+      "score": 5502,
+      "created_at": "2026-12-12T01:26:58Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "hindsightai/hindsight",
+      "slug": "hindsightai__hindsight",
+      "github_url": "https://github.com/hindsightai/hindsight",
+      "trendshift_url": "https://trendshift.io/repositories/15603",
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 71981,
+      "forks": 9308,
+      "stars_gained": 1206,
+      "forks_gained": 6,
+      "score": 5145,
+      "created_at": "2025-10-30T11:49:48Z",
+      "tags": [
+        "AI memory"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "langbot-app/LangBot",
+      "slug": "langbot-app__LangBot",
+      "github_url": "https://github.com/langbot-app/LangBot",
+      "trendshift_url": "https://trendshift.io/repositories/15848",
+      "language": "Python",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "stars": 23856,
+      "forks": 2436,
+      "stars_gained": 884,
+      "forks_gained": 11,
+      "score": 4795,
+      "created_at": "2022-12-07T08:48:02Z",
+      "tags": [
+        "Messaging bot"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "koala73/worldmonitor",
+      "slug": "koala73__worldmonitor",
+      "github_url": "https://github.com/koala73/worldmonitor",
+      "trendshift_url": "https://trendshift.io/repositories/20793",
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 93464,
+      "forks": 15488,
+      "stars_gained": 593,
+      "forks_gained": 6,
+      "score": 4670,
+      "created_at": "2026-01-08T17:26:06Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 15940,
+      "forks": 519,
+      "stars_gained": 1485,
+      "forks_gained": 52,
+      "score": 4647,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "CustodianSpire/Lossless-Scaling-2026",
+      "slug": "CustodianSpire__Lossless-Scaling-2026",
+      "github_url": "https://github.com/CustodianSpire/Lossless-Scaling-2026",
+      "trendshift_url": "https://trendshift.io/repositories/410319",
+      "language": "",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "stars": 1015,
+      "forks": 0,
+      "stars_gained": 549,
+      "forks_gained": 0,
+      "score": 4392,
+      "created_at": "2026-12-11T09:21:52Z",
+      "tags": [
+        "Image editing"
+      ],
+      "social": []
+    },
+    {
+      "rank": 21,
+      "full_name": "RitOnchain/awesome-free-ai-apis",
+      "slug": "RitOnchain__awesome-free-ai-apis",
+      "github_url": "https://github.com/RitOnchain/awesome-free-ai-apis",
+      "trendshift_url": "https://trendshift.io/repositories/408497",
+      "language": "Python",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "stars": 2533,
+      "forks": 297,
+      "stars_gained": 639,
+      "forks_gained": 47,
+      "score": 4357,
+      "created_at": "2026-12-10T15:21:20Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "usemoss/moss",
+      "slug": "usemoss__moss",
+      "github_url": "https://github.com/usemoss/moss",
+      "trendshift_url": "https://trendshift.io/repositories/31162",
+      "language": "Python",
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "stars": 5362,
+      "forks": 1785,
+      "stars_gained": 804,
+      "forks_gained": 13,
+      "score": 4311,
+      "created_at": "2025-10-04T22:36:49Z",
+      "tags": [
+        "Vector database"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "tt-a1i/archify",
+      "slug": "tt-a1i__archify",
+      "github_url": "https://github.com/tt-a1i/archify",
+      "trendshift_url": "https://trendshift.io/repositories/31352",
+      "language": "JavaScript",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "stars": 108742,
+      "forks": 8052,
+      "stars_gained": 893,
+      "forks_gained": 14,
+      "score": 4250,
+      "created_at": "2026-04-15T05:27:37Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "petergpt/cpp-3d-styles",
+      "slug": "petergpt__cpp-3d-styles",
+      "github_url": "https://github.com/petergpt/cpp-3d-styles",
+      "trendshift_url": "https://trendshift.io/repositories/410718",
+      "language": "C++",
+      "description": "Explore 630 animation styles, find a look and adapt the working C++ to a new scene.",
+      "stars": 545,
+      "forks": 52,
+      "stars_gained": 518,
+      "forks_gained": 47,
+      "score": 4238,
+      "created_at": "2026-12-11T16:31:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "heardlabs/heard",
+      "slug": "heardlabs__heard",
+      "github_url": "https://github.com/heardlabs/heard",
+      "trendshift_url": "https://trendshift.io/repositories/66653",
+      "language": "Python",
+      "description": "Open-source (Apache 2.0) voice tool for Claude Code and Codex on macOS that reads your coding agent's progress aloud as spoken notifications. The voice runs locally with Kokoro, no account needed, or bring your own ElevenLabs or Speechify key. Hear a short spoken summary when your agent finishes, fails or needs approval.",
+      "stars": 2279,
+      "forks": 40,
+      "stars_gained": 520,
+      "forks_gained": 0,
+      "score": 4160,
+      "created_at": "2026-04-24T07:20:23Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "full_name": "51bodila/awesome-chatgpt-trading",
+  "analyzed_at": "2026-12-13",
+  "title_ja": "ChatGPTで学ぶ・試すクオンツ取引集",
+  "category": "AIエージェント",
+  "summary_ja": "クオンツ取引をゼロから学ぶ教材（学習マップ・44戦略・13のバックテスト・100のプロンプト）と、複数のAIトレーディングエージェントで売買判断を出す「デスク」をまとめたリポジトリ。ChatGPT／Codexと併用する前提。",
+  "features": [
+    "30日学習プランと学習マップ",
+    "44の戦略解説と実行可能なバックテスト13本",
+    "ChatGPT用プロンプト100個",
+    "既存OSSのトレーディングエージェントを束ね、GO／GO SMALLER／NO-GOと価格・数量を提示",
+    "Alpacaでのペーパー取引（ライブ取引は既定でオフ）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリをcloneしてCodexを起動し、学習かエージェント取引かを選ぶ",
+      "ChatGPTのみの場合はREADMEのプロンプトを貼り付けて案内を受ける",
+      "デスク機能は desk フォルダで install.sh を実行し、--dry-run で動作確認",
+      "OPENAI_API_KEY を設定、またはcodex loginで利用"
+    ],
+    "code": "git clone https://github.com/51bodila/awesome-chatgpt-trading.git\ncd awesome-chatgpt-trading\ncodex\n\ncd desk\n./install.sh\n.venv/bin/openai-tradingagents AAPL --dry-run"
+  },
+  "effects": [
+    "クオンツ取引の基礎を体系的に学べる",
+    "戦略のバックテストを手早く試せる",
+    "売買判断のリスク管理ルールを学べる"
+  ],
+  "domains": [
+    {
+      "area": "個人投資家",
+      "example": "戦略を学び、過去データでバックテストする"
+    },
+    {
+      "area": "金融教育",
+      "example": "学習マップを講座の教材に使う"
+    },
+    {
+      "area": "フィンテック開発",
+      "example": "マルチエージェント型の取引判断の仕組みを参考にする"
+    },
+    {
+      "area": "就職準備",
+      "example": "クオンツ面接対策の資料として使う"
+    }
+  ],
+  "target_users": "AIを使ってクオンツ取引を学び、試してみたい個人や学習者。",
+  "cautions": [
+    "READMEにも教育目的で投資助言ではないとあり、損失は自己責任。ライブ取引を有効にする前に十分に検証する",
+    "APIキーや証券口座の接続情報を扱うため、権限を絞り、キーを共有しない",
+    "README上のモデル名（GPT-6.3 Astra等）は一般に確認できないため、内容は鵜呑みにしない",
+    "install.ps1 を実行ポリシー回避（Bypass）で起動する手順があるため、中身を確認してから実行する"
+  ],
+  "license": "MIT（コード）＋CC BY 4.0（文章）",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成の翌日に急激にスターが増えている（約840/日）",
+      "READMEにスター・フォロー誘導が多く、誘導色の強い文言がある",
+      "install.sh / install.ps1（ExecutionPolicy Bypass）を実行させる手順がある（ただしPythonのソースコードはある）"
+    ]
+  }
+}

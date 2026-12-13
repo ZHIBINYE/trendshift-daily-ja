@@ -1,0 +1,61 @@
+{
+  "full_name": "ACE-Music/ACE-Music-V1-Flash",
+  "analyzed_at": "2026-12-13",
+  "title_ja": "ローカルで動く高速な曲生成AI",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "テキストの説明と歌詞から1曲まるごとを生成する、ローカル推論向けの音楽生成モデル。Qwen3.5 2Bをループ型トランスフォーマーに改造したもので、再生速度より速くストリーミング生成できるとされる。",
+  "features": [
+    "最大10分・48kHzステレオの楽曲を1つのプロンプトから生成（30言語の歌唱／インスト）",
+    "生成しながら聴ける低遅延ストリーミング（RTX 5090で初回音声4.4秒）",
+    "Apple silicon・NVIDIA・AMD・Vulkan・CPUに対応（8GB級GPUから）",
+    "ABC記譜法でメロディとコードを先に書き、編集や既存曲のカバーも可能",
+    "デスクトップアプリ・Web画面・CLI・HTTP API・エージェントskillを1つのプログラム（acemusic）で提供"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releasesのインストーラ、またはターミナルのインストールスクリプトで導入",
+      "初回起動でGPUに合った設定を選び、モデルをダウンロード",
+      "acemusic examples で内蔵例を確認し、acemusic run で生成",
+      "http://127.0.0.1:23765 の画面で再生・スコア表示・版の管理"
+    ],
+    "code": "curl -fsSL https://github.com/ACE-Music/ACE-Music-V1-Flash/releases/latest/download/install.sh | sh\nacemusic run --example 009 -o duet.flac\nacemusic run \"your description of the song\" --lyrics-file lyrics.txt -o song.flac"
+  },
+  "effects": [
+    "作曲・デモ制作の初期アイデア出しを短時間で行える",
+    "クラウドに依存せず手元のPCだけで曲を生成できる",
+    "生成途中から試聴でき、試行錯誤のサイクルが速い",
+    "楽譜（ABC記譜法）を介して人が細かく手直しできる"
+  ],
+  "domains": [
+    {
+      "area": "動画・ゲーム制作",
+      "example": "BGMや仮のテーマ曲を説明文から素早く作る"
+    },
+    {
+      "area": "音楽制作",
+      "example": "歌詞を入れてデモ曲を作り、楽譜を編集して仕上げる"
+    },
+    {
+      "area": "広告・マーケティング",
+      "example": "イメージに合う短い楽曲案を複数作って比較する"
+    },
+    {
+      "area": "研究・開発",
+      "example": "ループ型モデルや音楽生成の評価・実験に使う"
+    }
+  ],
+  "target_users": "手元のGPUで音楽生成を試したいクリエイターやAI研究者。",
+  "cautions": [
+    "コードはApache 2.0だが、モデルの重みは別の「Community License」で提供されるため利用条件を確認する",
+    "約13GBのディスクとGPUメモリ8GB以上が目安。初回はモデルのダウンロードが必要",
+    "インストーラ（dmg/exe/スクリプト）は未署名の場合があり、macOSでは警告が出る。公式Releasesの入手元のみ使う"
+  ],
+  "license": "Apache-2.0（コード）／モデルは独自Community License",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成から約1日（2026-12-11）で急激にスターが増えている",
+      "Releasesやリンク先のインストーラ／curl|sh・irm|iex 形式のスクリプトをダウンロードして実行させる形式（ただしPythonのソースコードは存在し、Hugging Face等の公式リンクもある）"
+    ]
+  }
+}

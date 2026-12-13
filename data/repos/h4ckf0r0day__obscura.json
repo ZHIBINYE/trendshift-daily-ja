@@ -1,0 +1,56 @@
+{
+  "full_name": "h4ckf0r0day/obscura",
+  "analyzed_at": "2026-12-13",
+  "title_ja": "AIエージェント向けRust製ヘッドレスブラウザ",
+  "category": "データ・スクレイピング",
+  "summary_ja": "Rustで書かれた、AIエージェントやスクレイピング向けのヘッドレスブラウザエンジン。V8でJavaScriptを実行し、Puppeteer/Playwrightから使えるChrome DevTools Protocolを提供する。Chromiumのプロセスなしで描画できる点が特徴。",
+  "features": [
+    "Chromium不要の軽量ヘッドレスブラウザ（Rust製・V8搭載）",
+    "CDPエンドポイントでPuppeteer・Playwrightと連携",
+    "ページ取得・JS評価・リンク抽出・HTMLダンプのCLI（obscura fetch）",
+    "スクリーンショット・画面のスクリーンキャスト・PDF出力",
+    "ホスト版のObscura Cloudを準備中（OSS版は機能制限なしとREADMEに記載）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releasesから自分のOS向けバイナリを取得して展開",
+      "obscura fetch でページのタイトルやリンクなどを取得",
+      "必要に応じてCDPサーバとして起動し、Puppeteer/Playwrightから接続"
+    ],
+    "code": "curl -LO https://github.com/h4ckf0r0day/obscura/releases/latest/download/obscura-x86_64-linux.tar.gz\ntar xzf obscura-x86_64-linux.tar.gz\n./obscura fetch https://example.com --eval \"document.title\""
+  },
+  "effects": [
+    "ブラウザ自動化の資源消費（メモリ・起動時間）を抑えられる",
+    "AIエージェントのWeb閲覧基盤を軽量に構築できる",
+    "既存のPuppeteer/Playwrightコードを流用できる"
+  ],
+  "domains": [
+    {
+      "area": "AIエージェント開発",
+      "example": "エージェントにWebページを読ませる閲覧ツールとして組み込む"
+    },
+    {
+      "area": "データ収集",
+      "example": "JavaScriptで描画されるサイトの情報を取得する"
+    },
+    {
+      "area": "QA・テスト",
+      "example": "画面なしで軽量にページ表示を検証する"
+    },
+    {
+      "area": "コンテンツ運用",
+      "example": "公開ページのPDF化やスクリーンショット取得を自動化する"
+    }
+  ],
+  "target_users": "軽量なヘッドレスブラウザでAI連携やスクレイピングを行いたい開発者。",
+  "cautions": [
+    "ブラウザ機能のサポートはビルドにより異なり、WebGLはプレビュー段階で制限がある",
+    "スクレイピングは対象サイトの利用規約・robots.txt・法令を守り、許可された範囲でのみ行う",
+    "READMEにはstealth（検知回避）的な説明があるため、不正アクセスや規約違反の用途に使わない"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "full_name": "heardlabs/heard",
+  "analyzed_at": "2026-12-13",
+  "title_ja": "コーディングエージェントの進捗を音声で通知",
+  "category": "AI開発ツール",
+  "summary_ja": "Claude CodeやCodex（macOS向け）の進捗を、完了・失敗・承認待ちのタイミングで短い音声で読み上げるツール。ローカルのKokoro音声合成により、アカウント不要で動かせる。OSSのエンジン（Apache 2.0）とクローズドのMacアプリがある。",
+  "features": [
+    "Claude Code・Codexの完了／失敗／承認待ちを数文で読み上げ",
+    "Kokoroによるローカル音声（アカウント・APIキー不要）",
+    "ElevenLabs・Speechifyの自前キーも利用可",
+    "Focusモードで承認・ブロッカー・失敗のみ通知",
+    "heard run で他のCLIエージェントの出力も読み上げ可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Macアプリはbrewで導入、OSSエンジンはリポジトリをcloneして仮想環境にインストール",
+      "heard download-voice でローカル音声（約350MB）を取得",
+      "heard install claude-code（必要なら codex）でフックを設定"
+    ],
+    "code": "brew install --cask heardlabs/heard/heard\n\ngit clone https://github.com/heardlabs/heard.git && cd heard\npython3 -m venv .venv && source .venv/bin/activate && pip install -e .\nheard download-voice\nheard install claude-code"
+  },
+  "effects": [
+    "エージェントの作業中に画面から離れても状況を把握できる",
+    "承認待ちの放置を減らせる",
+    "通知が音と文章で伝わり、何が起きたか分かる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "長いタスク中に別作業をしつつ、完了を耳で知る"
+    },
+    {
+      "area": "複数エージェントの並行運用",
+      "example": "複数セッションの状況を音声で把握する"
+    },
+    {
+      "area": "アクセシビリティ",
+      "example": "画面を見続けにくい場面で進捗を音声で確認する"
+    },
+    {
+      "area": "在宅・ながら作業",
+      "example": "席を離れても失敗や承認要求に気づく"
+    }
+  ],
+  "target_users": "Claude CodeやCodexを長時間走らせるmacOSユーザー。",
+  "cautions": [
+    "アプリはmacOS 14以降。Macアプリはクローズドで、OSS部分はエンジンのみ",
+    "claudeコマンドがある場合、要約がClaudeログイン経由でAnthropicに送られる可能性があり、現状は無効化できない。利用状況の分析も既定でオン（product_analytics: false で無効化）",
+    "全画面TUIは読み上げる内容が少ないことがある"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}
