@@ -1,0 +1,60 @@
+{
+  "full_name": "abhinavxd/libredesk",
+  "title_ja": "単一バイナリで動くカスタマーサポート基盤",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "メール・ライブチャット・WhatsAppを一括管理できる、オープンソースでセルフホスト型のサポートデスク。単一バイナリで配布され、Intercom・Zendesk・Chatwootの軽量な代替を目指す。",
+  "features": [
+    "メール・ライブチャット・WhatsAppの共有受信箱",
+    "ヘルプセンター（多言語ナレッジベース）",
+    "AIアシスタントとエージェント向けコパイロット",
+    "自動化ルール・マクロ・自動割り当て・SLA管理",
+    "SSO・権限管理・API・Webhook"
+  ],
+  "how_to_use": {
+    "steps": [
+      "docker-compose.ymlと設定サンプルを取得する",
+      "config.tomlを編集する",
+      "docker compose でサービスを起動する",
+      "Systemユーザーのパスワードを設定する",
+      "localhost:9000にSystemユーザーでログインする"
+    ],
+    "code": "curl -LO https://github.com/abhinavxd/libredesk/raw/main/docker-compose.yml\ncurl -LO https://github.com/abhinavxd/libredesk/raw/main/config.sample.toml\ncp config.sample.toml config.toml\ndocker compose up -d\ndocker exec -it libredesk_app ./libredesk --set-system-user-password"
+  },
+  "effects": [
+    "複数チャネルの問い合わせを一箇所で処理できる",
+    "自社サーバーで運用しデータを手元に置ける",
+    "ルーティング自動化で対応の振り分けを効率化",
+    "SaaSの月額費用を抑えられる可能性"
+  ],
+  "domains": [
+    {
+      "area": "EC・小売",
+      "example": "メールとWhatsAppの問い合わせを一元対応"
+    },
+    {
+      "area": "SaaS企業",
+      "example": "サイトのチャットとナレッジでセルフ解決を促進"
+    },
+    {
+      "area": "スタートアップ",
+      "example": "低コストでサポート窓口を立ち上げる"
+    },
+    {
+      "area": "社内ヘルプデスク",
+      "example": "社内問い合わせの受付と担当割り当て"
+    }
+  ],
+  "target_users": "自社でサポートデスクを運用したい中小企業やSaaS開発チーム。",
+  "cautions": [
+    "PostgreSQLとRedisを使うため運用・保守は自前",
+    "WhatsApp連携にはMeta Cloud APIの設定が必要",
+    "AI機能の利用には外部サービスの設定が必要と考えられる",
+    "顧客の個人情報を扱うためセキュリティ対策が必須"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-13"
+}

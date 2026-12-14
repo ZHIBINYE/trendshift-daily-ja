@@ -1,0 +1,55 @@
+{
+  "full_name": "rokartur/rscode",
+  "title_ja": "VS CodeをRustで再構築した高速エディタ",
+  "category": "開発ツール",
+  "summary_ja": "VS Code 1.150.0をGPUIベースのネイティブアプリとしてRustで再構築したエディタ。見た目・キー操作・拡張機能APIはVS Codeと同じで、拡張機能はそのまま動くとされる。フォークではなく移植部分のみを収めたリポジトリ。",
+  "features": [
+    "Rust製ネイティブのワークベンチとエディタ",
+    "VS Code拡張をBun上の拡張ホストで無改変実行",
+    "Open VSXから拡張機能を取得",
+    "起動時間とメモリ使用量をVS Code・Zedと比較したベンチマーク",
+    "macOS・Linux・Windows向けビルド"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releasesから自分のOS向けビルドを入手する",
+      "Linuxでは必要なライブラリをインストールする",
+      "起動してフォルダを開く",
+      "必要な拡張機能をOpen VSXから入れる",
+      "自分でビルドする場合はREADMEの手順に従う"
+    ],
+    "code": "sudo apt install libwebkit2gtk-4.1-0 libgtk-3-0t64 libssl3t64\ncargo install cargo-gc --version 0.2.0 --locked\nbun port/tools/build-exthost\n(cd native && cargo gc build --release -p app)"
+  },
+  "effects": [
+    "VS Codeに比べ起動・メモリ・CPU負荷が小さくなる",
+    "慣れた操作感と拡張機能資産を維持できる",
+    "大規模リポジトリを開く際の待ち時間を短縮"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "大規模リポジトリを軽快に開いて編集する"
+    },
+    {
+      "area": "低スペック環境",
+      "example": "メモリの少ないPCでVS Code相当の環境を使う"
+    },
+    {
+      "area": "Rust開発",
+      "example": "GPUIベースの実装を参考にする"
+    }
+  ],
+  "target_users": "VS Codeの使い勝手を保ちつつ、より軽快なネイティブエディタを求める開発者。",
+  "cautions": [
+    "Linux版はプレビュー扱いでX11のみ対応、自動更新なし",
+    "Windows版は署名なしでSmartScreenの警告が出る",
+    "作成から約3週間の新しいプロジェクトで、成熟度は未知数",
+    "ベンチマークは作者自身の計測"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-13"
+}

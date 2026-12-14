@@ -1,0 +1,59 @@
+{
+  "full_name": "heygen-com/hyperframes",
+  "title_ja": "HTMLを書いてMP4を出力するAI動画編集",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "HeyGen製のオープンソースAI動画編集ツール。HTML・CSS・JavaScriptで記述した内容を、再現性のあるMP4動画としてレンダリングする。Claude CodeやCodexなどのコーディングエージェント、CLI、Studioアプリから使える。",
+  "features": [
+    "HTMLからMP4へ決定論的にレンダリング",
+    "Claude Code・Codex・Cursor向けスキルを提供",
+    "ブラウザ版・デスクトップ版のStudioエディタ",
+    "約450点の既製ブロック・コンポーネントのカタログ",
+    "自分の素材の編集や既存動画のリメイクに対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "コーディングエージェントにスキルを追加する",
+      "エージェントに作りたい動画を依頼する",
+      "またはCLIでプロジェクトを初期化する",
+      "preview でブラウザ上で確認する",
+      "render でMP4に書き出す"
+    ],
+    "code": "npx skills add heygen-com/hyperframes\nnpx hyperframes init my-video\nnpx hyperframes preview\nnpx hyperframes render"
+  },
+  "effects": [
+    "動画制作をコードとエージェントで自動化できる",
+    "同じ入力から同じ動画を再現でき、修正がしやすい",
+    "字幕やタイトルなどの部分修正を指示だけで反映できる",
+    "レンダリング単位の課金やしきい値がない"
+  ],
+  "domains": [
+    {
+      "area": "マーケティング",
+      "example": "製品紹介動画をテキスト指示から量産する"
+    },
+    {
+      "area": "SNS運用",
+      "example": "字幕つきのショート動画を素早く作る"
+    },
+    {
+      "area": "開発者広報",
+      "example": "リリース紹介動画をコードで管理して更新する"
+    },
+    {
+      "area": "教育",
+      "example": "データチャート入りの解説動画を作る"
+    }
+  ],
+  "target_users": "コーディングエージェントを使って動画制作を自動化・効率化したい開発者やクリエイター。",
+  "cautions": [
+    "Node.js 22.19以上が必要",
+    "ブラウザ版Studioの利用にはHeyGenアカウントが必要",
+    "コミュニティ製スキルは利用前に内容を確認すること"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-13"
+}

@@ -1,0 +1,61 @@
+{
+  "full_name": "LewisOrton/tailremote",
+  "title_ja": "0.5MBの軽量リモートデスクトップホスト",
+  "category": "インフラ・DevOps",
+  "summary_ja": "macOS・Windows・Omarchy（Arch Linux）向けの極小ネイティブなリモートデスクトップホスト。Tailscale・LAN・WireGuard経由で、手元のブラウザからP2P（WebRTC）で画面を操作でき、クライアントアプリは不要。",
+  "features": [
+    "約0.5MBのネイティブホスト",
+    "ブラウザだけで接続（専用クライアント不要）",
+    "最大120fpsのハードウェアHEVC配信",
+    "Tailscale・LAN・各種VPNに対応",
+    "エージェント向けCLIとSKILL.mdを提供"
+  ],
+  "how_to_use": {
+    "steps": [
+      "ホストにしたいPCにTailRemoteをインストールする",
+      "macOSは画面収録とアクセシビリティを許可する",
+      "Tailscale管理画面でHTTPS証明書を有効にする（LAN/VPNモードも可）",
+      "ブラウザでホストのURLを開くかQRコードを読み取る"
+    ],
+    "code": "sudo pacman -U tailremote-*.pkg.tar.zst\nsystemctl --user enable --now tailremote-host.service"
+  },
+  "effects": [
+    "重いクライアントやクラウド中継なしで遠隔操作できる",
+    "外出先のiPadやスマホからPCを操作できる",
+    "低遅延で高フレームレートの画面共有が可能"
+  ],
+  "domains": [
+    {
+      "area": "リモートワーク",
+      "example": "自宅から会社のMacやWindowsを操作"
+    },
+    {
+      "area": "ゲーム・動画編集",
+      "example": "高性能PCの画面を別端末へ配信"
+    },
+    {
+      "area": "システム運用",
+      "example": "サーバー用PCをVPN内でブラウザ管理"
+    },
+    {
+      "area": "サポート",
+      "example": "身内のPCを遠隔で保守する"
+    }
+  ],
+  "target_users": "Tailscaleなどの閉域ネットワークで、軽量にPCを遠隔操作したい個人・小規模チーム。",
+  "cautions": [
+    "配布物はビルド済みインストーラ（dmg・exe）をダウンロードして実行する形式で、画面収録など強い権限を要求する。公式Releaseか自分でのソースビルドか、入手元を確認すること",
+    "作成から約2週間の新しいプロジェクトで、セキュリティ面の検証は十分でない可能性",
+    "ライセンスはAGPL-3.0で、改変配布時に条件がある",
+    "自分が管理する端末のみで使うこと"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約2週間で急激にスターが増えている",
+      "READMEがビルド済みexe・dmgのダウンロードとインストールを案内している（ただしC++等のソースコードは公開されている）"
+    ]
+  },
+  "analyzed_at": "2026-12-13"
+}
