@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-14",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "LewisOrton/tailremote",
+      "slug": "LewisOrton__tailremote",
+      "github_url": "https://github.com/LewisOrton/tailremote",
+      "trendshift_url": "https://trendshift.io/repositories/400914",
+      "language": "C++",
+      "description": "0.5 MB native remote desktop host for macOS & Windows over Tailscale, LAN, or WireGuard. View in any browser, no client app.",
+      "stars": 4751,
+      "forks": 355,
+      "stars_gained": 3227,
+      "forks_gained": 195,
+      "score": 26208,
+      "created_at": "2026-12-02T11:33:28Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "rokartur/rscode",
+      "slug": "rokartur__rscode",
+      "github_url": "https://github.com/rokartur/rscode",
+      "trendshift_url": "https://trendshift.io/repositories/392906",
+      "language": "Rust",
+      "description": "Visual Studio Code, rebuilt in Rust",
+      "stars": 8270,
+      "forks": 436,
+      "stars_gained": 3657,
+      "forks_gained": 176,
+      "score": 25652,
+      "created_at": "2026-11-25T10:08:13Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "twobirdsfly/Hentai-Park",
+      "slug": "twobirdsfly__Hentai-Park",
+      "github_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "trendshift_url": "https://trendshift.io/repositories/358739",
+      "language": "Dart",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 14842,
+      "forks": 1928,
+      "stars_gained": 3298,
+      "forks_gained": 405,
+      "score": 21505,
+      "created_at": "2026-10-11T04:00:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 13765,
+      "forks": 2360,
+      "stars_gained": 2137,
+      "forks_gained": 70,
+      "score": 17236,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "heygen-com/hyperframes",
+      "slug": "heygen-com__hyperframes",
+      "github_url": "https://github.com/heygen-com/hyperframes",
+      "trendshift_url": "https://trendshift.io/repositories/26131",
+      "language": "TypeScript",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "stars": 103936,
+      "forks": 10130,
+      "stars_gained": 2055,
+      "forks_gained": 15,
+      "score": 13205,
+      "created_at": "2026-03-10T01:51:06Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "slug": "gary23w__f-ck_data_brokers",
+      "github_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshift_url": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 7834,
+      "forks": 624,
+      "stars_gained": 1723,
+      "forks_gained": 77,
+      "score": 12070,
+      "created_at": "2026-11-26T17:53:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "wide-trace/open-higgsfield",
+      "slug": "wide-trace__open-higgsfield",
+      "github_url": "https://github.com/wide-trace/open-higgsfield",
+      "trendshift_url": "https://trendshift.io/repositories/188320",
+      "language": "TypeScript",
+      "description": "A studio for image and video generation — one prompt bar, each model’s own settings, and every finished run in one gallery.",
+      "stars": 9477,
+      "forks": 1788,
+      "stars_gained": 1301,
+      "forks_gained": 2,
+      "score": 10412,
+      "created_at": "2026-08-26T06:09:58Z",
+      "tags": [
+        "AI image generation"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "clipy-recorder/clipy",
+      "slug": "clipy-recorder__clipy",
+      "github_url": "https://github.com/clipy-recorder/clipy",
+      "trendshift_url": "https://trendshift.io/repositories/381120",
+      "language": "Rust",
+      "description": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.",
+      "stars": 3817,
+      "forks": 4833,
+      "stars_gained": 1136,
+      "forks_gained": 272,
+      "score": 9632,
+      "created_at": "2026-11-22T16:08:49Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "gelenmedya/rustyfiles",
+      "slug": "gelenmedya__rustyfiles",
+      "github_url": "https://github.com/gelenmedya/rustyfiles",
+      "trendshift_url": "https://trendshift.io/repositories/346358",
+      "language": "Rust",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "stars": 10393,
+      "forks": 598,
+      "stars_gained": 1455,
+      "forks_gained": 48,
+      "score": 8995,
+      "created_at": "2026-11-07T19:58:59Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "mksglu/context-mode",
+      "slug": "mksglu__context-mode",
+      "github_url": "https://github.com/mksglu/context-mode",
+      "trendshift_url": "https://trendshift.io/repositories/24012",
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 40242,
+      "forks": 3244,
+      "stars_gained": 1284,
+      "forks_gained": 11,
+      "score": 8239,
+      "created_at": "2026-02-23T05:56:28Z",
+      "tags": [
+        "AI coding assistant",
+        "MCP"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "wrong-nebula/sculta",
+      "slug": "wrong-nebula__sculta",
+      "github_url": "https://github.com/wrong-nebula/sculta",
+      "trendshift_url": "https://trendshift.io/repositories/394093",
+      "language": "Rust",
+      "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+      "stars": 26059,
+      "forks": 2019,
+      "stars_gained": 2687,
+      "forks_gained": 198,
+      "score": 8020,
+      "created_at": "2026-12-02T18:09:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "slug": "ccch1mneyyy__dsh-Go",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshift_url": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 54073,
+      "forks": 2277,
+      "stars_gained": 2289,
+      "forks_gained": 33,
+      "score": 6960,
+      "created_at": "2026-10-25T08:09:52Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "skuza-oss/vodka",
+      "slug": "skuza-oss__vodka",
+      "github_url": "https://github.com/skuza-oss/vodka",
+      "trendshift_url": "https://trendshift.io/repositories/405394",
+      "language": "HLSL",
+      "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza",
+      "stars": 9855,
+      "forks": 996,
+      "stars_gained": 1817,
+      "forks_gained": 177,
+      "score": 6871,
+      "created_at": "2026-12-06T21:12:44Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "debpalash/VoiceStudio",
+      "slug": "debpalash__VoiceStudio",
+      "github_url": "https://github.com/debpalash/VoiceStudio",
+      "trendshift_url": "https://trendshift.io/repositories/28176",
+      "language": "Python",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 127842,
+      "forks": 14772,
+      "stars_gained": 920,
+      "forks_gained": 30,
+      "score": 6675,
+      "created_at": "2026-04-09T21:40:26Z",
+      "tags": [
+        "Text to speech"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "DietrichGebert/ponytail",
+      "slug": "DietrichGebert__ponytail",
+      "github_url": "https://github.com/DietrichGebert/ponytail",
+      "trendshift_url": "https://trendshift.io/repositories/50668",
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 213138,
+      "forks": 13693,
+      "stars_gained": 1266,
+      "forks_gained": 42,
+      "score": 6348,
+      "created_at": "2026-06-12T00:52:37Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "cursor/plugins",
+      "slug": "cursor__plugins",
+      "github_url": "https://github.com/cursor/plugins",
+      "trendshift_url": "https://trendshift.io/repositories/26062",
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 24749,
+      "forks": 3127,
+      "stars_gained": 790,
+      "forks_gained": 21,
+      "score": 6251,
+      "created_at": "2026-01-23T01:57:42Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "danieldaeschle/rusty-teams",
+      "slug": "danieldaeschle__rusty-teams",
+      "github_url": "https://github.com/danieldaeschle/rusty-teams",
+      "trendshift_url": "https://trendshift.io/repositories/370279",
+      "language": "Rust",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars": 1146,
+      "forks": 140,
+      "stars_gained": 765,
+      "forks_gained": 46,
+      "score": 6230,
+      "created_at": "2026-10-07T16:00:48Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "abhinavxd/libredesk",
+      "slug": "abhinavxd__libredesk",
+      "github_url": "https://github.com/abhinavxd/libredesk",
+      "trendshift_url": "https://trendshift.io/repositories/17237",
+      "language": "Go",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "stars": 4899,
+      "forks": 578,
+      "stars_gained": 769,
+      "forks_gained": 24,
+      "score": 6200,
+      "created_at": "2024-05-12T12:14:24Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "alesha-pro/llm.asm",
+      "slug": "alesha-pro__llm.asm",
+      "github_url": "https://github.com/alesha-pro/llm.asm",
+      "trendshift_url": "https://trendshift.io/repositories/377405",
+      "language": "Assembly",
+      "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
+      "stars": 8171,
+      "forks": 1214,
+      "stars_gained": 712,
+      "forks_gained": 91,
+      "score": 5886,
+      "created_at": "2026-11-25T07:28:51Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 19730,
+      "forks": 651,
+      "stars_gained": 1761,
+      "forks_gained": 53,
+      "score": 5850,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 13813,
+      "forks": 587,
+      "stars_gained": 1340,
+      "forks_gained": 53,
+      "score": 5843,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "horizon-rust/horizon",
+      "slug": "horizon-rust__horizon",
+      "github_url": "https://github.com/horizon-rust/horizon",
+      "trendshift_url": "https://trendshift.io/repositories/307677",
+      "language": "Rust",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": 12796,
+      "forks": 1872,
+      "stars_gained": 650,
+      "forks_gained": 48,
+      "score": 5497,
+      "created_at": "2026-10-03T17:08:48Z",
+      "tags": [
+        "Game"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "shrincsnet/shrincs.review",
+      "slug": "shrincsnet__shrincs.review",
+      "github_url": "https://github.com/shrincsnet/shrincs.review",
+      "trendshift_url": "https://trendshift.io/repositories/413740",
+      "language": "TypeScript",
+      "description": "",
+      "stars": 22,
+      "forks": 471,
+      "stars_gained": 9,
+      "forks_gained": 86,
+      "score": 5465,
+      "created_at": "2026-12-10T08:03:00Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "KeygraphHQ/shannon",
+      "slug": "KeygraphHQ__shannon",
+      "github_url": "https://github.com/KeygraphHQ/shannon",
+      "trendshift_url": "https://trendshift.io/repositories/15604",
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": 54011,
+      "forks": 6803,
+      "stars_gained": 667,
+      "forks_gained": 29,
+      "score": 5394,
+      "created_at": "2025-09-27T01:51:47Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "openai/math",
+      "slug": "openai__math",
+      "github_url": "https://github.com/openai/math",
+      "trendshift_url": "https://trendshift.io/repositories/286672",
+      "language": "Lean",
+      "description": "",
+      "stars": 20632,
+      "forks": 2275,
+      "stars_gained": 644,
+      "forks_gained": 22,
+      "score": 5196,
+      "created_at": "2026-10-06T21:47:02Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

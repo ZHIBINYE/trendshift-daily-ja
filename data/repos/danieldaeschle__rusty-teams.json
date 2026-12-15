@@ -1,0 +1,61 @@
+{
+  "full_name": "danieldaeschle/rusty-teams",
+  "title_ja": "Rust製の高速Teamsクライアント",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "Rust と GPUI で作られた Microsoft Teams のネイティブクライアント。Teams の Web アプリと同じ Web API を使い、管理者承認なしで動く。Windows・Linux・macOS に対応。",
+  "features": [
+    "チャット・チャネル・既読・入力中表示",
+    "通話・会議参加・画面共有・背景ぼかし",
+    "Outlook / Google カレンダー統合",
+    "オフライン全文検索とローカルキャッシュ",
+    "ローカル MCP サーバー（既定オフ）でエージェントに返信案を作らせる"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releases から自分の環境向けビルドをダウンロード",
+      "起動して職場アカウントでサインイン",
+      "必要なら設定で MCP を有効化",
+      "ソースから使う場合は cargo run --release -p app"
+    ],
+    "code": "cargo run --release -p app"
+  },
+  "effects": [
+    "公式クライアントより軽快に使える可能性がある",
+    "起動時にキャッシュから表示し待ち時間を減らせる",
+    "キーボード中心で操作できる",
+    "コーディングエージェントと連携できる"
+  ],
+  "domains": [
+    {
+      "area": "一般企業",
+      "example": "Teams を軽いアプリで日常利用"
+    },
+    {
+      "area": "低スペックPC",
+      "example": "重い公式アプリの代替"
+    },
+    {
+      "area": "Linux利用者",
+      "example": "ネイティブな Teams 環境の確保"
+    },
+    {
+      "area": "開発チーム",
+      "example": "MCP 経由で未読チャットを要約"
+    }
+  ],
+  "target_users": "Teams を軽快なネイティブアプリで使いたい人。",
+  "cautions": [
+    "非公式で Microsoft と無関係。Web API の変更で動かなくなる可能性がある",
+    "会社のポリシー・利用規約を確認して使う",
+    "MCP を有効にするとチャット内容がエージェントに渡る"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "使い方が Releases のバイナリ（exe 等）のダウンロード実行を含む",
+      "リポジトリ作成から約2か月で急にスターが増えている（ソースコードは Rust で公開）"
+    ]
+  },
+  "analyzed_at": "2026-12-15"
+}

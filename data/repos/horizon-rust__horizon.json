@@ -1,0 +1,60 @@
+{
+  "full_name": "horizon-rust/horizon",
+  "title_ja": "Minecraft 26.3のRust再実装",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "Minecraft Java Edition 26.3 を Rust でゼロから書き直したクライアント／サーバー。既存のワールドやサーバーで遊べ、高速な起動と描画を売りにする。",
+  "features": [
+    "バニラ互換のサバイバル・クリエイティブ",
+    "既存サーバー・LAN・招待コードでの協力プレイ",
+    "独自Mod体系、シェーダー、ミニマップ等",
+    "遠距離描画、HDR、コントローラー対応",
+    "高性能・省メモリの専用サーバー"
+  ],
+  "how_to_use": {
+    "steps": [
+      "自分の Minecraft: Java Edition 26.3 を用意し一度起動",
+      "公式サイト playhorizon.dev か Releases から Horizon ランチャーをダウンロード",
+      "ランチャーを起動して導入",
+      "既存のワールドやサーバーに接続"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "Mod 付き Java 版より起動が速く、FPS が高いと主張されている",
+    "省メモリな専用サーバーを運用できる",
+    "Mod を Rust で開発できる"
+  ],
+  "domains": [
+    {
+      "area": "ゲームプレイ",
+      "example": "低スペック機で快適にプレイ"
+    },
+    {
+      "area": "サーバー運営",
+      "example": "省メモリなサーバーで運用コスト削減"
+    },
+    {
+      "area": "Mod開発",
+      "example": "Mod API で Rust 製 Mod を作成"
+    },
+    {
+      "area": "教育",
+      "example": "Rust のゲーム実装の学習"
+    }
+  ],
+  "target_users": "Minecraft を高速に遊びたいプレイヤーやサーバー運営者、Mod 開発者。",
+  "cautions": [
+    "正規の Minecraft: Java Edition の所有が必須",
+    "公式配布元以外のダウンロードは偽物の恐れがあるため、README が示す公式経路のみ使う",
+    "非公式の再実装であり Mojang/Microsoft との関係や規約は自己確認が必要"
+  ],
+  "license": "LGPL-3.0以降（一部MIT）",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "使い方がランチャーのダウンロード実行を含む",
+      "偽配布物への注意が README 自身に明記されている（ソースコードは公開）"
+    ]
+  },
+  "analyzed_at": "2026-12-15"
+}

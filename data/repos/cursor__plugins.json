@@ -1,0 +1,56 @@
+{
+  "full_name": "cursor/plugins",
+  "title_ja": "Cursor公式プラグイン集と仕様",
+  "category": "AI開発ツール",
+  "summary_ja": "Cursor のプラグイン仕様と公式プラグイン群を収めたリポジトリ。各プラグインはルート直下のディレクトリで、.cursor-plugin/plugin.json で定義される。",
+  "features": [
+    "Cursor 向けプラグインの仕様とマニフェスト形式",
+    "開発ツール系（コードレビュー、並列エージェント、SDKなど）",
+    "Gmail・Google Drive などの生産性系連携",
+    "プラグイン雛形を作る create-plugin",
+    "第三者サービス連携（third_party）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリの一覧表から使いたいプラグインを探す",
+      "各プラグインのディレクトリの README を読む",
+      "Cursor のマーケットプレイス等から導入する（詳細は各 README 参照）",
+      "自作する場合は create-plugin や README の構成ルールに従う"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "Cursor にスキルや外部サービス連携を追加できる",
+    "CI・レビュー作業をエージェント化できる",
+    "プラグイン作成の参考実装になる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "PRレビューやCI確認をプラグインで自動化"
+    },
+    {
+      "area": "営業・マーケ",
+      "example": "Google Ads のレポート取得を自然言語で実行"
+    },
+    {
+      "area": "事務・総務",
+      "example": "Gmail やカレンダーの検索・予定調整"
+    },
+    {
+      "area": "コンプライアンス",
+      "example": "企業・制裁リスト照会プラグインで確認"
+    }
+  ],
+  "target_users": "Cursor を使い、機能拡張や自作プラグインを検討する開発者。",
+  "cautions": [
+    "連携プラグインはメール等の機密データに触れるため権限範囲を確認する",
+    "第三者提供のプラグインが含まれるため内容を確認して導入する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-15"
+}
