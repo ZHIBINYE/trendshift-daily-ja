@@ -1,0 +1,57 @@
+{
+  "full_name": "shanraisshan/claude-code-best-practice",
+  "title_ja": "Claude Codeの実践ノウハウ集",
+  "category": "開発ツール",
+  "summary_ja": "Claude Codeを使いこなすためのベストプラクティス、サブエージェント・コマンド・スキルの実装例、公式やコミュニティのTipsをまとめた学習用リポジトリ。",
+  "features": [
+    "サブエージェント・コマンド・スキルの解説と実装例",
+    "オーケストレーションワークフロー事例",
+    "開発者コミュニティのTips集",
+    "設定・フック・Git/PR運用のコツ",
+    "利用制限やデバッグの知見"
+  ],
+  "how_to_use": {
+    "steps": [
+      "READMEの「How to Use」を読む",
+      "各ベストプラクティス文書と実装例を参照",
+      "自分の `.claude/` 設定にサブエージェントやスキルを取り入れる",
+      "Tipsを日々の運用に反映"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "Claude Codeの習熟時間を短縮",
+    "設定や運用の迷いを減らせる",
+    "実装例をそのまま流用できる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "チームのCLAUDE.md・スキル設計"
+    },
+    {
+      "area": "教育・研修",
+      "example": "AIコーディング研修教材"
+    },
+    {
+      "area": "DevOps",
+      "example": "フックでの自動化"
+    },
+    {
+      "area": "個人開発",
+      "example": "効率的なエージェント活用"
+    }
+  ],
+  "target_users": "Claude Codeを実務で使い込みたい開発者・チーム。",
+  "cautions": [
+    "内容は急速に変わるため公式ドキュメントと照合する",
+    "コミュニティのTipsは個人の経験を含む",
+    "READMEにスポンサー表記がある"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-15"
+}

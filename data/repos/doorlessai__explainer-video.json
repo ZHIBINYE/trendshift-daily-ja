@@ -1,0 +1,57 @@
+{
+  "full_name": "doorlessai/explainer-video",
+  "title_ja": "コードで作る解説動画テンプレ集",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Three.js・WebGL・Canvasで、人気YouTube解説チャンネル風の映像を再現する132のテンプレート集。Claude CodeやCodex等のスキルとして使い、1プロンプトで1080pのMP4を出力する。",
+  "features": [
+    "100以上の人気チャンネル風スタイルと、SaaS紹介・CLIデモ・Shorts向け32種",
+    "決定論的なThree.js/Canvasテンプレートでテキストや数値が崩れない",
+    "音声・字幕・効果音つきのMP4をローカル描画",
+    "文字の重なりを自動検査",
+    "Claude Code・Codex・Cursor等で利用可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "`npx skills add` でスキルを追加するか、リポジトリをclone",
+      "`npm install` で依存関係を導入",
+      "エージェントにスタイルを指定して動画の作成を依頼",
+      "ローカルでMP4を描画して確認"
+    ],
+    "code": "npx skills add doorlessai/explainer-video\n# または\ngit clone https://github.com/doorlessai/explainer-video.git\nnpm install"
+  },
+  "effects": [
+    "AI動画生成のAPI費用をかけずに動画を制作",
+    "数値やグラフの文字化け・誤生成を回避",
+    "スタイル選択だけで統一感のある映像を量産"
+  ],
+  "domains": [
+    {
+      "area": "マーケティング",
+      "example": "製品の紹介・ローンチ動画"
+    },
+    {
+      "area": "教育",
+      "example": "授業用の解説アニメーション"
+    },
+    {
+      "area": "SaaS",
+      "example": "機能紹介やCLIデモ動画"
+    },
+    {
+      "area": "SNS運用",
+      "example": "Shorts向け短尺動画"
+    }
+  ],
+  "target_users": "コードベースで再現性の高い解説動画を安く作りたいクリエイター・開発者。",
+  "cautions": [
+    "特定チャンネルの作風を模すため、著作権や商標・模倣の扱いに注意",
+    "描画にNode環境とローカル計算資源が必要",
+    "作成から日が浅く成熟度は不明"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-15"
+}

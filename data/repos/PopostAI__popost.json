@@ -1,0 +1,57 @@
+{
+  "full_name": "PopostAI/popost",
+  "title_ja": "バズ動画・画像投稿をAIで作り直す",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "TikTok・Instagram・YouTubeなど10以上のプラットフォームの投稿リンクから、編集可能なプロジェクトを作り、動画や画像投稿を再制作するスキル。200以上のテンプレートを備える。",
+  "features": [
+    "10以上のSNSのリンクを取り込み",
+    "動画とカルーセル画像の両方を再制作",
+    "200以上のテンプレート",
+    "Codex・Claude Code等20以上のエージェントに対応",
+    "ローカルで無料で動かせる"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 20.19以上（または22.12以上）を用意",
+      "`npm install -g popost && popost install` を実行",
+      "エージェントに投稿リンクを渡して再制作を依頼",
+      "編集可能なプロジェクトを調整して書き出す"
+    ],
+    "code": "npm install -g popost && popost install"
+  },
+  "effects": [
+    "バズ投稿の再現にかかる制作時間を短縮",
+    "動画・画像投稿を同じ流れで量産",
+    "テンプレートで見た目を統一"
+  ],
+  "domains": [
+    {
+      "area": "SNSマーケティング",
+      "example": "競合のバズ投稿を自社向けに再構成"
+    },
+    {
+      "area": "クリエイター",
+      "example": "投稿の企画・制作の効率化"
+    },
+    {
+      "area": "EC",
+      "example": "商品紹介動画の量産"
+    },
+    {
+      "area": "広告運用",
+      "example": "クリエイティブのA/Bバリエーション作成"
+    }
+  ],
+  "target_users": "SNS向け動画・画像を大量に作りたいマーケターやクリエイター。",
+  "cautions": [
+    "他者の投稿を元にするため著作権・規約に注意",
+    "ライセンスはApache 2.0に追加条件がつく独自形式で、商用提供に制限があり得る",
+    "インストール後にバックグラウンド更新が走る旨がREADMEにある"
+  ],
+  "license": "Popost License（Apache 2.0+追加条項）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-15"
+}

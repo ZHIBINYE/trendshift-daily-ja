@@ -1,0 +1,57 @@
+{
+  "full_name": "OpenMontageInc/OpenMontage",
+  "title_ja": "AIで動画制作を丸ごと自動化",
+  "category": "AIエージェント",
+  "summary_ja": "自然言語の指示から、台本・素材生成・ナレーション・編集・最終レンダリングまでを行うオープンソースの動画制作システム。AIコーディングアシスタントを動画スタジオ化する。",
+  "features": [
+    "調査・台本・素材生成・編集・合成を一貫して実行",
+    "字幕（単語単位）や音楽の自動挿入",
+    "複数のパイプラインとプロバイダを切り替え可能",
+    "Remotion等ローカル描画に対応",
+    "デスクトップ版（OpenMontage Studio）もある"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリをcloneして `make setup` を実行（Node.jsとPythonが必要）",
+      "AIコーディングアシスタントでプロジェクトを開く",
+      "作りたい動画を自然言語で依頼",
+      "生成された動画を確認"
+    ],
+    "code": "git clone https://github.com/calesthio/OpenMontage.git\ncd OpenMontage\nmake setup"
+  },
+  "effects": [
+    "動画制作の工程を大幅に短縮",
+    "専門の編集ソフトなしで解説・広告動画を作成",
+    "プロバイダを選んでコストを調整"
+  ],
+  "domains": [
+    {
+      "area": "マーケティング",
+      "example": "商品プロモ・ゲーム広告の制作"
+    },
+    {
+      "area": "教育・解説",
+      "example": "アニメーション解説動画"
+    },
+    {
+      "area": "メディア",
+      "example": "ドキュメンタリー風モンタージュ"
+    },
+    {
+      "area": "企業広報",
+      "example": "ブランド動画の量産"
+    }
+  ],
+  "target_users": "AIエージェントで動画制作を自動化したいクリエイター・マーケター・開発者。",
+  "cautions": [
+    "ライセンスはAGPLv3で、改変して提供する際はソース公開義務がある",
+    "外部の画像・音声生成APIのキーや利用料が必要になり得る",
+    "生成素材の権利・利用規約を確認すること"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-15"
+}

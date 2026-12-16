@@ -1,0 +1,62 @@
+{
+  "full_name": "walidboulanouar/freefall",
+  "title_ja": "声で操作するmacOS画面エージェント",
+  "category": "AIエージェント",
+  "summary_ja": "音声と画面ストリームを使い、話しかけるだけでマウス・キーボード操作を代行するmacOS向けエージェント。OpenAI・Anthropic・Gemini・OpenRouter・ローカルモデルなど任意のモデルで動く。",
+  "features": [
+    "音声と画面を流し込み、発話の途中から操作を開始",
+    "計画用の大モデルと、素早い判断用モデルの二層構成",
+    "実行前の安全ゲート（ルール・リスク判定・確認）",
+    "Escキー2回で停止、マウス操作で一時停止",
+    "鍵不要のDemoモデルとドライラン（クリックしない確認）を用意"
+  ],
+  "how_to_use": {
+    "steps": [
+      "macOS 14以降用にDMG、ワンライナー、Homebrew、ソースビルドのいずれかで導入",
+      "初回起動で権限（画面収録・アクセシビリティ等）を許可",
+      "使うモデルを選びAPIキーを登録（Keychain保存）",
+      "ドライランで操作予定位置を確認",
+      "話しかけて操作を依頼"
+    ],
+    "code": "brew install --cask walidboulanouar/freefall/freefall\n# ソースから\ngit clone https://github.com/walidboulanouar/freefall && cd freefall\nmake app\nopen app/build/Freefall.app"
+  },
+  "effects": [
+    "画面操作の反復作業を音声で省力化",
+    "モデルを自由に選べるためコストやプライバシーを調整可能",
+    "ドライランで安全性を確認してから実運用できる"
+  ],
+  "domains": [
+    {
+      "area": "事務・バックオフィス",
+      "example": "画面上の入力や検索作業を音声で依頼"
+    },
+    {
+      "area": "アクセシビリティ",
+      "example": "手が使いにくい人のPC操作補助"
+    },
+    {
+      "area": "カスタマーサポート",
+      "example": "複数画面をまたぐ確認作業の代行"
+    },
+    {
+      "area": "QA・検証",
+      "example": "画面操作の手順を試行して動作確認"
+    }
+  ],
+  "target_users": "macOSで画面操作を音声エージェントに任せたい個人・開発者。",
+  "cautions": [
+    "画面と音声がモデル提供元へ送信される。内容はREADMEの「What leaves your computer」を確認",
+    "Apple署名なしのDMG。ワンライナーは検証後に隔離属性を解除するため、導入前に中身を確認",
+    "Windows/Linux版はプレビューで未成熟",
+    "作成直後のリポジトリで、スター急増の割にフォークが極端に少ない"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成が2026-12-15で、1日で約6,000スターを獲得しフォークは2",
+      "署名なしのインストーラ（DMG）とcurl|shの導入手順がある"
+    ]
+  },
+  "analyzed_at": "2026-12-15"
+}

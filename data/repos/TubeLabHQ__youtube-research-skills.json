@@ -1,0 +1,57 @@
+{
+  "full_name": "TubeLabHQ/youtube-research-skills",
+  "title_ja": "YouTube調査用AIスキル集",
+  "category": "AIエージェント",
+  "summary_ja": "TubeLabのMCPを使い、ニッチ探索・競合調査・コメント分析・タイトルやサムネ案・収益化監査などをエージェントに実行させるスキル集。",
+  "features": [
+    "外れ値動画・ニッチの発見と検証",
+    "競合チャンネルと台本の分析",
+    "コメント・書き起こしの分析",
+    "タイトル案・サムネ案の生成",
+    "収益化リスク監査とスポンサー探し"
+  ],
+  "how_to_use": {
+    "steps": [
+      "`npx skills add` でスキルを追加（またはClaude Codeプラグインで導入）",
+      "TubeLabのMCPを接続しOAuth認証",
+      "エージェントに調査したい内容を依頼",
+      "出力された調査レポートを確認"
+    ],
+    "code": "npx skills add TubeLabHQ/youtube-research-skills"
+  },
+  "effects": [
+    "チャンネル企画のリサーチ時間を短縮",
+    "数値根拠つきでネタを選べる",
+    "競合の勝ち筋の把握"
+  ],
+  "domains": [
+    {
+      "area": "YouTube運用",
+      "example": "ニッチ選定とタイトル検討"
+    },
+    {
+      "area": "広告代理店",
+      "example": "クライアントのチャンネル監査"
+    },
+    {
+      "area": "ブランド",
+      "example": "提携クリエイターの探索"
+    },
+    {
+      "area": "制作会社",
+      "example": "台本の構造分析"
+    }
+  ],
+  "target_users": "YouTubeチャンネルの企画・運用を分析で支えたい運用者・制作者。",
+  "cautions": [
+    "TubeLabのアカウントとMCP接続が必要（有料枠がある可能性）",
+    "データはTubeLabのサービスに依存",
+    "出力の正確性は元データとモデルに左右される"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-15"
+}
