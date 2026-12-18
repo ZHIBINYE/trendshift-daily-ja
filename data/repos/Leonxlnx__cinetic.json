@@ -1,0 +1,57 @@
+{
+  "full_name": "Leonxlnx/cinetic",
+  "title_ja": "コード駆動のシネマティック映像制作スキル",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "コーディングエージェントに指示するだけで、ローンチ動画や機能デモなどのモーションデザイン映像を作る Cinetic Studio（スキル）。台本・アニメーション・音楽に合わせたカット・書き出し確認を支援し、映像と変更可能なコードの両方が得られる。",
+  "features": [
+    "エージェント向けのモーションデザインスキル",
+    "Codex・Claude Code のプラグインを提供",
+    "Remotion ベースの Cinetic 2 キット",
+    "サンプル（examples/jump、launch）",
+    "Python と FFmpeg のローカルツール"
+  ],
+  "how_to_use": {
+    "steps": [
+      "`npx skills add` でスキルを追加する（またはプラグインを導入）",
+      "エージェントに制作したい映像のブリーフを渡す",
+      "必要ならローカルツール用に Python パッケージと FFmpeg を用意する",
+      "サンプルを書き換えて試し、書き出しを確認する"
+    ],
+    "code": "npx skills add Leonxlnx/cinetic --skill cinetic-studio\npython -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless"
+  },
+  "effects": [
+    "プロモ映像の制作時間を短縮",
+    "映像とコードの両方が残り修正が容易",
+    "配色など1語の変更で再レンダリング可能"
+  ],
+  "domains": [
+    {
+      "area": "マーケティング",
+      "example": "プロダクトのローンチ動画"
+    },
+    {
+      "area": "SaaS",
+      "example": "機能アップデートの紹介映像"
+    },
+    {
+      "area": "教育",
+      "example": "解説動画の制作"
+    },
+    {
+      "area": "開発者向け",
+      "example": "デモ映像を素早く作成"
+    }
+  ],
+  "target_users": "コーディングエージェントでプロダクト紹介動画を作りたい開発者・マーケター。",
+  "cautions": [
+    "効果音・音楽は各録音ごとのライセンスと必要なクレジットの確認が必要",
+    "ローカルツールは Python 3.10+ と FFmpeg（libx264）が必要",
+    "ローンチ動画の素材は別ライセンス"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-17"
+}

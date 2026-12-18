@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-17",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "walidboulanouar/freefall",
+      "slug": "walidboulanouar__freefall",
+      "github_url": "https://github.com/walidboulanouar/freefall",
+      "trendshift_url": "https://trendshift.io/repositories/415914",
+      "language": "Python",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 25372,
+      "forks": 4229,
+      "stars_gained": 7544,
+      "forks_gained": 966,
+      "score": 47234,
+      "created_at": "2026-12-15T00:03:35Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "saadkamal/opensky",
+      "slug": "saadkamal__opensky",
+      "github_url": "https://github.com/saadkamal/opensky",
+      "trendshift_url": "https://trendshift.io/repositories/415832",
+      "language": "JavaScript",
+      "description": "An experimental open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text. I built Opensky with GPT-6.3 Astra in Codex.",
+      "stars": 4689,
+      "forks": 606,
+      "stars_gained": 1928,
+      "forks_gained": 204,
+      "score": 13720,
+      "created_at": "2026-12-14T22:23:08Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "Minglink/dsh-infinite-gen-n",
+      "slug": "Minglink__dsh-infinite-gen-n",
+      "github_url": "https://github.com/Minglink/dsh-infinite-gen-n",
+      "trendshift_url": "https://trendshift.io/repositories/359441",
+      "language": "JavaScript",
+      "description": "无限N代 v2.1.1 - DeepSeek Harness 破甲插件（正式支持 DSH 0.3.0-rc.2·N2主引擎·插话steer修复·框定分离·22槽位库·25专家编队·11主题知识库）| 340+测试集 · V4.1-Flash 1214实测，求star支持开源分享！",
+      "stars": 3483,
+      "forks": 694,
+      "stars_gained": 1350,
+      "forks_gained": 199,
+      "score": 11198,
+      "created_at": "2026-11-14T17:52:48Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "shanraisshan/claude-code-best-practice",
+      "slug": "shanraisshan__claude-code-best-practice",
+      "github_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "trendshift_url": "https://trendshift.io/repositories/20530",
+      "language": "HTML",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "stars": 72409,
+      "forks": 7370,
+      "stars_gained": 1226,
+      "forks_gained": 15,
+      "score": 9838,
+      "created_at": "2025-10-31T14:15:28Z",
+      "tags": [
+        "Learning resources",
+        "Curated list"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "zlab-princeton-internal/writing-guide",
+      "slug": "zlab-princeton-internal__writing-guide",
+      "github_url": "https://github.com/zlab-princeton-internal/writing-guide",
+      "trendshift_url": "https://trendshift.io/repositories/420086",
+      "language": "",
+      "description": "Paper writing guide for Zhuang Liu Lab @ Princeton University",
+      "stars": 1200,
+      "forks": 43,
+      "stars_gained": 1219,
+      "forks_gained": 42,
+      "score": 9836,
+      "created_at": "2026-04-05T22:17:08Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "openai/plugins",
+      "slug": "openai__plugins",
+      "github_url": "https://github.com/openai/plugins",
+      "trendshift_url": "https://trendshift.io/repositories/27064",
+      "language": "JavaScript",
+      "description": "OpenAI Plugins",
+      "stars": 11148,
+      "forks": 1557,
+      "stars_gained": 1148,
+      "forks_gained": 15,
+      "score": 9214,
+      "created_at": "2026-03-04T21:52:32Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "lymvista/DeskDive",
+      "slug": "lymvista__DeskDive",
+      "github_url": "https://github.com/lymvista/DeskDive",
+      "trendshift_url": "https://trendshift.io/repositories/416285",
+      "language": "Rust",
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "stars": 2179,
+      "forks": 214,
+      "stars_gained": 1119,
+      "forks_gained": 92,
+      "score": 9147,
+      "created_at": "2026-12-15T09:45:49Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "azakhary/humanoit",
+      "slug": "azakhary__humanoit",
+      "github_url": "https://github.com/azakhary/humanoit",
+      "trendshift_url": "https://trendshift.io/repositories/419847",
+      "language": "JavaScript",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "stars": 1566,
+      "forks": 187,
+      "stars_gained": 1017,
+      "forks_gained": 99,
+      "score": 8334,
+      "created_at": "2026-12-15T16:09:30Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "SirilLM/siri-llm",
+      "slug": "SirilLM__siri-llm",
+      "github_url": "https://github.com/SirilLM/siri-llm",
+      "trendshift_url": "https://trendshift.io/repositories/420134",
+      "language": "JavaScript",
+      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
+      "stars": 1464,
+      "forks": 157,
+      "stars_gained": 1336,
+      "forks_gained": 145,
+      "score": 8234,
+      "created_at": "2026-12-16T14:01:50Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "cbingb666/115master",
+      "slug": "cbingb666__115master",
+      "github_url": "https://github.com/cbingb666/115master",
+      "trendshift_url": "https://trendshift.io/repositories/194240",
+      "language": "TypeScript",
+      "description": "115网盘脚本  |  超越所见",
+      "stars": 1077,
+      "forks": 81,
+      "stars_gained": 1005,
+      "forks_gained": 0,
+      "score": 8040,
+      "created_at": "2025-01-24T18:44:49Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 11,
+      "full_name": "open-saas-directory/awesome-native-macosx-apps",
+      "slug": "open-saas-directory__awesome-native-macosx-apps",
+      "github_url": "https://github.com/open-saas-directory/awesome-native-macosx-apps",
+      "trendshift_url": "https://trendshift.io/repositories/22256",
+      "language": "Shell",
+      "description": "Discover the best mac apps",
+      "stars": 2607,
+      "forks": 309,
+      "stars_gained": 891,
+      "forks_gained": 0,
+      "score": 7128,
+      "created_at": "2025-02-28T13:04:01Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 350759,
+      "forks": 31716,
+      "stars_gained": 1270,
+      "forks_gained": 29,
+      "score": 6387,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "janestreet/agent_skills",
+      "slug": "janestreet__agent_skills",
+      "github_url": "https://github.com/janestreet/agent_skills",
+      "trendshift_url": "https://trendshift.io/repositories/340099",
+      "language": "",
+      "description": "Agent skills",
+      "stars": 20226,
+      "forks": 1389,
+      "stars_gained": 739,
+      "forks_gained": 45,
+      "score": 6002,
+      "created_at": "2026-11-03T16:50:21Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "Leonxlnx/cinetic",
+      "slug": "Leonxlnx__cinetic",
+      "github_url": "https://github.com/Leonxlnx/cinetic",
+      "trendshift_url": "https://trendshift.io/repositories/282488",
+      "language": "TypeScript",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 2960,
+      "forks": 192,
+      "stars_gained": 742,
+      "forks_gained": 22,
+      "score": 5980,
+      "created_at": "2026-09-28T22:57:22Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "PopostAI/popost",
+      "slug": "PopostAI__popost",
+      "github_url": "https://github.com/PopostAI/popost",
+      "trendshift_url": "https://trendshift.io/repositories/366281",
+      "language": "HTML",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "stars": 3643,
+      "forks": 321,
+      "stars_gained": 883,
+      "forks_gained": 50,
+      "score": 5784,
+      "created_at": "2026-11-19T07:20:33Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "nexu-io/opentv",
+      "slug": "nexu-io__opentv",
+      "github_url": "https://github.com/nexu-io/opentv",
+      "trendshift_url": "https://trendshift.io/repositories/418432",
+      "language": "TypeScript",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — full-stack AI director studio to ship 1M-view & $100K short dramas at 1/10 cost. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Make one short drama, localize & monetize globally on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "stars": 1010,
+      "forks": 171,
+      "stars_gained": 677,
+      "forks_gained": 96,
+      "score": 5644,
+      "created_at": "2026-12-14T16:35:31Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 19074,
+      "forks": 3414,
+      "stars_gained": 1264,
+      "forks_gained": 28,
+      "score": 5370,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "zlab-princeton-internal/figure-guide",
+      "slug": "zlab-princeton-internal__figure-guide",
+      "github_url": "https://github.com/zlab-princeton-internal/figure-guide",
+      "trendshift_url": "https://trendshift.io/repositories/420087",
+      "language": "",
+      "description": "",
+      "stars": 633,
+      "forks": 28,
+      "stars_gained": 643,
+      "forks_gained": 28,
+      "score": 5200,
+      "created_at": "2026-03-28T18:47:59Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "slug": "ACE-Music__ACE-Music-V1-Flash",
+      "github_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshift_url": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 3743,
+      "forks": 263,
+      "stars_gained": 815,
+      "forks_gained": 20,
+      "score": 5068,
+      "created_at": "2026-12-11T04:21:45Z",
+      "tags": [
+        "Audio production"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "slug": "ccch1mneyyy__dsh-Go",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshift_url": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 61472,
+      "forks": 2458,
+      "stars_gained": 2227,
+      "forks_gained": 43,
+      "score": 4888,
+      "created_at": "2026-10-25T08:09:52Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "stablyai/orca",
+      "slug": "stablyai__orca",
+      "github_url": "https://github.com/stablyai/orca",
+      "trendshift_url": "https://trendshift.io/repositories/26256",
+      "language": "TypeScript",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "stars": 191719,
+      "forks": 13413,
+      "stars_gained": 3060,
+      "forks_gained": 47,
+      "score": 4393,
+      "created_at": "2026-03-17T03:28:57Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "Check-Risk-WAF/Check-Risk-WAF",
+      "slug": "Check-Risk-WAF__Check-Risk-WAF",
+      "github_url": "https://github.com/Check-Risk-WAF/Check-Risk-WAF",
+      "trendshift_url": "https://trendshift.io/repositories/308295",
+      "language": "",
+      "description": "Check Risk WAF is an all-in-one Web Application Firewall with Anti-Bot and Anti-DDoS protection at L3, L4, and L7. Available on-premises or as SaaS, it protects web apps against OWASP Top 10 attacks, CWE vulnerabilities, botnets, and DoS/DDoS. Free and unlimited for everyone, forever for personal, non-commercial use.",
+      "stars": 1412,
+      "forks": 12,
+      "stars_gained": 497,
+      "forks_gained": 0,
+      "score": 3976,
+      "created_at": "2026-06-06T08:04:43Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 23,
+      "full_name": "LewisOrton/tailremote",
+      "slug": "LewisOrton__tailremote",
+      "github_url": "https://github.com/LewisOrton/tailremote",
+      "trendshift_url": "https://trendshift.io/repositories/400914",
+      "language": "C",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "stars": 10013,
+      "forks": 813,
+      "stars_gained": 1142,
+      "forks_gained": 69,
+      "score": 3907,
+      "created_at": "2026-12-02T11:33:28Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "commaai/openpilot",
+      "slug": "commaai__openpilot",
+      "github_url": "https://github.com/commaai/openpilot",
+      "trendshift_url": "https://trendshift.io/repositories/1702",
+      "language": "Python",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 65254,
+      "forks": 9930,
+      "stars_gained": 458,
+      "forks_gained": 2,
+      "score": 3668,
+      "created_at": "2016-11-24T01:33:30Z",
+      "tags": [
+        "Robotics"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "google-gemini/gemini-skills",
+      "slug": "google-gemini__gemini-skills",
+      "github_url": "https://github.com/google-gemini/gemini-skills",
+      "trendshift_url": "https://trendshift.io/repositories/21981",
+      "language": "Python",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 5900,
+      "forks": 656,
+      "stars_gained": 431,
+      "forks_gained": 5,
+      "score": 3458,
+      "created_at": "2026-02-06T04:17:28Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    }
+  ]
+}

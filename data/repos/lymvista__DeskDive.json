@@ -1,0 +1,63 @@
+{
+  "full_name": "lymvista/DeskDive",
+  "title_ja": "Rust製の軽量デスクトップ操作エージェント",
+  "category": "AIエージェント",
+  "summary_ja": "音声やテキストの指示でデスクトップ画面を見て操作する、Rust 製の約17MB単一バイナリのエージェント。DeepSeek・Gemini・Ollama など任意のモデルを使え、MCP（stdio）で Claude Code などから呼び出せる。",
+  "features": [
+    "Linux・macOS・Windows に対応",
+    "任意のモデル（DeepSeek、Gemini Live、Ollama、OpenAI互換API）",
+    "MCP stdio サーバーとしてコーディングエージェントに接続",
+    "破壊的操作の確認ゲートと緊急停止（Escape2回）",
+    "ローカルのOllama＋Whisperでオフライン動作"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README に従い DeskDive をインストールする",
+      "`deskdive doctor --json` で環境を確認する",
+      "使うモデルやプロバイダを設定する",
+      "音声またはテキストで操作を依頼する",
+      "MCP 連携は `deskdive mcp --print-config` の設定を追加する"
+    ],
+    "code": "curl -fsSL https://raw.githubusercontent.com/lymvista/DeskDive/main/scripts/install.sh | sh\ncargo install --locked --git https://github.com/lymvista/DeskDive"
+  },
+  "effects": [
+    "画面確認やフォーム入力などの定型操作を自動化",
+    "コーディングエージェントが実ブラウザを見て修正を検証できる",
+    "ローカル実行で応答が速い",
+    "モデルを選べるのでコストを調整できる"
+  ],
+  "domains": [
+    {
+      "area": "Web開発",
+      "example": "MCP 経由でライブのブラウザを操作しレイアウト不具合を再現・検証"
+    },
+    {
+      "area": "事務作業",
+      "example": "複数アプリにまたがるフォーム入力の自動化"
+    },
+    {
+      "area": "QA・テスト",
+      "example": "デスクトップアプリのUI操作確認"
+    },
+    {
+      "area": "アクセシビリティ",
+      "example": "音声指示でのPC操作"
+    }
+  ],
+  "target_users": "画面操作エージェントを自前のモデルで動かしたい開発者。",
+  "cautions": [
+    "画面キャプチャを使うため、モデルの提供元に送られる内容を README の安全性の節で確認する",
+    "curl | sh などでダウンロードしたものを実行する前に内容と SHA256SUMS を確認する",
+    "作成から日が浅く、急激にスターが増えているため信頼性は自分で見極める"
+  ],
+  "license": "MIT OR Apache-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約2日で星が急増（2,179、1日で+1,119）",
+      "「OpenAI Skydive の代替」という同種の訴求文言を持つリポジトリが同時に上位に入っている",
+      "インストーラやバイナリをダウンロードして実行する形式（ただしRustのソースコードあり）"
+    ]
+  },
+  "analyzed_at": "2026-12-17"
+}

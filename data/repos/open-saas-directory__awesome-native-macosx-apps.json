@@ -1,0 +1,54 @@
+{
+  "full_name": "open-saas-directory/awesome-native-macosx-apps",
+  "title_ja": "ネイティブMacアプリの厳選リスト",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "Swift・SwiftUI・AppKit で作られた高品質なネイティブ macOS アプリを、カテゴリ別にまとめたキュレーションリスト。MacNative.io が運営する。",
+  "features": [
+    "AI・オーディオ・ブラウザ・クリップボード・開発ツールなどカテゴリ別",
+    "軽量・高速なネイティブアプリに限定",
+    "ディレクトリサイト MacNative.io と連携",
+    "アプリの掲載申請を受け付け"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README の目次からカテゴリを選ぶ",
+      "気になるアプリの説明とリンクを確認する",
+      "各アプリの公式サイトで導入する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "良いMacアプリを探す時間を短縮",
+    "軽くて動作の速いアプリを選べる",
+    "カテゴリ横断で比較できる"
+  ],
+  "domains": [
+    {
+      "area": "個人利用",
+      "example": "Macの作業環境を整える"
+    },
+    {
+      "area": "開発者",
+      "example": "開発支援ツールの発見"
+    },
+    {
+      "area": "情報収集",
+      "example": "新着ネイティブアプリの把握"
+    },
+    {
+      "area": "アプリ開発",
+      "example": "自作アプリの掲載・競合調査"
+    }
+  ],
+  "target_users": "Mac 用の軽量なネイティブアプリを探している人。",
+  "cautions": [
+    "掲載アプリの安全性や有料・無料の条件は個別に確認する",
+    "リストであり、個々のアプリの品質を保証するものではない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-17"
+}

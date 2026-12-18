@@ -1,0 +1,56 @@
+{
+  "full_name": "google-gemini/gemini-skills",
+  "title_ja": "Gemini API用のエージェントスキル集",
+  "category": "AI開発ツール",
+  "summary_ja": "Gemini API・SDK・モデル連携のためのスキルのライブラリ。学習時点以降に変わったAPIの最新の使い方をエージェントに教え、正しいコード生成を助ける。",
+  "features": [
+    "gemini-api-dev（Python/TypeScript SDK の開発）",
+    "gemini-api-cli（シェルからのAPI呼び出し）",
+    "gemini-embeddings-rag（埋め込みと RAG）",
+    "評価で正しいAPIコード生成率の向上を確認と記載",
+    "Vertex AI 用スキルは別リポジトリへ移動"
+  ],
+  "how_to_use": {
+    "steps": [
+      "使うスキルをエージェントのスキル用ディレクトリに追加する",
+      "エージェントに Gemini API を使うアプリの開発を依頼する",
+      "必要なスキルを使い分ける"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "エージェントが最新のGemini APIを正しく使える",
+    "旧式のコード生成を減らせる",
+    "RAGなど用途別の手引きが得られる"
+  ],
+  "domains": [
+    {
+      "area": "アプリ開発",
+      "example": "Gemini を使うアプリの実装"
+    },
+    {
+      "area": "データ活用",
+      "example": "埋め込みとRAGの構築"
+    },
+    {
+      "area": "音声・画像",
+      "example": "TTS・画像生成の利用"
+    },
+    {
+      "area": "自動化",
+      "example": "CLI でのスクリプト処理"
+    }
+  ],
+  "target_users": "Gemini API でアプリを作る開発者。",
+  "cautions": [
+    "モデル名や機能は更新が速く、公式ドキュメントで最新情報を確認する",
+    "ライセンスは README に記載が無くリポジトリで確認する",
+    "Gemini API キーと利用料が必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-17"
+}

@@ -1,0 +1,60 @@
+{
+  "full_name": "SirilLM/siri-llm",
+  "title_ja": "SiriをあなたのLLMに差し替える",
+  "category": "開発ツール",
+  "summary_ja": "iPhone/Mac の Siri の汎用の質問応答や画像生成を、自分で用意した大規模言語モデルに置き換えるプロキシ系スクリプト。Surge・Loon・Quantumult X・Stash・Shadowrocket に対応し、サーバー不要。README は中国語。",
+  "features": [
+    "Grok・Claude・GPT・Gemini・DeepSeek などに対応",
+    "OpenAI互換や Claude 形式の中継サービスも指定可能",
+    "Web検索付き回答（出典カード）",
+    "写真や生成画像の編集（Gemini・ChatGPT・Grok）",
+    "機能ごとにオン／オフ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "対応アプリ（Surge 等）で MITM を有効にし、証明書を信頼する",
+      "使うアプリ向けのモジュール／プラグイン／覆写の URL を追加する",
+      "iOS 設定の千問 → 反馈与申诉 を開いて設定画面を表示する",
+      "モデル・APIキー・プロンプトを設定する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "Siri の回答を好みのLLMで強化",
+    "モデルや中継を自由に切り替え",
+    "画像生成・画像編集もSiri経由で利用"
+  ],
+  "domains": [
+    {
+      "area": "個人利用",
+      "example": "Siri からの質問を高性能モデルに回答させる"
+    },
+    {
+      "area": "画像",
+      "example": "Siri 上での画像生成・編集"
+    },
+    {
+      "area": "情報収集",
+      "example": "出典付きのWeb検索回答"
+    },
+    {
+      "area": "開発・検証",
+      "example": "LLM連携のプロキシ設定の学習"
+    }
+  ],
+  "target_users": "iOS のプロキシアプリを使いこなし、Siri をカスタマイズしたい上級者。",
+  "cautions": [
+    "MITM と証明書の信頼設定が必要で、通信が傍受可能になるため設定とスクリプトの出所に十分注意する",
+    "外部LLMのAPIキーと利用料が必要",
+    "通信の書き換えは各サービスの規約に反する場合がある"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約2日で星が急増（1,464、+1,336）",
+      "利用にあたり MITM を有効にし証明書を信頼させる設定が必要"
+    ]
+  },
+  "analyzed_at": "2026-12-17"
+}

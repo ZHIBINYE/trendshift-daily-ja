@@ -1,0 +1,55 @@
+{
+  "full_name": "openai/plugins",
+  "title_ja": "Codexプラグインの公式サンプル集",
+  "category": "AI開発ツール",
+  "summary_ja": "OpenAI が公開する Codex 向けプラグインのサンプル集。各プラグインは plugins/<name>/ に置かれ、manifest（.codex-plugin/plugin.json）とスキルや MCP 設定などで構成される。",
+  "features": [
+    "plugins/ 配下に複数のプラグイン例",
+    "必須の plugin.json に加え skills・MCP・hooks などを任意で同梱",
+    "Figma・Notion・Expo・Netlify など外部サービス連携例",
+    "マーケットプレイス定義（通常用とAPIキー用）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリの plugins/ から目的のプラグイン例を探す",
+      "plugin.json と同梱の skills 等の構成を読む",
+      "マーケットプレイス定義（.agents/plugins/marketplace.json）を確認する",
+      "自作プラグインの雛形として参考にする"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "プラグイン開発の構成をすばやく把握",
+    "外部サービス連携の実例を参照できる",
+    "自作プラグインの立ち上げ時間を短縮"
+  ],
+  "domains": [
+    {
+      "area": "デザイン",
+      "example": "Figma 連携プラグインの構成を参考にする"
+    },
+    {
+      "area": "ナレッジ管理",
+      "example": "Notion 連携の計画・議事録活用例"
+    },
+    {
+      "area": "モバイル開発",
+      "example": "Expo/SwiftUI 向けプラグインの構成"
+    },
+    {
+      "area": "Web開発",
+      "example": "デプロイやDB操作を扱う例を参照"
+    }
+  ],
+  "target_users": "Codex 用のプラグインを作る・使う開発者。",
+  "cautions": [
+    "README だけでは詳細な導入手順は分からず、各プラグインの内容を個別に確認する必要がある",
+    "ライセンスは README に記載が無いためリポジトリで確認する"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-17"
+}
