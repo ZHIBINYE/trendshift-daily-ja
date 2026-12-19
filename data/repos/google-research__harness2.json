@@ -1,0 +1,56 @@
+{
+  "full_name": "google-research/harness2",
+  "title_ja": "エージェントのハーネスを再帰的に改善",
+  "category": "研究・学術",
+  "summary_ja": "エージェントを動かすプロンプトやツール、記憶などの「ハーネス」を、モデルの重みを変えずに最適化する研究フレームワーク（Harness²）。論文の実装として公開されている。",
+  "features": [
+    "Propose–Probe–Composeによる課題内の改善",
+    "経験から学ぶ改善用ハーネスの更新",
+    "並列・逐次の再帰モード",
+    "OpenCodeとCodexのエグゼキュータ",
+    "JobBench・LAB・WorkBench系ベンチマーク対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux・Python 3.12・uvを用意",
+      "仮想環境を作成してインストール",
+      "harness2-demoでローカルデモ（認証不要）",
+      "モデル利用のベンチは依存とモデル設定を追加"
+    ],
+    "code": "uv venv --python 3.12 .venv\nsource .venv/bin/activate\nuv pip install -e '.[render]'\nharness2-demo --output runs/demo --k 2"
+  },
+  "effects": [
+    "ベンチマークで基準ハーネスより成績が向上（報告値）",
+    "正解なしで実行の比較から改善",
+    "学習結果を次の課題へ引き継げる"
+  ],
+  "domains": [
+    {
+      "area": "エージェント研究",
+      "example": "ハーネス設計の比較実験"
+    },
+    {
+      "area": "LLM評価",
+      "example": "業務ベンチマークでの検証"
+    },
+    {
+      "area": "AI製品開発",
+      "example": "プロンプトやツール構成の自動調整"
+    },
+    {
+      "area": "業務自動化",
+      "example": "職務タスクのエージェント改善"
+    }
+  ],
+  "target_users": "LLMエージェントの設計・評価を研究する研究者とエンジニア。",
+  "cautions": [
+    "Linux前提で、ベンチ実行にはNode.js、Google Cloud CLI、Docker等が必要",
+    "モデル利用のAPI費用がかかる可能性がある"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}

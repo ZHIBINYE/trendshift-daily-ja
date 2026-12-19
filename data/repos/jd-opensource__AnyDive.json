@@ -1,0 +1,57 @@
+{
+  "full_name": "jd-opensource/AnyDive",
+  "title_ja": "音声でPCとロボットを操るエージェント",
+  "category": "AIエージェント",
+  "summary_ja": "OS・デバイスを問わず、PC操作（CUA）とロボット操作（RUA）を音声でリアルタイムに指示できる統一フレームワーク。途中で割り込み・訂正・再開が可能。",
+  "features": [
+    "リアルタイム音声制御",
+    "入力の割り込みと送信文字の追跡",
+    "読み取り専用の質問をして元の作業を再開",
+    "ロボットのシミュレーションデモ",
+    "macOS/Windowsのプレビュー版とAndroid遠隔操作"
+  ],
+  "how_to_use": {
+    "steps": [
+      "macOSまたはWindowsのプレビュー版をReleasesから入手",
+      "ロボットデモはリポジトリの手順で環境を構築",
+      "モデル設定を確認",
+      "コンソールで目標を送り音声で指示"
+    ],
+    "code": ".venv/bin/python -m benchmarks live \\\n  --benchmark libero --split smoke --episode-index 0 \\\n  --model-config benchmarks/registry/gpt-6.1-terra.yaml \\\n  --reasoning-effort low --port 8772"
+  },
+  "effects": [
+    "手を止めずに音声でPCを操作",
+    "ミスを途中で止めて修正できる",
+    "ロボット制御と同じ枠組みで実験"
+  ],
+  "domains": [
+    {
+      "area": "業務自動化",
+      "example": "音声でのPC作業の代行"
+    },
+    {
+      "area": "ロボット研究",
+      "example": "シミュレーションでの指示実験"
+    },
+    {
+      "area": "アクセシビリティ",
+      "example": "手が使えない場合の操作"
+    },
+    {
+      "area": "AI評価",
+      "example": "ベンチマークでの比較"
+    }
+  ],
+  "target_users": "音声エージェントやロボット制御を試す開発者・研究者。",
+  "cautions": [
+    "インストーラはプレビュー版で、公式のReleasesのみから入手しmacOS版は検証手順を確認",
+    "ロボットデモはNVIDIA GPUとIsaac Sim 5.1などが必要でライセンスへの同意が要る",
+    "音声や画面をAIモデルに送るため機密に注意"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}

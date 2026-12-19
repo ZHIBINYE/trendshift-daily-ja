@@ -1,0 +1,57 @@
+{
+  "full_name": "0x4m4/hexstrike-ai",
+  "title_ja": "AIが150超のセキュリティツールを操作",
+  "category": "セキュリティ",
+  "summary_ja": "Claude等のAIエージェントが150以上のサイバーセキュリティツールを自律実行できるMCPサーバー。ペンテスト、脆弱性探索、バグバウンティ自動化を想定する。",
+  "features": [
+    "150以上のセキュリティツールを統合",
+    "12以上の自律AIエージェント",
+    "MCP対応の各種AIクライアントと連携",
+    "脆弱性情報を使った意思決定",
+    "API経由の操作"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリをclone",
+      "Python仮想環境を作成",
+      "requirements.txtを導入",
+      "使うAIクライアントにMCPサーバーを設定"
+    ],
+    "code": "git clone https://github.com/0x4m4/hexstrike-ai.git\ncd hexstrike-ai\npython3 -m venv hexstrike-env\nsource hexstrike-env/bin/activate\npip3 install -r requirements.txt"
+  },
+  "effects": [
+    "偵察から検証までの作業をAIで自動化",
+    "複数ツールの組み合わせ実行を省力化",
+    "調査の初動を高速化"
+  ],
+  "domains": [
+    {
+      "area": "ペンテスト",
+      "example": "許可された環境での診断"
+    },
+    {
+      "area": "バグバウンティ",
+      "example": "対象範囲内の調査"
+    },
+    {
+      "area": "セキュリティ研究",
+      "example": "攻撃手法の検証"
+    },
+    {
+      "area": "レッドチーム演習",
+      "example": "合意された演習の自動化"
+    }
+  ],
+  "target_users": "許可された範囲で診断を行う、経験あるセキュリティ専門家。",
+  "cautions": [
+    "攻撃的ツールを自律実行するため、許可された対象のみに使うこと（無許可の利用は違法）",
+    "AIの暴走や範囲外への実行を防ぐ隔離環境を用意する",
+    "悪用の懸念があるため運用に責任が伴う"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}

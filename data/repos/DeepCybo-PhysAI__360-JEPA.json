@@ -1,0 +1,58 @@
+{
+  "full_name": "DeepCybo-PhysAI/360-JEPA",
+  "title_ja": "全天球画像の表現学習手法",
+  "category": "研究・学術",
+  "summary_ja": "全天球（360°）画像向けに、潜在空間での予測だけで表現を学習するJEPA系の研究実装とベンチマーク360RepBenchを公開するリポジトリ。",
+  "features": [
+    "パノラマ表現学習の実装",
+    "360RepBenchによる評価",
+    "幾何検証のユニットテスト",
+    "V-JEPAエンコーダとの連携",
+    "公開重みとデータセット（Hugging Face）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux、Python 3.10、PyTorch 2.7.1、CUDA 12.8を用意",
+      "仮想環境を作成",
+      "requirements.txtを導入",
+      "幾何チェックのテストを実行",
+      "学習ではV-JEPAをexternal/vjepa2へ取得"
+    ],
+    "code": "python -m venv .venv\nsource .venv/bin/activate\npython -m pip install -r requirements.txt\npython -m unittest test_geometry test_release"
+  },
+  "effects": [
+    "全天球画像の特徴抽出を評価できる",
+    "深度推定などの下流課題を検証",
+    "既存手法との比較基盤を得る"
+  ],
+  "domains": [
+    {
+      "area": "ロボティクス",
+      "example": "全周カメラの環境認識"
+    },
+    {
+      "area": "VR/不動産",
+      "example": "パノラマ空間の理解"
+    },
+    {
+      "area": "自動運転",
+      "example": "周囲全体の深度推定"
+    },
+    {
+      "area": "コンピュータビジョン研究",
+      "example": "表現学習の評価"
+    }
+  ],
+  "target_users": "パノラマ画像や自己教師あり学習を研究するML研究者。",
+  "cautions": [
+    "重みとデータセットは別ライセンス",
+    "学習・評価にはCUDA対応GPUが必要",
+    "V-JEPA等の依存物はそれぞれの規約に従う"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}

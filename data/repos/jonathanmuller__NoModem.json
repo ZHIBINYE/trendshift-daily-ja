@@ -1,0 +1,58 @@
+{
+  "full_name": "jonathanmuller/NoModem",
+  "title_ja": "ESP32-S3だけでLTE接続する実験",
+  "category": "その他",
+  "summary_ja": "$5のESP32-S3のWi-Fi無線をソフトウェア無線として使い、モデムチップもSIMカードも無しでLTE接続するプロジェクト。受信専用のセルスキャナも含む。",
+  "features": [
+    "Wi-Fi無線をSDRとして利用しI/Qサンプルを送受信",
+    "srsRANの一部を使ったLTE信号処理とプロトコル",
+    "SoftSIM（SIMプロファイルのファイル）で認証",
+    "ESP-IDFのネットワークIFとしてUDP/TCPソケット利用",
+    "受信のみのセルスキャナ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "ESP32-S3ボードとUSBケーブルを用意",
+      "ブラウザのフラッシュページまたはビルドでセルスキャナを書き込む",
+      "selftestでボードを確認",
+      "scanで基地局を探索",
+      "接続は免許帯で送信するため試験環境のみ"
+    ],
+    "code": "cd apps/cell_scan\nidf.py set-target esp32s3\nidf.py build flash monitor"
+  },
+  "effects": [
+    "専用モデム無しで安価にLTE通信を試せる",
+    "周辺のLTEセルを調べられる",
+    "SDRやLTEの学習教材になる"
+  ],
+  "domains": [
+    {
+      "area": "IoT研究",
+      "example": "超低コストなLTE端末の検証"
+    },
+    {
+      "area": "無線教育",
+      "example": "LTEの仕組みの学習"
+    },
+    {
+      "area": "電波環境調査",
+      "example": "受信専用スキャナで周辺セルの確認"
+    },
+    {
+      "area": "組込み開発",
+      "example": "ESP-IDFでの通信実験"
+    }
+  ],
+  "target_users": "組込み・無線通信に詳しく、試験環境で実験できる開発者。",
+  "cautions": [
+    "接続（送信）は免許が必要な周波数帯で行うため、試験用の閉じた環境でのみ使うこと",
+    "受信の可否は国ごとの規制を確認する",
+    "実験段階で、20MHz幅は experimental"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}

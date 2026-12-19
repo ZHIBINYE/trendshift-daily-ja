@@ -1,0 +1,56 @@
+{
+  "full_name": "DeadInternetStudios/unslop-godot",
+  "title_ja": "Godot 4の不具合をAIが検証して直す",
+  "category": "開発ツール",
+  "summary_ja": "Godot 4のGDScriptやシーン接続の問題を検出し、Codex・Claude Code・Cursorがゲームのコピー上で修正を試せるようにするツール。",
+  "features": [
+    "74個のルールで壊れたスクリプトやシーン接続を検出",
+    "ゲームを起動せずにオフラインで走査",
+    "修正のドライラン",
+    "Codex・Claude Code・Cursor用スキル",
+    "MCPサーバー登録に対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 20+とGitを用意",
+      "project.godotのあるフォルダでツールをclone",
+      "initでスキルをゲームに導入",
+      "エージェントに検出と修正を依頼"
+    ],
+    "code": "git clone --depth 1 https://github.com/DeadInternetStudios/unslop-godot.git ../unslop-godot\nnode ../unslop-godot/skills/unslop-godot/scripts/unslop.mjs init --copy --codex --workspace ."
+  },
+  "effects": [
+    "エラーログを貼る手間を省ける",
+    "エクスポート後にだけ起きる不具合を事前に発見",
+    "修正をコピー上で試せるため安全"
+  ],
+  "domains": [
+    {
+      "area": "インディーゲーム開発",
+      "example": "セーブ先のバグ検出"
+    },
+    {
+      "area": "ゲームUI",
+      "example": "ポーズメニューの処理モード修正"
+    },
+    {
+      "area": "バージョン移行",
+      "example": "Godot 4.8への更新確認"
+    },
+    {
+      "area": "AI支援開発",
+      "example": "エージェントにPlayテストを任せる"
+    }
+  ],
+  "target_users": "Godot 4でAIエージェントを使って開発する個人・小規模チーム。",
+  "cautions": [
+    "Godotは信頼できるプロジェクトでのみ実行し、見知らぬゲームはSECURITY.mdを先に読む",
+    "自動修正は差分を確認してから採用する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}

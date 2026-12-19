@@ -1,0 +1,56 @@
+{
+  "full_name": "anomalyco/rune",
+  "title_ja": "GPU描画のRustネイティブUI",
+  "category": "開発ツール",
+  "summary_ja": "macOS・Windows・Linux・iOS・Android・Webに対応する、独自レンダラとレイアウトを持つRust製のGPU描画UIフレームワーク。ヘッドレス実行でエージェントが画面を検証できる。",
+  "features": [
+    "独自のレンダラ・テキスト・レイアウト・バネ",
+    "全アプリをヘッドレスで実行しPNG出力や要素ツリー出力",
+    "スクリプト入力での操作",
+    "コンポーネント集（rune-kit）とGPUエフェクト",
+    "複数OSとWebに対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Cargo.tomlにgit依存でruneを追加（devのrevを固定）",
+      "examples/helloから開始",
+      "view関数でUI要素を組み立てる",
+      "ヘッドレスでPNG描画して確認"
+    ],
+    "code": "[dependencies]\nrune = { git = \"https://github.com/anomalyco/rune\", rev = \"<dev rev>\" }"
+  },
+  "effects": [
+    "ネイティブ性能のUIを複数環境で共通実装",
+    "AIエージェントが自分で画面を検証できる",
+    "独自描画で統一した見た目と動き"
+  ],
+  "domains": [
+    {
+      "area": "デスクトップアプリ",
+      "example": "エージェント用の操作画面"
+    },
+    {
+      "area": "ツール開発",
+      "example": "差分表示などの専用UI"
+    },
+    {
+      "area": "クロスプラットフォーム",
+      "example": "モバイルとWebを同じコードで"
+    },
+    {
+      "area": "グラフィックス",
+      "example": "液体金属などのエフェクト"
+    }
+  ],
+  "target_users": "Rustでネイティブ/クロスプラットフォームUIを作りたい開発者。",
+  "cautions": [
+    "プレリリースで、devのリビジョンを固定して使う前提",
+    "Windows GNUツールチェーンはMinGW-w64のbinutilsが追加で必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}

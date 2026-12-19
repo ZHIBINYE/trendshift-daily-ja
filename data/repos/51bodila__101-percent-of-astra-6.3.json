@@ -1,0 +1,61 @@
+{
+  "full_name": "51bodila/101-percent-of-astra-6.3",
+  "title_ja": "Codex向けスキルとAGENTS.md一式",
+  "category": "AI開発ツール",
+  "summary_ja": "OpenAI Codex向けに、16個のAgent Skills、AGENTS.mdのルール、Codexプロファイルを一括導入するリポジトリ。「GPT-6.3 Astraの性能を引き出す」と謳う。",
+  "features": [
+    "16個のAgent Skills（UI、リファクタ、レビュー等）",
+    "AGENTS.mdに追記する10個の短いルール",
+    "codex -p astraで使うプロファイル",
+    "ルールごとの出典（SOURCES.md）",
+    "冪等なインストーラとアンインストーラ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリをgit clone",
+      "install.shまたはinstall.ps1の内容を事前に読む",
+      "インストーラを実行",
+      "変更内容を確認"
+    ],
+    "code": "git clone https://github.com/51bodila/101-percent-of-astra-6.3\ncd 101-percent-of-astra-6.3\nbash install.sh"
+  },
+  "effects": [
+    "Codexの指示の整備を一括で済ませられる",
+    "大きな作業時に適切なスキルへ誘導",
+    "導入内容を元に戻しやすい"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "大規模リファクタをスキルで進める"
+    },
+    {
+      "area": "コードレビュー",
+      "example": "自前ルールでPRを確認"
+    },
+    {
+      "area": "UI開発",
+      "example": "UI・モーション確認スキルを使う"
+    },
+    {
+      "area": "セキュリティ確認",
+      "example": "脆弱性探しのスキルを使う"
+    }
+  ],
+  "target_users": "Codexを日常的に使い、設定をまとめて整えたい開発者。",
+  "cautions": [
+    "インストーラは~/.codexや~/.agents配下を書き換えるため、実行前にスクリプトを必ず読む",
+    "Windows手順は-ExecutionPolicy Bypassを使う（その実行のみ）",
+    "作成直後に急増したスターと誘導的な文言があり、内容は自分で確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成から1日ほどでスターが約900増えている",
+      "「unlock 101%」など誘導色の強い文言が説明にある",
+      "インストーラがホーム配下の設定を書き換え、PowerShellでは実行ポリシーのBypassを案内している"
+    ]
+  },
+  "analyzed_at": "2026-12-18"
+}

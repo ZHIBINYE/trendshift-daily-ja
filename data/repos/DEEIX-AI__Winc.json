@@ -1,0 +1,57 @@
+{
+  "full_name": "DEEIX-AI/Winc",
+  "title_ja": "Rust製の超高速デスクトップエディタ",
+  "category": "開発ツール",
+  "summary_ja": "Rustと独自UIツールキットCPUIで作られた軽量エディタ。約0.1秒で起動し、巨大ファイルでも軽く入力に即座に反応するとしている。",
+  "features": [
+    "コールドスタート95ms（macOS計測）",
+    "複数カーソル、分割ペイン、Vimモード",
+    "LSP対応とGit機能",
+    "Markdown・PDF・画像などのプレビュー",
+    "統合ターミナル"
+  ],
+  "how_to_use": {
+    "steps": [
+      "各OS向けインストーラ、Homebrew等で導入",
+      "またはソースを取得",
+      "cargo runでビルドして起動",
+      "パスを指定してファイルやフォルダを開く"
+    ],
+    "code": "cargo run --release\ncargo run --release -- <path>"
+  },
+  "effects": [
+    "巨大ファイルを快適に開ける",
+    "入力から表示までの遅延が小さい",
+    "開発に必要な機能を1つにまとめられる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "LSPとGitを使ったコーディング"
+    },
+    {
+      "area": "ログ解析",
+      "example": "数GBのログを開く"
+    },
+    {
+      "area": "ドキュメント作成",
+      "example": "Markdownのライブ編集"
+    },
+    {
+      "area": "データ確認",
+      "example": "大きなCSVやテキストの閲覧"
+    }
+  ],
+  "target_users": "軽さと速度を重視するエディタ利用者・Rust開発者。",
+  "cautions": [
+    "ライセンスはGPL-3.0以降（0.2.0より前はApache 2.0）",
+    "性能値はmacOSでの計測で環境により変わる",
+    "ポータブルZIPはPATHに入らない"
+  ],
+  "license": "GPL-3.0-or-later",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-18"
+}
