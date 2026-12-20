@@ -1,0 +1,60 @@
+{
+  "full_name": "Bndrwe/bob",
+  "title_ja": "AIエージェント向け3D生成・レンダリングエンジン",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "AIエージェントが短いスクリプトで3Dモデルを作り、ライティング・レンダリングまで行うための単一バイナリ（約1MB、依存なし）のエンジン。生成した各パーツの検証結果（閉じたソリッドか、穴・体積・寸法など）を返すので、エージェントが自分で誤りを直せる。",
+  "features": [
+    "CPUパストレーサによるフォトリアル描画（HDRI・空・金属・ガラス・SSSなど）",
+    "言語仕様が約1,300トークンに収まり、エージェントが短時間で習得できる",
+    "パーツごとの検証出力と、行・列つきのエラーメッセージ",
+    "GLB・STL・画像・GIFなどを出力し、Blender用アドオンも提供",
+    "MCPサーバーとしても利用可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "コーディングエージェントにインストールを依頼するか、READMEの1行インストーラ／Releasesのバイナリで導入する",
+      "`bob spec` で言語仕様をエージェントに読ませる",
+      "作りたいものを自然言語で依頼する",
+      "エージェントが生成したGLB・STL・画像・動画を受け取り、必要ならBlenderで編集する"
+    ],
+    "code": "curl -fsSL https://raw.githubusercontent.com/bndrwe/bob/main/tools/install.sh | sh\n\ncurl -LO https://github.com/bndrwe/bob/releases/latest/download/bob-linux-x86_64\ncurl -LO https://github.com/bndrwe/bob/releases/latest/download/SHA256SUMS\nsha256sum -c SHA256SUMS && chmod +x bob-linux-x86_64"
+  },
+  "effects": [
+    "3Dモデルやレンダリング画像の作成を、エージェント経由の自然言語で完結できる",
+    "READMEのベンチマークでは、Blenderより最大407倍高速とされる（自社測定）",
+    "検証出力により、エージェントが形状の欠陥を自動修正しやすい"
+  ],
+  "domains": [
+    {
+      "area": "製品設計・3Dプリント",
+      "example": "配管ブラケットなどの部品をSTLで出力して試作する"
+    },
+    {
+      "area": "EC・マーケティング",
+      "example": "商品の3Dレンダリング画像を素早く作る"
+    },
+    {
+      "area": "ゲーム・映像制作",
+      "example": "小物アセットやカメラ周回の短尺GIFを生成する"
+    },
+    {
+      "area": "建築・インテリア",
+      "example": "簡易シーンを作ってライティングを検討する"
+    }
+  ],
+  "target_users": "コーディングエージェントで3Dアセットや試作データを自動生成したい開発者・クリエイター。",
+  "cautions": [
+    "バイナリのダウンロードとインストーラのパイプ実行（curl | sh）を伴うため、導入前にスクリプトの内容とSHA256SUMSを確認すること",
+    "作成から約2日で急激にスターが増えた新しいリポジトリで成熟度は不明。READMEのベンチマーク値は自己測定",
+    "MacではDocker/QEMU経由、Windowsインストーラは未検証と記載されている"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約2日で約1,100スターを獲得し、フォークは0（急激なスター増加）",
+      "Releasesの実行バイナリや curl | sh のインストーラを実行させる形式（ただしソース、SHA256SUMS、ビルド手順はあり）"
+    ]
+  },
+  "analyzed_at": "2026-12-19"
+}

@@ -1,0 +1,57 @@
+{
+  "full_name": "google/GNM",
+  "title_ja": "高精度な3D人体パラメトリックモデル群",
+  "category": "研究・学術",
+  "summary_ja": "Googleによる、人体の3D形状を統計的に表すパラメトリックモデルと認識スタックのオープンなエコシステム。現在は頭部モデル「GNM Head」と、画像・動画から3D頭部メッシュを推定する「GNM Prediction」を公開している。",
+  "features": [
+    "GNM Head: 同一性・表情・頭部姿勢を分離して制御できる3D頭部モデル（眼球・歯・舌を含む）",
+    "NumPy・JAX・PyTorch・TensorFlowの複数バックエンド対応",
+    "GNM Prediction: RGB画像や単眼動画から3D頭部メッシュを推定・フィッティング",
+    "意味的なパラメータのサンプリング",
+    "Apache 2.0で商用利用も可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "クリーンな仮想環境を作る",
+      "必要に応じてLLVM（15以上）やffmpegを導入する",
+      "リポジトリをcloneして全パッケージをインストールする",
+      "gnm/shape と gnm/prediction のREADMEで各パッケージの使い方を確認する"
+    ],
+    "code": "git clone https://github.com/google/gnm.git\ncd gnm\npip install -e \".[all]\""
+  },
+  "effects": [
+    "顔・頭部の3Dモデリングを一から作らずに始められる",
+    "画像や動画から表情つきの3D頭部を再構成できる",
+    "主要なMLフレームワークで同じモデルを使え、研究コードに組み込みやすい"
+  ],
+  "domains": [
+    {
+      "area": "映像・VFX",
+      "example": "俳優の顔を動画から3D化して表情を再利用する"
+    },
+    {
+      "area": "ゲーム・アバター",
+      "example": "個人に似た3Dアバターの頭部を生成する"
+    },
+    {
+      "area": "コンピュータビジョン研究",
+      "example": "顔形状推定の基盤モデルとして評価・比較する"
+    },
+    {
+      "area": "AR/VR",
+      "example": "ユーザーの表情を3Dヘッドに反映する"
+    }
+  ],
+  "target_users": "3D人体・顔モデルを扱うCV/CG研究者やアバター・映像系の開発者。",
+  "cautions": [
+    "顔データを扱うため、個人情報・肖像権・同意の取り扱いに注意が必要",
+    "LLVMなどの追加依存があり、環境によっては導入手順が複雑",
+    "ロードマップに全身モデル等が示されており、現時点で公開されているのは頭部と推定スイートのみ"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-19"
+}

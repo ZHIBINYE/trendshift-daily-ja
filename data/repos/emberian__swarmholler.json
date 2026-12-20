@@ -1,0 +1,59 @@
+{
+  "full_name": "emberian/swarmholler",
+  "title_ja": "書籍・論文カタログのオフライン検索",
+  "category": "データ・スクレイピング",
+  "summary_ja": "Anna's ArchiveのデータベースダンプなどからローカルのSQLiteインデックスを作り、書籍・論文をオフライン検索するツール。ファイルを選ぶとBitTorrent上の該当部分だけ取得してカタログのハッシュで検証し、DOIがあればOpenAlex経由でオープンアクセスPDFも探せる。",
+  "features": [
+    "ブラウザ/ターミナルからのオフライン全文検索（SQLite FTS5）",
+    "BitTorrentのマニフェストを照合し、必要な部分だけ取得してハッシュ検証",
+    "DOIからOpenAlex経由でオープンアクセスPDFを取得",
+    "LibGen、Sci-Hub DOI、arXiv、IACR ePrint、SciMagなど他のインデックスも追加可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.11以上（SQLite FTS5対応）とcurlを用意し、リポジトリをcloneする",
+      "DOIを指定してオープンアクセス論文を取得する（インデックス不要）",
+      "オフライン検索したい場合はvenvを作り、fetch.pyでメタデータ取得、build.pyでインデックスを構築する",
+      "著者・タイトルで検索、または --open でブラウザUIを開く"
+    ],
+    "code": "git clone https://github.com/emberian/swarmholler.git\ncd swarmholler\n./swarmholler --doi 10.21105/joss.00024\n\npython3 -m venv .venv\n.venv/bin/python -m pip install duckdb==2.0.1\n.venv/bin/python fetch.py\n.venv/bin/python build.py\n./swarmholler --author 'Le Guin' --title darkness\n./swarmholler --open"
+  },
+  "effects": [
+    "ネット接続なしでも1,000万件超のカタログを高速に検索できる",
+    "必要なファイルだけを取得するため、巨大なアーカイブ全体のダウンロードを避けられる",
+    "ハッシュ照合で、取得ファイルがカタログと一致するか確認できる"
+  ],
+  "domains": [
+    {
+      "area": "学術研究",
+      "example": "DOIから論文のオープンアクセス版を探し、文献調査を効率化する"
+    },
+    {
+      "area": "図書館・書誌管理",
+      "example": "書誌カタログをローカルに持ち、オフラインで所蔵調査を行う"
+    },
+    {
+      "area": "データエンジニアリング",
+      "example": "Parquetダンプからの大規模インデックス構築の参考にする"
+    },
+    {
+      "area": "デジタル保存",
+      "example": "アーカイブ資料の所在（torrent）とハッシュを突き合わせて検証する"
+    }
+  ],
+  "target_users": "大規模な書誌カタログをローカルで検索・検証したい研究者やデータ技術者。",
+  "cautions": [
+    "Anna's Archive等のカタログ由来の著作権保護コンテンツを取得すると、著作権侵害・規約違反になり得る。正規に利用権のある資料やオープンアクセス資料に限ること",
+    "スターターカタログの構築に約11GB（メタデータ約4.5GBのダウンロード含む）の空き容量が必要。全シャードは約260GB",
+    "ホスト型検索（Scry）はキーを要し、検索語が外部に送信される"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約3日で約1,000スターを獲得している（急激なスター増加）",
+      "違法・規約違反になり得るシャドーライブラリ由来のコンテンツ取得に関わる（ただしソースコードはあり、フォーク37件でマルウェア的な誘導は確認されず）"
+    ]
+  },
+  "analyzed_at": "2026-12-19"
+}

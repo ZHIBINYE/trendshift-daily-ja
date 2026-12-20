@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-19",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "anthropics/rattle",
+      "slug": "anthropics__rattle",
+      "github_url": "https://github.com/anthropics/rattle",
+      "trendshift_url": "https://trendshift.io/repositories/422432",
+      "language": "Rust",
+      "description": "",
+      "stars": 20348,
+      "forks": 1071,
+      "stars_gained": 12855,
+      "forks_gained": 683,
+      "score": 90245,
+      "created_at": "2026-12-17T15:10:54Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "jonathanmuller/NoModem",
+      "slug": "jonathanmuller__NoModem",
+      "github_url": "https://github.com/jonathanmuller/NoModem",
+      "trendshift_url": "https://trendshift.io/repositories/420590",
+      "language": "C",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "stars": 5151,
+      "forks": 404,
+      "stars_gained": 3078,
+      "forks_gained": 210,
+      "score": 21688,
+      "created_at": "2026-12-17T08:51:46Z",
+      "tags": [
+        "Embedded"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "azakhary/humanoit",
+      "slug": "azakhary__humanoit",
+      "github_url": "https://github.com/azakhary/humanoit",
+      "trendshift_url": "https://trendshift.io/repositories/419847",
+      "language": "JavaScript",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "stars": 4072,
+      "forks": 521,
+      "stars_gained": 1949,
+      "forks_gained": 217,
+      "score": 16026,
+      "created_at": "2026-12-15T16:09:30Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "Leonxlnx/cinetic",
+      "slug": "Leonxlnx__cinetic",
+      "github_url": "https://github.com/Leonxlnx/cinetic",
+      "trendshift_url": "https://trendshift.io/repositories/282488",
+      "language": "TypeScript",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 5202,
+      "forks": 312,
+      "stars_gained": 1292,
+      "forks_gained": 32,
+      "score": 10400,
+      "created_at": "2026-09-28T22:57:22Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "PopostAI/popost",
+      "slug": "PopostAI__popost",
+      "github_url": "https://github.com/PopostAI/popost",
+      "trendshift_url": "https://trendshift.io/repositories/366281",
+      "language": "HTML",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "stars": 6064,
+      "forks": 446,
+      "stars_gained": 1367,
+      "forks_gained": 40,
+      "score": 8369,
+      "created_at": "2026-11-19T07:20:33Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "the-shop/mitnc",
+      "slug": "the-shop__mitnc",
+      "github_url": "https://github.com/the-shop/mitnc",
+      "trendshift_url": "https://trendshift.io/repositories/425754",
+      "language": "",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "stars": 1204,
+      "forks": 0,
+      "stars_gained": 1281,
+      "forks_gained": 0,
+      "score": 7686,
+      "created_at": "2026-12-19T13:24:49Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "walidboulanouar/freefall",
+      "slug": "walidboulanouar__freefall",
+      "github_url": "https://github.com/walidboulanouar/freefall",
+      "trendshift_url": "https://trendshift.io/repositories/415914",
+      "language": "Python",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "stars": 33610,
+      "forks": 5616,
+      "stars_gained": 3210,
+      "forks_gained": 300,
+      "score": 7469,
+      "created_at": "2026-12-15T00:03:35Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "emberian/swarmholler",
+      "slug": "emberian__swarmholler",
+      "github_url": "https://github.com/emberian/swarmholler",
+      "trendshift_url": "https://trendshift.io/repositories/424207",
+      "language": "Python",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "stars": 986,
+      "forks": 37,
+      "stars_gained": 902,
+      "forks_gained": 36,
+      "score": 7288,
+      "created_at": "2026-12-16T21:24:57Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "openhackai/OpenHack",
+      "slug": "openhackai__OpenHack",
+      "github_url": "https://github.com/openhackai/OpenHack",
+      "trendshift_url": "https://trendshift.io/repositories/45675",
+      "language": "TypeScript",
+      "description": "Open Source Agentic Security Scanner",
+      "stars": 2162,
+      "forks": 83,
+      "stars_gained": 877,
+      "forks_gained": 0,
+      "score": 7016,
+      "created_at": "2026-05-23T06:52:21Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "Bndrwe/bob",
+      "slug": "Bndrwe__bob",
+      "github_url": "https://github.com/Bndrwe/bob",
+      "trendshift_url": "https://trendshift.io/repositories/424735",
+      "language": "Python",
+      "description": "",
+      "stars": 1144,
+      "forks": 0,
+      "stars_gained": 1167,
+      "forks_gained": 0,
+      "score": 7002,
+      "created_at": "2026-12-18T20:56:48Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "NVIDIA/NOCA",
+      "slug": "NVIDIA__NOCA",
+      "github_url": "https://github.com/NVIDIA/NOCA",
+      "trendshift_url": "https://trendshift.io/repositories/424210",
+      "language": "Python",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 837,
+      "forks": 55,
+      "stars_gained": 797,
+      "forks_gained": 47,
+      "score": 6470,
+      "created_at": "2026-07-21T22:04:12Z",
+      "tags": [
+        "AI agent",
+        "Agent sandbox"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 19662,
+      "forks": 808,
+      "stars_gained": 1416,
+      "forks_gained": 26,
+      "score": 6209,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "anomalyco/rune",
+      "slug": "anomalyco__rune",
+      "github_url": "https://github.com/anomalyco/rune",
+      "trendshift_url": "https://trendshift.io/repositories/318363",
+      "language": "Rust",
+      "description": "Rune: Native UI framework",
+      "stars": 12847,
+      "forks": 594,
+      "stars_gained": 742,
+      "forks_gained": 16,
+      "score": 6001,
+      "created_at": "2026-10-22T05:51:40Z",
+      "tags": [
+        "UI framework"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "google/GNM",
+      "slug": "google__GNM",
+      "github_url": "https://github.com/google/GNM",
+      "trendshift_url": "https://trendshift.io/repositories/83380",
+      "language": "Python",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 2852,
+      "forks": 253,
+      "stars_gained": 734,
+      "forks_gained": 5,
+      "score": 5882,
+      "created_at": "2026-03-23T14:54:38Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "fastrepl/anarlog",
+      "slug": "fastrepl__anarlog",
+      "github_url": "https://github.com/fastrepl/anarlog",
+      "trendshift_url": "https://trendshift.io/repositories/27023",
+      "language": "Rust",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 11043,
+      "forks": 953,
+      "stars_gained": 532,
+      "forks_gained": 4,
+      "score": 4269,
+      "created_at": "2024-12-09T02:51:21Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 352976,
+      "forks": 31925,
+      "stars_gained": 1025,
+      "forks_gained": 7,
+      "score": 4167,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 27567,
+      "forks": 913,
+      "stars_gained": 1542,
+      "forks_gained": 23,
+      "score": 3911,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "google-gemini/gemini-skills",
+      "slug": "google-gemini__gemini-skills",
+      "github_url": "https://github.com/google-gemini/gemini-skills",
+      "trendshift_url": "https://trendshift.io/repositories/21981",
+      "language": "Python",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 7042,
+      "forks": 718,
+      "stars_gained": 513,
+      "forks_gained": 5,
+      "score": 3902,
+      "created_at": "2026-02-06T04:17:28Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "slug": "ccch1mneyyy__dsh-Go",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshift_url": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 65470,
+      "forks": 2586,
+      "stars_gained": 1937,
+      "forks_gained": 33,
+      "score": 3679,
+      "created_at": "2026-10-25T08:09:52Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "lymvista/DeskDive",
+      "slug": "lymvista__DeskDive",
+      "github_url": "https://github.com/lymvista/DeskDive",
+      "trendshift_url": "https://trendshift.io/repositories/416285",
+      "language": "Rust",
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "stars": 3957,
+      "forks": 418,
+      "stars_gained": 709,
+      "forks_gained": 53,
+      "score": 3647,
+      "created_at": "2026-12-15T09:45:49Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "slug": "ACE-Music__ACE-Music-V1-Flash",
+      "github_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "trendshift_url": "https://trendshift.io/repositories/410698",
+      "language": "Python",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "stars": 5412,
+      "forks": 303,
+      "stars_gained": 788,
+      "forks_gained": 15,
+      "score": 3588,
+      "created_at": "2026-12-11T04:21:45Z",
+      "tags": [
+        "Audio production"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "SnailSploit/Claude-Red",
+      "slug": "SnailSploit__Claude-Red",
+      "github_url": "https://github.com/SnailSploit/Claude-Red",
+      "trendshift_url": "https://trendshift.io/repositories/40579",
+      "language": "Python",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "stars": 12716,
+      "forks": 1832,
+      "stars_gained": 441,
+      "forks_gained": 15,
+      "score": 3558,
+      "created_at": "2026-03-04T05:52:35Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "immich-app/immich",
+      "slug": "immich-app__immich",
+      "github_url": "https://github.com/immich-app/immich",
+      "trendshift_url": "https://trendshift.io/repositories/1398",
+      "language": "TypeScript",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": 122257,
+      "forks": 8423,
+      "stars_gained": 437,
+      "forks_gained": 0,
+      "score": 3498,
+      "created_at": "2022-02-03T15:56:27Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "google-research/harness2",
+      "slug": "google-research__harness2",
+      "github_url": "https://github.com/google-research/harness2",
+      "trendshift_url": "https://trendshift.io/repositories/307358",
+      "language": "Python",
+      "description": "",
+      "stars": 30434,
+      "forks": 3085,
+      "stars_gained": 552,
+      "forks_gained": 28,
+      "score": 3463,
+      "created_at": "2026-10-06T21:48:11Z",
+      "tags": [
+        "AI agent",
+        "LLM evaluation"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "0x4m4/hexstrike-ai",
+      "slug": "0x4m4__hexstrike-ai",
+      "github_url": "https://github.com/0x4m4/hexstrike-ai",
+      "trendshift_url": "https://trendshift.io/repositories/15183",
+      "language": "Python",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "stars": 15707,
+      "forks": 3497,
+      "stars_gained": 422,
+      "forks_gained": 7,
+      "score": 3390,
+      "created_at": "2025-07-10T17:53:18Z",
+      "tags": [
+        "Pentesting"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

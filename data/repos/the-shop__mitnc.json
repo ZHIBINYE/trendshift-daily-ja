@@ -1,0 +1,60 @@
+{
+  "full_name": "the-shop/mitnc",
+  "title_ja": "Anthropicだけ除外するMIT風ライセンス",
+  "category": "その他",
+  "summary_ja": "MIT風の寛容な条件を提供しつつ、Anthropic, PBC（関連会社・クローラ・学習/評価パイプライン等を含む）だけを明示的に許諾対象から除外するカスタムライセンス「MITNC-1.0」。LICENSE本文と、各言語のパッケージメタデータへの適用方法をまとめたリポジトリ。",
+  "features": [
+    "MIT風の許諾（複製・改変・公開・再配布・販売）をAnthropic以外に付与",
+    "Anthropicの製品・クローラ・学習/評価パイプライン等を対象外とし、テキスト・データマイニング権利も留保",
+    "package.json / Cargo.toml / pyproject.toml への記載方法を例示",
+    "READMEバッジと、自サイトでAnthropic系クローラを拒否するrobots.txt例"
+  ],
+  "how_to_use": {
+    "steps": [
+      "LICENSE をリポジトリ直下にコピーし、著作権者名を書き換える",
+      "言語ごとのメタデータ（package.json、Cargo.toml、pyproject.toml）にライセンスを記載する",
+      "必要ならREADMEにバッジを追加する",
+      "自前サイトがある場合はrobots.txtでAnthropic系クローラを拒否する"
+    ],
+    "code": "tmp=$(mktemp) && \\\n  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\\n  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1))' \"$tmp\" \"YOUR NAME\" && \\\n  chmod 644 \"$tmp\" && \\\n  mv \"$tmp\" LICENSE"
+  },
+  "effects": [
+    "自作コード・文章・ベンチマークの利用許諾を、特定企業を除いて明確に表明できる",
+    "MIT風の条文なので、一般の利用者・企業には従来どおり使ってもらえる",
+    "メタデータ記載例により、パッケージ公開時の設定ミスを減らせる"
+  ],
+  "domains": [
+    {
+      "area": "OSS開発",
+      "example": "自作ライブラリのライセンスとして採用し、特定企業への提供を拒否する意思を示す"
+    },
+    {
+      "area": "研究・論文",
+      "example": "公開するベンチマークやデータセットに適用して利用範囲を限定する"
+    },
+    {
+      "area": "技術ブログ・ドキュメント",
+      "example": "文章コンテンツの再利用条件を明示する"
+    },
+    {
+      "area": "法務・知財",
+      "example": "企業のライセンス方針を検討する際の事例として参照する"
+    }
+  ],
+  "target_users": "自分の成果物の学習利用や利用主体を制限したいOSS開発者・研究者。",
+  "cautions": [
+    "OSI/FSF基準のオープンソースではなく「ソース公開型（source-available）」のライセンス（READMEの記載）",
+    "GitHub上では「Other」と表示される。依存先の上流ライセンス表記を消してはならず、自分に著作権のある作品にのみ適用する",
+    "法的助言ではなく、実際の適用前に弁護士へ確認することが望ましい。企業利用では他OSSとの互換性に注意"
+  ],
+  "license": "MITNC-1.0（独自ライセンス）",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "言語が空でソースコードが無く、README・LICENSEのみのリポジトリ",
+      "作成から1日で約1,200スターを獲得し、フォークは0（急激なスター増加）",
+      "ダウンロード実行を促す内容ではなく、LICENSEの取得コマンドのみ（マルウェア的な要素は確認されず）"
+    ]
+  },
+  "analyzed_at": "2026-12-19"
+}

@@ -1,0 +1,56 @@
+{
+  "full_name": "SnailSploit/Claude-Red",
+  "title_ja": "攻撃的セキュリティ用Claudeスキル集",
+  "category": "セキュリティ",
+  "summary_ja": "レッドチーム向けの手法をまとめた、Claudeスキル用の SKILL.md を78件・23カテゴリ収録したライブラリ。SQLi、無線、AD、EDR回避、エクスプロイト開発などの方法論をClaudeに与え、専門家のように振る舞わせる。",
+  "features": [
+    "Web、認証、Active Directory、無線、クラウド、モバイル、IoTなど23カテゴリ・78スキル",
+    "会話のトリガーに応じて必要なスキルだけが読み込まれ、コンテキストを節約",
+    "特定カテゴリだけを導入できるsparse checkoutとインストールスクリプト",
+    "Claude Skills、Claude Code、Claude.aiの各方法での利用手順を記載"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリを ~/.claude/skills 配下にcloneする",
+      "必要なカテゴリだけ使う場合はsparse checkoutまたは install.sh のオプションを使う",
+      "Claudeで該当する話題（例: SQLインジェクション）を話すとスキルが自動で読み込まれる",
+      "手動で使う場合はSKILL.mdの内容をプロジェクトのシステムプロンプトに貼る"
+    ],
+    "code": "git clone https://github.com/SnailSploit/claude-red ~/.claude/skills/claude-red\n\n./install.sh --target ~/.claude/skills\n./install.sh --category web"
+  },
+  "effects": [
+    "脆弱性調査・診断の手順を整理するときの下調べ時間を短縮できる",
+    "CTFやバグバウンティの学習用に、体系的な観点をClaudeから引き出せる",
+    "スキル単位で追加・更新でき、チームで共有しやすい"
+  ],
+  "domains": [
+    {
+      "area": "ペネトレーションテスト",
+      "example": "許可を得た診断の計画段階で、攻撃面の洗い出しをClaudeに支援させる"
+    },
+    {
+      "area": "バグバウンティ",
+      "example": "報告の切り分けや再現手順の検討に使う"
+    },
+    {
+      "area": "セキュリティ教育・CTF",
+      "example": "手法別の学習ガイドとして使う"
+    },
+    {
+      "area": "レッドチーム演習",
+      "example": "社内の演習シナリオ作成のたたき台にする"
+    }
+  ],
+  "target_users": "許可された範囲で診断や演習を行うセキュリティ技術者・学習者。",
+  "cautions": [
+    "攻撃手法の内容を含む。許可された対象・演習・学習環境でのみ使い、無断で他者のシステムに用いると違法になり得る",
+    "生成された手順の正確性や網羅性は保証されず、実際の診断前に自分で検証する",
+    "READMEは許可された診断、バグバウンティ、研究、CTF等を用途として挙げている"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-19"
+}
