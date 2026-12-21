@@ -1,0 +1,50 @@
+{
+  "full_name": "waychefprize/lossless-scaling",
+  "title_ja": "Lossless Scaling の導入をうたうページ",
+  "category": "その他",
+  "summary_ja": "Windows 向けのウィンドウ化アプリ拡大ツール「Lossless Scaling」の紹介を装ったリポジトリ。言語は HTML のみでソースコードは見当たらず、README は一般的な機能説明の羅列で、導入は外部ページの「PowerShell Setup」ボタン経由とされている。",
+  "features": [
+    "README 上の説明では、ウィンドウ表示のゲームやアプリの高画質拡大",
+    "README 上の説明では、拡大率・解像度の調整",
+    "システム要件（Windows 10/11 x64、DirectX 11）の記載"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [
+    "実体のあるツールの機能は確認できない",
+    "導入すると端末が危険にさらされる可能性がある"
+  ],
+  "domains": [
+    {
+      "area": "なし（利用非推奨）",
+      "example": "同名の正規ソフトが必要な場合は、公式配布元から入手すること"
+    },
+    {
+      "area": "セキュリティ教育",
+      "example": "スター水増し型の不審リポジトリの見分け方の事例として参照できる"
+    },
+    {
+      "area": "脅威インテリジェンス",
+      "example": "配布手口の調査対象として、実行せずに観察する"
+    }
+  ],
+  "target_users": "一般利用者は対象外。セキュリティ調査担当者が事例として観察する用途に限られる。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "正規の Lossless Scaling は別途販売されている商用ソフトであり、本リポジトリとの関係は不明",
+    "ライセンスは README に明記されていない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "言語が HTML のみでソースコードが無く、README と外部ページのみ",
+      "導入手順が外部ページの「PowerShell Setup」ボタンからの実行形式",
+      "README が内容の薄い汎用文で、ライセンスも不明",
+      "star が約 2,255 に対し fork が 0 で、1 日で約 1,835 増加している"
+    ]
+  },
+  "analyzed_at": "2026-12-20"
+}

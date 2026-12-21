@@ -1,0 +1,61 @@
+{
+  "full_name": "KrisWuli006/k-graph-saas",
+  "title_ja": "文書から知識グラフを作るマルチテナント SaaS",
+  "category": "AIエージェント",
+  "summary_ja": "文書をアップロードすると LLM が実体と関係を抽出し、Neo4j と Milvus に保存して、ベクトル検索とグラフ検索で問い合わせできるようにする知識グラフ SaaS。Docker Compose で自己ホストでき、オープンソース Yuxi を基にしている。README は中国語。",
+  "features": [
+    "PDF・Word・PPT・Markdown・Web ページの解析と分割",
+    "LLM による実体・関係の抽出と Neo4j への保存",
+    "Milvus によるベクトル索引とグラフ拡張検索（GraphRAG 型）",
+    "テナントごとの知識ベース・権限の分離",
+    "エージェント作業台と Docker コンテナのサンドボックス"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Git・Docker・Docker Compose v2 と LLM の API キーを用意する",
+      "リポジトリを取得し、初期化スクリプトを実行する",
+      "docker compose で container プロファイルを起動する",
+      "ready エンドポイントで起動を確認する"
+    ],
+    "code": "git clone https://github.com/KrisWuli006/k-graph-saas.git\ncd k-graph-saas\n./scripts/init.sh\ndocker compose --profile container up --build -d\ncurl --fail http://localhost:5050/api/system/ready"
+  },
+  "effects": [
+    "社内文書の関係をたどる検索が可能になり、調査時間を短縮できる",
+    "原文の行番号まで証拠をたどれ、回答の検証がしやすい",
+    "データを自社環境に置いたまま運用できる",
+    "チーム単位の権限管理で知識共有を整理できる"
+  ],
+  "domains": [
+    {
+      "area": "企業ナレッジ管理",
+      "example": "制度・SOP・チケットを関係グラフ化して質問に答える"
+    },
+    {
+      "area": "運用・障害対応",
+      "example": "システム→サービス→担当者→アラートの経路を推論する"
+    },
+    {
+      "area": "営業・導入支援",
+      "example": "顧客→案件→契約→成果物の関連を検索する"
+    },
+    {
+      "area": "研究・調査",
+      "example": "論文・報告書・機関の関係を整理する"
+    }
+  ],
+  "target_users": "自社環境で RAG と知識グラフを運用したい開発・情報システムチーム。",
+  "cautions": [
+    "LLM の API キーが必要で、文書内容が外部モデルに送られる構成になり得る",
+    "作成から日が浅く fork が少ないまま star が急増しており、成熟度や信頼性は要確認",
+    "旧データベースからの自動アップグレードは提供されないと README に記載。試用は独立したデータ領域で行うこと"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成が 2026-12-10 で、fork が 1 に対して star が約 942 と偏っている",
+      "オーナー名が「語＋数字」形式で、使い捨てアカウントの可能性がある"
+    ]
+  },
+  "analyzed_at": "2026-12-20"
+}

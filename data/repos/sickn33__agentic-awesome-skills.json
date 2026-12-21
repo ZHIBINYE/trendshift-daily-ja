@@ -1,0 +1,58 @@
+{
+  "full_name": "sickn33/agentic-awesome-skills",
+  "title_ja": "AI エージェント用スキル 3,800 本超の集大成",
+  "category": "AI開発ツール",
+  "summary_ja": "Claude Code・Codex・Cursor・Gemini CLI などで使える再利用可能なスキル（SKILL.md）を 3,882 本以上集めたライブラリ。ローカルのカタログ検索や選定プレビューを行う AAS Core、CLI、MCP、プラグインも備える。",
+  "features": [
+    "3,882 本以上のスキル（SKILL.md）を収録",
+    "AAS Core によるカタログ検索・スキル選定・導入計画のプレビュー",
+    "aas-stack.json でスキル群を検証・管理",
+    "GitHub CLI でスキルを個別に導入",
+    "Codex・ChatGPT 向けのホスト型プラグイン"
+  ],
+  "how_to_use": {
+    "steps": [
+      "導入したいスキルを決める",
+      "GitHub CLI（gh skill）を用意する",
+      "対象エージェントと範囲を指定してスキルを導入する",
+      "更新時は新しいリリースタグを指定して再導入する"
+    ],
+    "code": "gh skill install sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md --agent codex --scope user --pin v22.9.0"
+  },
+  "effects": [
+    "レビューや DB 移行計画などの作業手順をエージェントに再現させられる",
+    "スキル探しの手間を減らせる",
+    "導入前に変更内容を確認でき、意図しない導入を避けやすい",
+    "複数のエージェントで同じスキル資産を使い回せる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "PR レビューの手順をスキル化して標準化する"
+    },
+    {
+      "area": "データベース運用",
+      "example": "移行計画づくりをスキルで定型化する"
+    },
+    {
+      "area": "開発チーム運用",
+      "example": "チーム共通のスキルセットを manifest で管理する"
+    },
+    {
+      "area": "教育・研修",
+      "example": "エージェント活用の手本としてスキルを読む"
+    }
+  ],
+  "target_users": "複数の AI コーディングエージェントを使い、作業手順を再利用したい開発者・チーム。",
+  "cautions": [
+    "スキルは第三者の寄稿を多数含むため、導入前に内容を確認すること",
+    "README に npm での公開は無効とあり、導入は GitHub CLI や release checkout を使う",
+    "数が多く、品質や重複にばらつきがあると考えられる"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-20"
+}

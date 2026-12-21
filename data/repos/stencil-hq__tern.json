@@ -1,0 +1,58 @@
+{
+  "full_name": "stencil-hq/tern",
+  "title_ja": "Rust 製ネイティブのマルチプレクサ型ターミナル",
+  "category": "開発ツール",
+  "summary_ja": "Web ビューや Chromium を使わず、独自の UI スタックで描画する Rust 製のターミナル。セッションはウィンドウを閉じても残り、デスクトップ・スマホ・ブラウザから同じセッションに接続できる。",
+  "features": [
+    "ウィンドウや再起動後も復元されるセッション（常駐デーモン）",
+    "デスクトップ・iPhone・iPad・Android・ブラウザの同一セッション接続",
+    "Mermaid・TeX 数式・diff・Web ページのネイティブ描画",
+    "git・docker・kubectl などの出力を表や木構造にする 73 種のコマンドレンズ",
+    "kitty 互換のターミナルコア"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README の手順で OS に合うインストーラを実行する",
+      "初回起動後、Getting Started のガイドに沿って設定する",
+      "サーバー側は tern remote setup で自分の ssh 経由で導入する",
+      "スマホやブラウザからセッションに接続する"
+    ],
+    "code": "curl -fsSL https://stencil.so/tern.sh | sh"
+  },
+  "effects": [
+    "作業中のシェルを失わずに中断・再開できる",
+    "複数端末で同じ作業環境を使える",
+    "コマンド出力が読みやすくなり、確認の手間が減る",
+    "Electron 系ターミナルより軽量になると期待できる"
+  ],
+  "domains": [
+    {
+      "area": "サーバー運用",
+      "example": "リモート作業を切断しても保持して続ける"
+    },
+    {
+      "area": "インフラ・DevOps",
+      "example": "terraform plan や kubectl の結果を表で確認する"
+    },
+    {
+      "area": "ソフトウェア開発",
+      "example": "diff や Mermaid 図を端末内で確認する"
+    },
+    {
+      "area": "モバイル併用",
+      "example": "外出先からスマホで手元のセッションを見る"
+    }
+  ],
+  "target_users": "ターミナル中心で働き、複数端末で同じ作業環境を使いたい開発者・運用者。",
+  "cautions": [
+    "インストールはスクリプトを取得して即実行する方式のため、内容を確認してから実行すること",
+    "リモート接続は開発元（Stencil）の中継を経由し得る。社内ポリシーとの整合を要確認",
+    "作成から日が浅く、成熟度は要確認"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-20"
+}

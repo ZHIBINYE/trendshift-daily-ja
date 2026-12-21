@@ -1,0 +1,55 @@
+{
+  "full_name": "khanhduytran0/3uFPSync",
+  "title_ja": "3uTools の FairPlay 認証を使う同期スクリプト",
+  "category": "その他",
+  "summary_ja": "3uTools の端末登録・AirFair 同期サービスを再利用し、配信終了したアプリを再パーソナライズした IPA として iOS 端末に導入するための Python スクリプトとその調査メモ。README には解析した呼び出しの流れや認証情報の扱いが詳しく書かれている。",
+  "features": [
+    "USB 接続した iOS 端末への同期フロー実行（run.py）",
+    "再パーソナライズ済みのテスト用 IPA を同梱",
+    "libidm のシンボルや呼び出しチェーンなどの解析メモ",
+    "UDID 指定による対象端末の選択"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.10 以上を用意する",
+      "仮想環境を作成して有効化する",
+      "requirements.txt の依存を入れる",
+      "端末を接続し、必要なら UDID を指定して run.py を実行する"
+    ],
+    "code": "python3 -m venv .venv\nsource .venv/bin/activate\npython -m pip install -r requirements.txt\npython run.py [UDID]"
+  },
+  "effects": [
+    "配信終了したアプリを端末に残す手法の検証に使える",
+    "iOS の FairPlay・ATC 同期の仕組みを理解する資料になる",
+    "3uTools 側の認証フローの調査を効率化できる"
+  ],
+  "domains": [
+    {
+      "area": "iOS リバースエンジニアリング",
+      "example": "AirFair 同期の通信手順を調査する"
+    },
+    {
+      "area": "セキュリティ研究",
+      "example": "DRM と端末鍵束の関係を学ぶ"
+    },
+    {
+      "area": "アプリ保存",
+      "example": "自分が正規に入手したアプリの保全方法を検討する"
+    }
+  ],
+  "target_users": "iOS の内部仕様に詳しく、自分の端末と正規入手アプリで検証できる上級者。",
+  "cautions": [
+    "FairPlay の回避にあたり、Apple の規約や著作権法に抵触し得る。自分が正規に所有するアプリ・端末のみで検証すること",
+    "第三者サービス（3uTools）の認証情報や通信を利用しており、サービス側の仕様変更で動かなくなる可能性がある",
+    "リポジトリ作成から数日で急増した star と、バイナリ（IPA）の同梱がある。実行前にコードを必ず確認すること"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成が 2026-12-19 で、1 日で約 1,148 star 増加している",
+      "IPA バイナリが同梱され、DRM 回避に関わる内容である"
+    ]
+  },
+  "analyzed_at": "2026-12-20"
+}
