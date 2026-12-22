@@ -1,0 +1,63 @@
+{
+  "full_name": "NVIDIA/garak",
+  "title_ja": "LLMの脆弱性を調べるスキャナ",
+  "category": "セキュリティ",
+  "summary_ja": "LLM を使ったアプリの弱点を自動で調べる NVIDIA 製のレッドチーム用ツール。nmap や Metasploit に近い位置づけで、190 以上のプローブで幻覚、情報漏えい、プロンプトインジェクション、ジェイルブレイクなどを検査する。",
+  "features": [
+    "幻覚・データ漏えい・有害生成など 190 以上のプローブ",
+    "生成器・プローブ・検出器・バフ・ハーネスのプラグイン構造",
+    "Hugging Face、OpenAI、Anthropic、Ollama など多数のモデルに対応",
+    "REST/WebSocket 経由のアプリも対象にできる",
+    "Linux・macOS・Windows で動作"
+  ],
+  "how_to_use": {
+    "steps": [
+      "pip で garak をインストール",
+      "--list_probes で使えるプローブを確認",
+      "--target_type と --target_name で対象モデルを指定",
+      "必要な API キーを環境変数に設定して実行",
+      "結果レポートを確認して対策に反映"
+    ],
+    "code": "python -m pip install -U garak\ngarak --list_probes"
+  },
+  "effects": [
+    "LLM アプリの脆弱性を公開前に把握できる",
+    "手作業のレッドチーム作業を省力化",
+    "ガードレール導入前後の効果を比較できる",
+    "検査の再現性を保てる"
+  ],
+  "domains": [
+    {
+      "area": "AI 開発",
+      "example": "新モデルのリリース前の安全性検査"
+    },
+    {
+      "area": "セキュリティ監査",
+      "example": "社内チャットボットのプロンプトインジェクション診断"
+    },
+    {
+      "area": "品質保証",
+      "example": "モデル更新時の回帰テスト"
+    },
+    {
+      "area": "研究",
+      "example": "モデルの弱点比較"
+    },
+    {
+      "area": "コンプライアンス",
+      "example": "AI リスク評価の証跡作成"
+    }
+  ],
+  "target_users": "LLM 搭載アプリの安全性を検証するセキュリティ担当者や AI 開発者。",
+  "cautions": [
+    "許可された対象のみを検査すること（他社の API への攻撃的プロンプト送信は規約違反になり得る）",
+    "外部 API の利用には API キーと従量課金がかかる",
+    "検出結果は誤検知・見逃しを含み得るため人による確認が必要"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-21"
+}

@@ -1,0 +1,61 @@
+{
+  "full_name": "MengTo/Skills",
+  "title_ja": "デザイナー向けエージェントskills集",
+  "category": "AIエージェント",
+  "summary_ja": "ランディングページ、3D、ゲーム開発向けの SKILL.md を集めたリポジトリ。Codex、Claude Code、Cursor などに該当の SKILL.md を渡して、掲載ページやシーンの作り方を再現させる。",
+  "features": [
+    "Web デザイン、3D、ゲーム開発のカテゴリ別 skill",
+    "Three.js の部屋・書籍・カートリッジなどの実装例",
+    "ゲームのボス・VFX・キャラクターリグ用 skill",
+    "制作過程を解説したドキュメント（Rain Hollow など）",
+    "新しい skill の追加手順と規約"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README で目的に合う skill を選ぶ",
+      "該当の SKILL.md をコーディングエージェントに渡す",
+      "作りたいページやシーンを指示",
+      "生成結果を調整する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "凝った Web/3D 表現の実装時間を短縮",
+    "エージェント向けの具体的な手順を再利用",
+    "ゲーム制作のワークフローを学べる"
+  ],
+  "domains": [
+    {
+      "area": "Web デザイン",
+      "example": "ランディングページへのインタラクション追加"
+    },
+    {
+      "area": "3D 表現",
+      "example": "Three.js の部屋やオブジェクトの制作"
+    },
+    {
+      "area": "ゲーム開発",
+      "example": "ボス戦や VFX の試作"
+    },
+    {
+      "area": "教育",
+      "example": "AI を使った制作手法の学習"
+    },
+    {
+      "area": "プロトタイピング",
+      "example": "短時間での試作"
+    }
+  ],
+  "target_users": "AI コーディングエージェントでデザイン性の高いサイトやゲームを作りたいデザイナー・開発者。",
+  "cautions": [
+    "README に導入コマンドは無く、手動で SKILL.md を渡す形式",
+    "生成にはエージェントの利用料金がかかる",
+    "画像や素材など外部サービスのライセンスは別途確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-21"
+}

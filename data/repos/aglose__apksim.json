@@ -1,0 +1,62 @@
+{
+  "full_name": "aglose/apksim",
+  "title_ja": "エミュレータ不要のAndroid実行環境",
+  "category": "開発ツール",
+  "summary_ja": "Android アプリ（APK）を、エミュレータや VM なしで Mac 上や Linux CI で動かせるオープンソースのシミュレータ。ウォーム起動は約 0.2〜0.5 秒とされる。",
+  "features": [
+    "改変なしの APK を 1 プロセスで実行",
+    "Compose・Espresso・UiAutomator のテストに対応",
+    "apksim serve によるブラウザプレビュー共有",
+    "デバイスプロファイルやテーマ・言語の切り替え",
+    "Docker 上のヘッドレス実行（KVM 不要）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Homebrew で apksim をインストール",
+      "APK を指定して起動",
+      "必要なら apksim compat で互換性を確認",
+      "計装テストは --instrument で実行",
+      "CI では Linux イメージとガイドを使う"
+    ],
+    "code": "brew tap aglose/apksim\nbrew trust aglose/apksim\nbrew install apksim\napksim app-debug.apk"
+  },
+  "effects": [
+    "テスト起動の待ち時間を短縮",
+    "CI のテスト環境を軽量化",
+    "チームへの動作確認リンクを共有しやすい"
+  ],
+  "domains": [
+    {
+      "area": "モバイル開発",
+      "example": "ローカルでの素早い動作確認"
+    },
+    {
+      "area": "QA",
+      "example": "CI での UI テストの高速化"
+    },
+    {
+      "area": "デザインレビュー",
+      "example": "ブラウザでのビルド共有"
+    },
+    {
+      "area": "教育",
+      "example": "Android アプリの動作デモ"
+    },
+    {
+      "area": "DevOps",
+      "example": "KVM なしの Linux CI 構築"
+    }
+  ],
+  "target_users": "Android のテスト時間を短縮したい開発者・QA チーム。",
+  "cautions": [
+    "Play Services は無く、カメラやセンサーは疑似動作。Flutter は未対応",
+    "リリース検証には実機を使うこと",
+    "信頼でき、利用許可のある APK のみを実行すること"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-21"
+}

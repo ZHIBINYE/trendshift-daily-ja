@@ -1,0 +1,60 @@
+{
+  "full_name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
+  "title_ja": "OPPO Pad MiniでmacOSを動かす試み",
+  "category": "その他",
+  "summary_ja": "OPPO Pad Mini（OPD2515）上で ARM64 の macOS をネイティブ起動させる、とうたうプロジェクト。起動イメージ、デュアルブート手順、ビルドスクリプトなどを公開している。README は中国語が中心。",
+  "features": [
+    "Snapdragon 搭載機でのネイティブ macOS 起動（README の主張）",
+    "タッチ操作・自動回転・仮想キーボードなど iPadOS 風の操作",
+    "Android との無損失デュアルブート手順",
+    "環境チェック・ビルド・起動の各スクリプト",
+    "AI エージェント向けの安全規範（AGENTS.md）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README の風險説明と免責事項を先に読む",
+      "check_prereqs.sh で前提条件を読み取り専用で確認",
+      "FIRST_TIME_INSTALL.md に沿って起動イメージをビルド",
+      "boot_macos.sh でメモリ上のみの起動を試す（書き込みを伴う手順は事前にバックアップ）"
+    ],
+    "code": "scripts/check_prereqs.sh\nscripts/boot_macos.sh"
+  },
+  "effects": [
+    "小型タブレットを macOS 機として使える可能性",
+    "ブートローダー周りの実装を学べる",
+    "Android とのデュアルブート構成の参考になる"
+  ],
+  "domains": [
+    {
+      "area": "低レイヤ開発",
+      "example": "UEFI ブートローダーやデバイスツリーの調査"
+    },
+    {
+      "area": "研究・実験",
+      "example": "ARM 端末での OS 移植の検証"
+    },
+    {
+      "area": "ハードウェア愛好家",
+      "example": "手持ちタブレットの用途拡張の実験"
+    },
+    {
+      "area": "教育",
+      "example": "ブート過程の学習教材"
+    }
+  ],
+  "target_users": "ブートローダーの書き換えや故障リスクを理解した上で、実験できる上級者。",
+  "cautions": [
+    "ブートローダーのアンロックや書き込みは端末の故障・保証失効・データ消失につながり得る",
+    "macOS の動作が Apple のライセンスに適合するかは別途確認が必要（正規に所有する環境のみ）",
+    "作成から約 5 日で急増しており、成熟度や主張の真偽は未検証"
+  ],
+  "license": "BSD-2-Clause-Patent",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成が 2026-12-16 で、数日でスターが約 2,300 増加している",
+      "起動イメージやバイナリ配布を伴い、端末の書き換えを要する手順がある（ソースコードと SHA-256 は公開されている）"
+    ]
+  },
+  "analyzed_at": "2026-12-21"
+}

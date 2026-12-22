@@ -1,0 +1,57 @@
+{
+  "full_name": "Ikaleio/dubias",
+  "title_ja": "APIの裏のLLMを指紋で見分ける",
+  "category": "AI開発ツール",
+  "summary_ja": "API の裏で動くモデルを、約 300 個の整数を答えさせたときの偏りから推定するツール。Web 検出器、CLI、各言語 SDK、参照データベースを提供する。",
+  "features": [
+    "Web・CLI・TypeScript/Rust/Go/Python SDK",
+    "OpenAI Responses、Chat Completions、Anthropic Messages に対応",
+    "GPT、Claude、Gemini など多数のモデルの参照指紋",
+    "任意のトークナイザ判定（既定はオフ）",
+    "サンプル収集・登録・再学習用のコマンド"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Web 版を開いて Manual か API モードを選ぶ",
+      "CLI は npx で対象 API とモデルを指定して実行",
+      "SDK は npm・cargo・go・pip で導入",
+      "複数ラウンドの結果を比較して判断"
+    ],
+    "code": "npx lmfpd@latest -b https://api.example.com/v1 -k sk-xxx -m gpt-6-astra\nnpm install lmfpd-sdk\npip install lmfpd"
+  },
+  "effects": [
+    "安価なモデルへのすり替えの疑いを検証できる",
+    "API 提供元の説明との整合を確認しやすい",
+    "手元のスクリプトに組み込める"
+  ],
+  "domains": [
+    {
+      "area": "調達・検証",
+      "example": "API 中継サービスの品質確認"
+    },
+    {
+      "area": "AI 開発",
+      "example": "利用モデルが変更されていないかの定期監視"
+    },
+    {
+      "area": "研究",
+      "example": "モデルごとの出力傾向の分析"
+    },
+    {
+      "area": "セキュリティ",
+      "example": "偽装モデルの検知"
+    }
+  ],
+  "target_users": "サードパーティの LLM API を使い、実際のモデルを確認したい開発者。",
+  "cautions": [
+    "参照ライブラリに無いモデルでも別モデルが上位に出る場合があり、結果は断定の根拠にならない",
+    "API キーを CLI やサイトに渡すため取り扱いに注意",
+    "API の利用料金が発生する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-21"
+}
