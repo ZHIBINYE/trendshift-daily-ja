@@ -1,0 +1,60 @@
+{
+  "full_name": "rix1337/Quasarr",
+  "title_ja": "JDownloaderとRadarr等をつなぐ橋渡し",
+  "category": "インフラ・DevOps",
+  "summary_ja": "Newznabインデクサ、SABnzbdダウンロードクライアントとして振る舞い、Radarr・Sonarr・Lidarr・MagazarrからJDownloaderへリンクを渡す中継ツール。CAPTCHA付きリンクにも対応する。",
+  "features": [
+    "Newznab・SABnzbd互換のエミュレーション",
+    "JDownloaderへのリンク転送",
+    "CAPTCHA保護リンクの処理",
+    "WebUIによる状態・統計の確認",
+    "Dockerで簡単に起動"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Dockerコンテナを起動する",
+      "ブラウザで8080番ポートのUIを開く",
+      "必要ならUSER・PASS環境変数でログインを設定する",
+      "Radarr等とJDownloaderを接続する"
+    ],
+    "code": "docker run -d --name quasarr --restart unless-stopped \\\n  -p 8080:8080 -v quasarr-config:/config \\\n  ghcr.io/rix1337/quasarr:latest"
+  },
+  "effects": [
+    "メディア管理ソフトとダウンローダーを自動連携",
+    "手動のリンク操作を削減",
+    "CAPTCHA対応の手間を軽減"
+  ],
+  "domains": [
+    {
+      "area": "ホームサーバー",
+      "example": "メディアライブラリの自動管理"
+    },
+    {
+      "area": "自宅NAS運用",
+      "example": "Docker環境で一元管理"
+    },
+    {
+      "area": "自動化",
+      "example": "複数のアプリ連携を統合"
+    },
+    {
+      "area": "個人利用",
+      "example": "自分で所有するコンテンツの整理"
+    }
+  ],
+  "target_users": "Radarr・Sonarrなどを使った自宅メディアサーバー運用者。",
+  "cautions": [
+    "著作権で保護されたコンテンツの違法入手に使うと法令違反。正規に権利のあるものに限る",
+    "利用する外部サイトの規約・法的状況を確認する",
+    "自動CAPTCHA解決は有償スポンサー向けの機能。ライセンスはREADMEから確認できなかった"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "著作権侵害コンテンツの取得に使われ得る用途で、法的リスクがある",
+      "CAPTCHAの自動回避機能を含む"
+    ]
+  },
+  "analyzed_at": "2026-12-22"
+}

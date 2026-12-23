@@ -1,0 +1,57 @@
+{
+  "full_name": "deepseek-ai/3FS",
+  "title_ja": "AI学習向け高性能分散ファイルシステム",
+  "category": "インフラ・DevOps",
+  "summary_ja": "DeepSeekによる、SSDとRDMAネットワークを活かしたAI学習・推論向けの分散ファイルシステム。強い一貫性とファイルインターフェースを提供し、KVキャッシュ用途にも対応する。",
+  "features": [
+    "CRAQによる強い一貫性",
+    "FoundationDBを使うステートレスなメタデータ",
+    "FUSEとUSRBIO（ユーザー空間リングI/O）",
+    "チェックポイントやデータローダー向けの高スループット",
+    "推論KVCacheクライアント（vnextブランチ）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Docker のビルド環境を用意する",
+      "CMakeでビルドする",
+      "FoundationDB等と組み合わせてクラスタを構成する",
+      "FUSEまたはUSRBIOでマウント・アクセスする"
+    ],
+    "code": "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker\ndocker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash"
+  },
+  "effects": [
+    "大規模学習のデータ読み込みボトルネックを緩和",
+    "チェックポイント保存を高速化",
+    "推論のキャッシュ容量をDRAMより低コストに拡張"
+  ],
+  "domains": [
+    {
+      "area": "AI基盤",
+      "example": "学習クラスタの共有ストレージとして利用"
+    },
+    {
+      "area": "LLM推論",
+      "example": "KVキャッシュを分散保存"
+    },
+    {
+      "area": "データ解析",
+      "example": "中間データの大量管理"
+    },
+    {
+      "area": "HPC",
+      "example": "高スループットI/Oの研究"
+    }
+  ],
+  "target_users": "大規模GPUクラスタを運用するインフラ・MLOpsエンジニア。",
+  "cautions": [
+    "RDMAネットワークや多数のSSDなど専用のハードウェアが前提",
+    "構築・運用の難易度が高く、小規模用途には過剰",
+    "READMEのvnextブランチは機能追加版であり、安定性は確認が必要"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-22"
+}

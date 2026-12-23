@@ -1,0 +1,57 @@
+{
+  "full_name": "kalil0321/reverse-api-engineer",
+  "title_ja": "サイトの通信から型付きAPIを生成",
+  "category": "AI開発ツール",
+  "summary_ja": "Webサイトを操作した際の通信をHAR形式で記録し、AIモデルがそこからPython・TypeScript等のAPIクライアントを自動生成するCLIツール。Claude CodeやCodexなどのエージェントからも使える。",
+  "features": [
+    "手動・エージェント・再生成の各モード",
+    "ブラウザ通信のHARキャプチャ",
+    "Python・JS・TS・Go等10言語のクライアント生成",
+    "コーディングエージェント用スキル",
+    "デスクトップ版のプレビュー"
+  ],
+  "how_to_use": {
+    "steps": [
+      "pipまたはuvでインストールする",
+      "reverse-api-engineer を起動し、目的を入力する",
+      "ブラウザで対象サイトを操作する（エージェントモードなら自動）",
+      "scripts/ 配下に生成されたクライアントを確認する"
+    ],
+    "code": "uv tool install reverse-api-engineer\nreverse-api-engineer"
+  },
+  "effects": [
+    "DevToolsでの通信解析とcURLの手作業を削減",
+    "型付きクライアントを短時間で入手",
+    "データ取得の自動化プロトタイプが速くなる"
+  ],
+  "domains": [
+    {
+      "area": "データ収集",
+      "example": "公開サイトの情報を定期取得するクライアントを作る"
+    },
+    {
+      "area": "連携開発",
+      "example": "公式APIがないサービスとの連携を試作"
+    },
+    {
+      "area": "QA・テスト",
+      "example": "画面の裏のAPIを把握して自動テストに利用"
+    },
+    {
+      "area": "競合調査",
+      "example": "自社が利用する範囲の公開情報を整理"
+    }
+  ],
+  "target_users": "公式APIのないサイトのデータを扱いたい開発者・自動化担当者。",
+  "cautions": [
+    "対象サイトの利用規約・robots・法令に反する自動アクセスは避ける。許可された範囲でのみ使う",
+    "AIモデルのAPIキーや利用料が必要になる場合がある",
+    "Intel Mac・32bit Windowsは非対応と記載されている"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-22"
+}

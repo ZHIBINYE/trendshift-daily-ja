@@ -1,0 +1,57 @@
+{
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "title_ja": "AIにデザイン知識を与えるUI/UXスキル",
+  "category": "AI開発ツール",
+  "summary_ja": "AIコーディングアシスタントが、プロジェクトの要件に合うデザインシステム（構成・スタイル・配色・フォント等）を生成できるようにするスキル。複数のプラットフォームとフレームワークを対象にする。",
+  "features": [
+    "デザインシステム生成エンジン",
+    "スタイル・配色・タイポグラフィの推奨",
+    "複数フレームワーク向けのガイド",
+    "Claude Codeプラグインとして導入可能",
+    "CLIによる各アシスタントへのインストール"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Claude Codeでマーケットプレイスを追加する",
+      "プラグインをインストールする",
+      "UIの依頼をするとスキルが参照される",
+      "生成されたデザイン方針に沿って実装する"
+    ],
+    "code": "/plugin marketplace add nextlevelbuilder/ui-ux-pro-max-skill\n/plugin install ui-ux-pro-max@ui-ux-pro-max-skill"
+  },
+  "effects": [
+    "デザイン判断の初期案を短時間で作れる",
+    "AIが生成するUIの統一感と品質を向上",
+    "配色やフォントの検討時間を短縮"
+  ],
+  "domains": [
+    {
+      "area": "Webサービス開発",
+      "example": "LPの構成と配色をAIと決める"
+    },
+    {
+      "area": "新規事業",
+      "example": "プロトタイプ向けのデザイン方針を素早く作る"
+    },
+    {
+      "area": "個人開発",
+      "example": "デザイナーなしで体裁を整える"
+    },
+    {
+      "area": "デザイン制作",
+      "example": "案出しの補助として使う"
+    }
+  ],
+  "target_users": "AIでUI実装を進めるが、デザインの引き出しが少ない開発者。",
+  "cautions": [
+    "生成結果はアクセシビリティや要件を人が検証する",
+    "ブランドの固有デザインには手動での調整が必要",
+    "ライセンスはREADMEのLICENSEバッジを参照（種別は未確認）"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-22"
+}

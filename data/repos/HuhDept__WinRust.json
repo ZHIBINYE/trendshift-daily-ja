@@ -1,0 +1,61 @@
+{
+  "full_name": "HuhDept/WinRust",
+  "title_ja": "Rust製のWindowsシェル置き換え",
+  "category": "開発ツール",
+  "summary_ja": "タスクバー、ファイル管理、NTFS検索、タスクマネージャー、ディスク清掃などをRustで作り直したWindows用シェル置き換えソフト。インストーラ（WinRust.exe）で導入する。",
+  "features": [
+    "タスクバー・Explorer代替",
+    "Windows検索やタスクマネージャーの代替",
+    "ディスク分析・清掃",
+    "変更値を保存し、アンインストールで復元",
+    "15分間のお試し（インストール不要）モード"
+  ],
+  "how_to_use": {
+    "steps": [
+      "公式のGitHub Releasesから WinRust.exe を取得する",
+      "管理者権限で実行する",
+      "「Recommended」または個別選択で入れる部品を選ぶ",
+      "Installを押して完了結果を確認する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "常駐ソフトの軽量化と起動の高速化が期待できる",
+    "検索やタスク管理を一つのツール群にまとめられる",
+    "元の設定に戻せるため試しやすい"
+  ],
+  "domains": [
+    {
+      "area": "個人PC",
+      "example": "Windowsを軽くして古いPCを快適にする"
+    },
+    {
+      "area": "開発者",
+      "example": "高速なファイル検索を使う"
+    },
+    {
+      "area": "検証環境",
+      "example": "VMでシェル置き換えを試す"
+    },
+    {
+      "area": "ミニマルPC構成",
+      "example": "不要機能を減らしたWindowsを作る"
+    }
+  ],
+  "target_users": "Windowsの標準機能を軽量な代替に置き換えたい上級ユーザー。",
+  "cautions": [
+    "READMEが警告するとおり、Windows検索の無効化やタスクバーの非表示を行い、exeはコード署名されていないためSmartScreenが警告する。予備機やVMで先に試す",
+    "一部のウイルス対策ソフトが誤検知する場合があり、公式Releases以外からは入手しない",
+    "自動更新タスクがSYSTEM権限で動く点に留意する"
+  ],
+  "license": "MIT / Apache-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "Releases の署名なしexeインストーラを実行して導入する形式",
+      "システムの設定を広く変更し、SYSTEM権限の自動更新タスクを登録する",
+      "作成が2026-11-17で、短期間にスターが増加（ただしRustのソースコードは公開されている）"
+    ]
+  },
+  "analyzed_at": "2026-12-22"
+}
