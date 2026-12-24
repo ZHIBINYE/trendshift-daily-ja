@@ -1,0 +1,57 @@
+{
+  "full_name": "localtonet/elio",
+  "title_ja": "高速・無料のSSH/ターミナルクライアント",
+  "category": "開発ツール",
+  "summary_ja": "Windows・macOS・Linux・iOS・Androidで動くネイティブのターミナル、SSH、リモートデスクトップクライアント。ElectronやWebビューを使わずGPU描画で高速に動作する。",
+  "features": [
+    "GPU描画のターミナル（libghostty-vt、Skia利用）",
+    "SSH・Telnet・シリアルなど複数接続方式",
+    "暗号化同期でサーバー・鍵・スニペットを端末間共有",
+    "リモートデスクトップとファイル転送",
+    "プラグインとAIツール連携"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リリースページまたはGoogle Playから入手",
+      "パッケージマネージャーでも導入可",
+      "サイドバーの＋からサーバーを追加（アドレス・ユーザー・鍵）",
+      "接続してターミナルを利用"
+    ],
+    "code": "scoop bucket add localtonet https://github.com/localtonet/scoop-bucket && scoop install elio\nbrew install --cask localtonet/tap/elio"
+  },
+  "effects": [
+    "大量出力でも固まらない軽快なターミナル",
+    "複数端末間でサーバー設定を暗号化したまま同期",
+    "ポート開放なしで自宅・社内機器へ接続できる（任意機能）",
+    "有料枠・テレメトリーなしで利用できる"
+  ],
+  "domains": [
+    {
+      "area": "インフラ運用",
+      "example": "多数のサーバーへSSH接続して保守"
+    },
+    {
+      "area": "開発",
+      "example": "ローカルシェルとリモートを分割画面で併用"
+    },
+    {
+      "area": "リモートワーク",
+      "example": "自宅PCのデスクトップに外出先から接続"
+    },
+    {
+      "area": "モバイル運用",
+      "example": "スマホからサーバー障害に一次対応"
+    }
+  ],
+  "target_users": "複数OS・端末でSSHやリモート接続を多用するエンジニア。",
+  "cautions": [
+    "iOS版は公式ビルドが無く、自分のApple IDで署名してビルドする必要がある",
+    "同期サーバーやLocaltonet連携は任意で、利用時は暗号化と鍵管理の設定を確認する"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-23"
+}

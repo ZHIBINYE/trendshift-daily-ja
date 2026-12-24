@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-23",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "anomalyco/blood",
+      "slug": "anomalyco__blood",
+      "github_url": "https://github.com/anomalyco/blood",
+      "trendshift_url": "https://trendshift.io/repositories/411221",
+      "language": "",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "stars": 7114,
+      "forks": 151,
+      "stars_gained": 3639,
+      "forks_gained": 83,
+      "score": 29788,
+      "created_at": "2026-12-12T01:26:58Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "HuhDept/WinRust",
+      "slug": "HuhDept__WinRust",
+      "github_url": "https://github.com/HuhDept/WinRust",
+      "trendshift_url": "https://trendshift.io/repositories/364300",
+      "language": "Rust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 11353,
+      "forks": 648,
+      "stars_gained": 2578,
+      "forks_gained": 41,
+      "score": 20728,
+      "created_at": "2026-11-17T14:27:06Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "PycKamil/skyfall",
+      "slug": "PycKamil__skyfall",
+      "github_url": "https://github.com/PycKamil/skyfall",
+      "trendshift_url": "https://trendshift.io/repositories/427780",
+      "language": "Swift",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "stars": 1736,
+      "forks": 56,
+      "stars_gained": 1481,
+      "forks_gained": 33,
+      "score": 11920,
+      "created_at": "2026-12-19T22:45:06Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "localtonet/elio",
+      "slug": "localtonet__elio",
+      "github_url": "https://github.com/localtonet/elio",
+      "trendshift_url": "https://trendshift.io/repositories/354848",
+      "language": "C#",
+      "description": "A fast, free and open-source terminal and SSH client for Windows, macOS, Linux, iOS and Android.",
+      "stars": 1519,
+      "forks": 10,
+      "stars_gained": 1463,
+      "forks_gained": 0,
+      "score": 11704,
+      "created_at": "2026-11-12T10:49:47Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 5,
+      "full_name": "NVIDIA/NOCA",
+      "slug": "NVIDIA__NOCA",
+      "github_url": "https://github.com/NVIDIA/NOCA",
+      "trendshift_url": "https://trendshift.io/repositories/424210",
+      "language": "Python",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 11051,
+      "forks": 867,
+      "stars_gained": 2462,
+      "forks_gained": 94,
+      "score": 11516,
+      "created_at": "2026-07-21T22:04:12Z",
+      "tags": [
+        "AI agent",
+        "Agent sandbox"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "anthropics/crypto-notes",
+      "slug": "anthropics__crypto-notes",
+      "github_url": "https://github.com/anthropics/crypto-notes",
+      "trendshift_url": "https://trendshift.io/repositories/429492",
+      "language": "Lean",
+      "description": "",
+      "stars": 1779,
+      "forks": 400,
+      "stars_gained": 1305,
+      "forks_gained": 271,
+      "score": 10982,
+      "created_at": "2026-12-03T17:21:01Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "RxinnotRstar/Rxinns-video-museum",
+      "slug": "RxinnotRstar__Rxinns-video-museum",
+      "github_url": "https://github.com/RxinnotRstar/Rxinns-video-museum",
+      "trendshift_url": "https://trendshift.io/repositories/428647",
+      "language": "",
+      "description": "收录某些奇怪的视频。",
+      "stars": 2089,
+      "forks": 136,
+      "stars_gained": 1237,
+      "forks_gained": 65,
+      "score": 10029,
+      "created_at": "2021-05-20T17:31:25Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 8,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "slug": "nextlevelbuilder__ui-ux-pro-max-skill",
+      "github_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "trendshift_url": "https://trendshift.io/repositories/15781",
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 168469,
+      "forks": 18445,
+      "stars_gained": 1214,
+      "forks_gained": 15,
+      "score": 9023,
+      "created_at": "2025-11-30T11:36:31Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "LewisOrton/tailremote",
+      "slug": "LewisOrton__tailremote",
+      "github_url": "https://github.com/LewisOrton/tailremote",
+      "trendshift_url": "https://trendshift.io/repositories/400914",
+      "language": "C",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "stars": 14936,
+      "forks": 1225,
+      "stars_gained": 1562,
+      "forks_gained": 52,
+      "score": 7439,
+      "created_at": "2026-12-02T11:33:28Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "hacksider/Deep-Live-Cam",
+      "slug": "hacksider__Deep-Live-Cam",
+      "github_url": "https://github.com/hacksider/Deep-Live-Cam",
+      "trendshift_url": "https://trendshift.io/repositories/11395",
+      "language": "Python",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "stars": 101475,
+      "forks": 15297,
+      "stars_gained": 866,
+      "forks_gained": 11,
+      "score": 6950,
+      "created_at": "2023-09-24T13:19:31Z",
+      "tags": [
+        "AI video generation"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "cloudspannerecosystem/spannercg",
+      "slug": "cloudspannerecosystem__spannercg",
+      "github_url": "https://github.com/cloudspannerecosystem/spannercg",
+      "trendshift_url": "https://trendshift.io/repositories/429114",
+      "language": "TypeScript",
+      "description": "Spanner Code Graph empowers coding agents with enterprise codebase context.",
+      "stars": 3130,
+      "forks": 133,
+      "stars_gained": 826,
+      "forks_gained": 25,
+      "score": 6658,
+      "created_at": "2026-11-30T18:29:29Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 12,
+      "full_name": "sai2fast/zword",
+      "slug": "sai2fast__zword",
+      "github_url": "https://github.com/sai2fast/zword",
+      "trendshift_url": "https://trendshift.io/repositories/400445",
+      "language": "Rust",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "stars": 6063,
+      "forks": 746,
+      "stars_gained": 859,
+      "forks_gained": 80,
+      "score": 6656,
+      "created_at": "2026-12-07T06:58:03Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "emirmrkaljevic/usb-rea",
+      "slug": "emirmrkaljevic__usb-rea",
+      "github_url": "https://github.com/emirmrkaljevic/usb-rea",
+      "trendshift_url": "https://trendshift.io/repositories/360702",
+      "language": "Python",
+      "description": "Reverse Engineer any USB gadget: capture vendor-app traffic, infer the protocol with evidence, generate an open Python/libusb driver. CLI + MCP server.",
+      "stars": 1345,
+      "forks": 39,
+      "stars_gained": 754,
+      "forks_gained": 0,
+      "score": 6032,
+      "created_at": "2026-10-13T22:37:01Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "Moh4696/300-free-resource-websites",
+      "slug": "Moh4696__300-free-resource-websites",
+      "github_url": "https://github.com/Moh4696/300-free-resource-websites",
+      "trendshift_url": "https://trendshift.io/repositories/65864",
+      "language": "HTML",
+      "description": "300 hand-picked free websites across 19 categories, each with an honest one-line review.",
+      "stars": 2793,
+      "forks": 319,
+      "stars_gained": 741,
+      "forks_gained": 26,
+      "score": 5980,
+      "created_at": "2026-05-29T11:35:54Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "slug": "kalil0321__reverse-api-engineer",
+      "github_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "trendshift_url": "https://trendshift.io/repositories/19283",
+      "language": "Python",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": 8480,
+      "forks": 825,
+      "stars_gained": 804,
+      "forks_gained": 20,
+      "score": 5885,
+      "created_at": "2025-12-23T14:04:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "21ar/open-ui",
+      "slug": "21ar__open-ui",
+      "github_url": "https://github.com/21ar/open-ui",
+      "trendshift_url": "https://trendshift.io/repositories/427771",
+      "language": "Swift",
+      "description": "",
+      "stars": 3540,
+      "forks": 360,
+      "stars_gained": 910,
+      "forks_gained": 55,
+      "score": 5867,
+      "created_at": "2026-12-21T06:15:06Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "huami1314/GestaltX",
+      "slug": "huami1314__GestaltX",
+      "github_url": "https://github.com/huami1314/GestaltX",
+      "trendshift_url": "https://trendshift.io/repositories/345580",
+      "language": "Swift",
+      "description": "An MobileGestalt editor for iOS 27.0 – 27.3 beta 1, featuring region-code tweaks, device presets, backups.",
+      "stars": 11061,
+      "forks": 2815,
+      "stars_gained": 640,
+      "forks_gained": 44,
+      "score": 5208,
+      "created_at": "2026-11-09T05:15:48Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "HKUDS/Vibe-Trading",
+      "slug": "HKUDS__Vibe-Trading",
+      "github_url": "https://github.com/HKUDS/Vibe-Trading",
+      "trendshift_url": "https://trendshift.io/repositories/25527",
+      "language": "Python",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 43105,
+      "forks": 7389,
+      "stars_gained": 743,
+      "forks_gained": 12,
+      "score": 4888,
+      "created_at": "2026-04-01T09:52:20Z",
+      "tags": [
+        "AI agent",
+        "Trading bot"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "Leonxlnx/cinetic",
+      "slug": "Leonxlnx__cinetic",
+      "github_url": "https://github.com/Leonxlnx/cinetic",
+      "trendshift_url": "https://trendshift.io/repositories/282488",
+      "language": "TypeScript",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 11530,
+      "forks": 692,
+      "stars_gained": 1175,
+      "forks_gained": 37,
+      "score": 4658,
+      "created_at": "2026-09-28T22:57:22Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "PopostAI/popost",
+      "slug": "PopostAI__popost",
+      "github_url": "https://github.com/PopostAI/popost",
+      "trendshift_url": "https://trendshift.io/repositories/366281",
+      "language": "HTML",
+      "description": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.",
+      "stars": 9898,
+      "forks": 596,
+      "stars_gained": 1091,
+      "forks_gained": 27,
+      "score": 4363,
+      "created_at": "2026-11-19T07:20:33Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 25127,
+      "forks": 1006,
+      "stars_gained": 1101,
+      "forks_gained": 33,
+      "score": 4147,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "gelenmedya/rustyfiles",
+      "slug": "gelenmedya__rustyfiles",
+      "github_url": "https://github.com/gelenmedya/rustyfiles",
+      "trendshift_url": "https://trendshift.io/repositories/346358",
+      "language": "Rust",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "stars": 19915,
+      "forks": 1188,
+      "stars_gained": 1025,
+      "forks_gained": 30,
+      "score": 4136,
+      "created_at": "2026-11-07T19:58:59Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "Ray-lea/Argus",
+      "slug": "Ray-lea__Argus",
+      "github_url": "https://github.com/Ray-lea/Argus",
+      "trendshift_url": "https://trendshift.io/repositories/310031",
+      "language": "Rust",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "stars": 34531,
+      "forks": 1119,
+      "stars_gained": 1756,
+      "forks_gained": 26,
+      "score": 3997,
+      "created_at": "2026-10-12T12:11:07Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "beautifulrem/forge-neo-remi",
+      "slug": "beautifulrem__forge-neo-remi",
+      "github_url": "https://github.com/beautifulrem/forge-neo-remi",
+      "trendshift_url": "https://trendshift.io/repositories/381615",
+      "language": "Python",
+      "description": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
+      "stars": 4642,
+      "forks": 112,
+      "stars_gained": 649,
+      "forks_gained": 0,
+      "score": 3894,
+      "created_at": "2026-08-03T22:03:16Z",
+      "tags": [
+        "AI image generation"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "Goochbeater/Spiritual-Spell-Red-Teaming",
+      "slug": "Goochbeater__Spiritual-Spell-Red-Teaming",
+      "github_url": "https://github.com/Goochbeater/Spiritual-Spell-Red-Teaming",
+      "trendshift_url": "https://trendshift.io/repositories/62161",
+      "language": "",
+      "description": "A repo for jailbreaking various LLMs, mainly Claude",
+      "stars": 6551,
+      "forks": 1219,
+      "stars_gained": 473,
+      "forks_gained": 49,
+      "score": 3882,
+      "created_at": "2025-12-15T22:17:23Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

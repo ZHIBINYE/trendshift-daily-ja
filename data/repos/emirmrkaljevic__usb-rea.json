@@ -1,0 +1,58 @@
+{
+  "full_name": "emirmrkaljevic/usb-rea",
+  "title_ja": "USB通信からドライバを自動生成",
+  "category": "開発ツール",
+  "summary_ja": "USBキャプチャ（pcap/pcapng）を読み、ラベル付き操作からコマンドやプロトコル構造を推定し、Markdownレポートと単体のpyusbドライバを出力するツール。Windows専用ベンダーアプリのデバイス向け。CLIとMCPサーバーを備える。",
+  "features": [
+    "usbmon / USBPcapのキャプチャを解析",
+    "プロトコルの推定と根拠となるフレーム番号付きレポート",
+    "pyusbドライバの自動生成",
+    "合成デバイスによるデモと --try 検証",
+    "MCPサーバーとして利用可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "pip でusb-reaをインストール",
+      "デモコマンドで出力を確認",
+      "実機ではベンダーアプリ操作をラベル付けしてキャプチャ",
+      "reportとscaffoldで解析結果とドライバを生成"
+    ],
+    "code": "pip install usb-rea\nusb-rea demo --device fan\nusb-rea report lamp.pcapng -o report.md\nusb-rea scaffold lamp.pcapng -o lamp_driver.py"
+  },
+  "effects": [
+    "Windows専用の周辺機器をLinuxなどから制御する足掛かりになる",
+    "手作業のバイト解析の時間を短縮",
+    "根拠付きレポートで検証しやすい",
+    "オープンなドライバとして共有できる"
+  ],
+  "domains": [
+    {
+      "area": "周辺機器の相互運用",
+      "example": "ケースLCDやRGBコントローラのLinux対応"
+    },
+    {
+      "area": "ハードウェア解析",
+      "example": "独自プロトコルの調査記録"
+    },
+    {
+      "area": "OSS開発",
+      "example": "liquidctl向けデバイス情報の作成"
+    },
+    {
+      "area": "教育",
+      "example": "USBプロトコル解析の学習"
+    }
+  ],
+  "target_users": "ベンダー提供アプリしかない周辺機器の制御を自作したいエンジニア。",
+  "cautions": [
+    "アルファ版で、推定したプロトコルが実機と一致する保証はない",
+    "解析対象は自分が所有する機器のトラフィックのみとし、ベンダーコードは再配布しない",
+    "キャプチャにはsudoやカーネルモジュール(usbmon)が必要になる"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-23"
+}

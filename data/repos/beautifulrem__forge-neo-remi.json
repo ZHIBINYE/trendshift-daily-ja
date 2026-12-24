@@ -1,0 +1,58 @@
+{
+  "full_name": "beautifulrem/forge-neo-remi",
+  "title_ja": "React UIの高速AI画像生成ワークベンチ",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Forge NeoをベースにGradio UIをFastAPIとReactのWebアプリへ置き換えた画像生成環境。ディスクに保存されるジョブキューを持ち、最新のDiTモデルにも対応する。",
+  "features": [
+    "ライト/ダーク対応で日英切替のWebUI",
+    "並べ替え・一時停止できる永続ジョブキューとパイプライン",
+    "ギャラリー、ボード、履歴の系譜、画像比較",
+    "img2imgのレイヤー・マスク編集",
+    "拡張API（remi.ui）とREST/WebSocket API"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Git、Python 3.13、Node.jsを用意",
+      "最新リリースのタグを指定してクローン",
+      "webui.sh（Windowsは webui-user.bat）を起動",
+      "http://127.0.0.1:7860/ を開き、modelsにモデルを配置して選択"
+    ],
+    "code": "git clone --branch v0.1.0 https://github.com/beautifulrem/forge-neo-remi.git\ncd forge-neo-remi\n./webui.sh"
+  },
+  "effects": [
+    "再起動しても履歴や待機中ジョブが残る",
+    "大量生成をキューで管理できる",
+    "モデルごとの設定提案で試行錯誤が減る",
+    "従来の /sdapi/v1 APIが引き続き使える"
+  ],
+  "domains": [
+    {
+      "area": "イラスト・デザイン",
+      "example": "プロンプトやレシピを保存して量産"
+    },
+    {
+      "area": "ゲーム制作",
+      "example": "キャラ素材の生成と比較"
+    },
+    {
+      "area": "広告・クリエイティブ",
+      "example": "画像編集とマスク修正"
+    },
+    {
+      "area": "AI研究",
+      "example": "最新DiTモデルの比較検証"
+    }
+  ],
+  "target_users": "ローカルで画像生成AIを使い込みたいクリエイターや開発者。",
+  "cautions": [
+    "独立プロジェクトでv0.1.0はアルファ。Forge Neoの公式リリースではない",
+    "Gradio UI向けのサードパーティ拡張はそのままでは読み込めない",
+    "NVIDIA GPUまたはApple Silicon Macが前提。モデルによって非商用ライセンス（CC BY-NC等）に注意"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-23"
+}

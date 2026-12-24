@@ -1,0 +1,58 @@
+{
+  "full_name": "cloudspannerecosystem/spannercg",
+  "title_ja": "チーム共有のコードグラフをAIに提供",
+  "category": "AI開発ツール",
+  "summary_ja": "Google Cloud Spannerに共通のコードグラフを置き、チーム全員のAIコーディングエージェントが同じ情報を参照できるようにするツール。ソース、呼び出し経路、影響範囲を1回の問い合わせで取得できる。",
+  "features": [
+    "Spannerに公開した共有コードグラフ",
+    "基盤チーム用の setup / census / index / sync コマンド",
+    "エンジニア用のプラグインと connect",
+    "MCPサーバー経由でエージェントに接続",
+    "Spanner Omniによるローカル実行"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 22.16以降を用意",
+      "Claude Codeなどにプラグインを導入、またはCLIをインストール",
+      "connectでプロジェクトIDとインスタンスIDを指定して接続",
+      "reposで公開済みリポジトリを確認"
+    ],
+    "code": "claude plugin marketplace add cloudspannerecosystem/spannercg\nclaude plugin install spannercg@spannercg\nnpx -y @google-cloud/spannercg connect --project <PROJECT_ID> --instance <INSTANCE_ID>"
+  },
+  "effects": [
+    "ローカルでのインデックス作成が不要になる",
+    "未クローンのリポジトリでも呼び出し構造を調べられる",
+    "変更の影響範囲を素早く把握できる",
+    "チーム全員でエージェントの文脈を揃えられる"
+  ],
+  "domains": [
+    {
+      "area": "大規模開発組織",
+      "example": "多数のリポジトリにまたがる影響調査"
+    },
+    {
+      "area": "プラットフォームチーム",
+      "example": "全社コードグラフの一元的な管理"
+    },
+    {
+      "area": "コードレビュー",
+      "example": "変更の呼び出し元と波及範囲の確認"
+    },
+    {
+      "area": "新メンバーの立ち上げ",
+      "example": "未クローンのコードの仕組みを質問"
+    }
+  ],
+  "target_users": "AIエージェントに社内コードの文脈を持たせたい開発組織。",
+  "cautions": [
+    "共有利用にはGoogle Cloud Spannerのインスタンスと利用料金が必要",
+    "Spanner Omniでのローカル実行は単一マシンでの実験・開発向け",
+    "エージェントに設定やセットアップを任せる場合、実行内容を確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-23"
+}
