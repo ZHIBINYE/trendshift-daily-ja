@@ -1,0 +1,57 @@
+{
+  "full_name": "uumit-ai/dsh-uumit-remote",
+  "analyzed_at": "2026-12-25",
+  "title_ja": "DeepSeek HarnessをUUMit経由でリモート操作",
+  "category": "AI開発ツール",
+  "summary_ja": "DeepSeek Harness（DSH）のプラグイン。UUMitのクライアントを入れずに、手機や別のPCから自宅・職場PC上のDSHを開いて会話・端末・ファイル・設定を使える。本体は自分のプロセス内で動作し、ローカルにポートを開かない。",
+  "features": [
+    "サイドバーの「遠程访问」から接続",
+    "手機・別PCから同じDSHの画面を利用",
+    "アクセス権や招待・認可の管理",
+    "Web版・デスクトップ版の両方に対応",
+    "DSHの表示言語（中国語・英語）に追随"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 22.19以上とDSH（0.2.1-rc.2以上）を用意する",
+      "dsh plugin コマンドでプラグインを追加する",
+      "dsh web を再起動する",
+      "「遠程访问」からUUMitに接続し、表示されたURLをブラウザで開く"
+    ],
+    "code": "dsh plugin --profile web add dsh-uumit-remote"
+  },
+  "effects": [
+    "外出先からも自分の開発環境を操作できる",
+    "別途アプリをインストールせずに利用できる",
+    "アクセス権を管理しながら共有できる"
+  ],
+  "domains": [
+    {
+      "area": "個人開発",
+      "example": "外出先のスマホから長時間タスクの確認・指示"
+    },
+    {
+      "area": "リモートワーク",
+      "example": "自宅PCのDSH環境を職場から利用"
+    },
+    {
+      "area": "チーム支援",
+      "example": "招待機能で同僚に一時的に画面を共有"
+    },
+    {
+      "area": "運用保守",
+      "example": "端末・ファイル操作の遠隔確認"
+    }
+  ],
+  "target_users": "DeepSeek Harnessを使い、別の端末からも同じ環境を操作したい開発者。",
+  "cautions": [
+    "UUMitのアカウントが必要で、通信は外部サービス経由になる",
+    "遠隔からPCの端末やファイルを操作できるため、共有範囲と認可設定に注意",
+    "DSHの対応バージョンはCOMPATIBILITY.mdを確認"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

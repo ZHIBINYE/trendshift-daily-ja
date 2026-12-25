@@ -1,0 +1,58 @@
+{
+  "full_name": "Thysrael/Horizon",
+  "analyzed_at": "2026-12-25",
+  "title_ja": "AIが作る自分専用のニュースレーダー",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "興味のあるテーマに合わせて情報源を巡回し、AIで選別・要約した日次ブリーフィングを英語・中国語で生成するツール。対話式ウィザードで設定でき、GitHub Pagesでの公開にも対応する。",
+  "features": [
+    "関心キーワードに基づくニュース収集とAI評価",
+    "英語・中国語の日次ブリーフィング生成",
+    "対話式ウィザードによる設定",
+    "情報源の追加に対応",
+    "Dockerとオプション拡張に対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.11.5以上と uv を用意する",
+      "リポジトリを clone して uv sync を実行する",
+      "uv run horizon-wizard で関心テーマと設定を作る",
+      "uv run horizon で生成を実行する"
+    ],
+    "code": "git clone https://github.com/Thysrael/Horizon.git\ncd Horizon\nuv sync\nuv run horizon-wizard"
+  },
+  "effects": [
+    "情報収集の時間を短縮できる",
+    "関心に絞った要約で重要な話題を見落としにくい",
+    "毎日自動で更新・公開できる",
+    "多言語の要約を得られる"
+  ],
+  "domains": [
+    {
+      "area": "エンジニア",
+      "example": "技術ニュースの日次チェック"
+    },
+    {
+      "area": "リサーチ・調査",
+      "example": "特定分野の動向把握"
+    },
+    {
+      "area": "広報・企画",
+      "example": "競合や業界ニュースの収集"
+    },
+    {
+      "area": "個人の情報整理",
+      "example": "興味分野のキュレーション"
+    }
+  ],
+  "target_users": "大量のニュースを自動で選別・要約させたい個人やチーム。",
+  "cautions": [
+    "LLMのAPIキーと利用料が必要（ChatGPT購読でのサインイン方式にも対応）",
+    "AIの要約は誤りを含み得るため、重要な情報は原文を確認する",
+    "収集元サイトの利用規約に注意"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

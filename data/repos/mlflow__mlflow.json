@@ -1,0 +1,58 @@
+{
+  "full_name": "mlflow/mlflow",
+  "analyzed_at": "2026-12-25",
+  "title_ja": "エージェント・LLM・MLを扱うAIエンジニアリング基盤",
+  "category": "AI開発ツール",
+  "summary_ja": "エージェント、LLM、機械学習モデルのデバッグ・評価・監視・最適化を支えるオープンソースのプラットフォーム。トレーシング、評価、プロンプト管理、AI Gatewayを備え、セルフホストもできる。",
+  "features": [
+    "LLM・エージェントのトレーシング",
+    "評価とモニタリング",
+    "プロンプト管理と最適化",
+    "モデルとデータへのアクセスを管理するAI Gateway",
+    "Docker・Kubernetes・各クラウドでのセルフホスト"
+  ],
+  "how_to_use": {
+    "steps": [
+      "uvx で MLflow サーバーを起動する",
+      "Pythonで tracking URI を設定する",
+      "openai.autolog() などの自動ログを有効にする",
+      "UIでトレースと実験結果を確認する"
+    ],
+    "code": "uvx mlflow server\n\nimport mlflow\nmlflow.set_tracking_uri(\"http://localhost:5000\")\nmlflow.openai.autolog()"
+  },
+  "effects": [
+    "LLMアプリの内部動作を追跡し、原因調査を短縮できる",
+    "実験・モデル・プロンプトの履歴を一元管理できる",
+    "評価を継続的に回して品質を保てる",
+    "利用コストとモデルへのアクセスを統制しやすい"
+  ],
+  "domains": [
+    {
+      "area": "ML・データサイエンス",
+      "example": "実験管理とモデルレジストリ"
+    },
+    {
+      "area": "生成AIアプリ開発",
+      "example": "トレースと評価による品質改善"
+    },
+    {
+      "area": "エンタープライズIT",
+      "example": "AI Gatewayによるモデル利用の統制"
+    },
+    {
+      "area": "MLOps",
+      "example": "本番モデルのモニタリング"
+    }
+  ],
+  "target_users": "AIアプリやMLモデルを本番で運用・改善するエンジニアとチーム。",
+  "cautions": [
+    "本番ではサーバーのセルフホストや認証設計が必要",
+    "READMEのセットアップウィザードは curl でスクリプトを取得して実行する方式のため、内容を確認してから実行すること",
+    "トレースにプロンプトなどの機微情報が含まれ得る"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

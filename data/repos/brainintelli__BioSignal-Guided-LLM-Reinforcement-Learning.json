@@ -1,0 +1,57 @@
+{
+  "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
+  "analyzed_at": "2026-12-25",
+  "title_ja": "オルガノイド神経信号でLLMエージェントを誘導する研究",
+  "category": "研究・学術",
+  "summary_ja": "サバイバルゲームのLLMエージェントに、オフラインで再生したオルガノイドの神経活動を方策・価値ネットワークへ入力し、探索や生存行動が変わるかを調べた論文の再現用リポジトリ。同一シードで対照した実験を行っている。",
+  "features": [
+    "bioRxivプレプリントと、論文PDF",
+    "ゲームと学習のコード",
+    "対照実験の解析を再現するスクリプト",
+    "プレイ映像",
+    "研究成果物と生データへの案内"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.12を用意する",
+      "リポジトリ直下で smoke 解析を実行する",
+      "exploration 解析を実行する",
+      "docs/data-access.md の手順で生データを入手する"
+    ],
+    "code": "python -m src.reproduce smoke\npython -m src.reproduce exploration"
+  },
+  "effects": [
+    "論文の分析結果を自分の環境で再現できる",
+    "生体信号をAIエージェントに使う実験設計の参考になる",
+    "ゲーム環境と学習コードを研究に流用できる"
+  ],
+  "domains": [
+    {
+      "area": "神経科学・バイオ工学",
+      "example": "オルガノイド記録のAI応用の検討"
+    },
+    {
+      "area": "強化学習研究",
+      "example": "LLMエージェントの探索手法の比較"
+    },
+    {
+      "area": "ゲームAI",
+      "example": "生存ゲームでの行動評価"
+    },
+    {
+      "area": "学術研究",
+      "example": "対照実験の再現と追試"
+    }
+  ],
+  "target_users": "生体信号と強化学習・LLMエージェントの接点を研究する研究者。",
+  "cautions": [
+    "プレプリントでありピアレビュー前の成果",
+    "生データやモデルは別途入手が必要で、環境構築に手間がかかる",
+    "コードはMIT、論文はCC BY 4.0で条件が異なる"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

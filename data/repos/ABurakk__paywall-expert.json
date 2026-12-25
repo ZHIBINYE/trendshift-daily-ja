@@ -1,0 +1,58 @@
+{
+  "full_name": "ABurakk/paywall-expert",
+  "analyzed_at": "2026-12-25",
+  "title_ja": "ペイウォールと価格判断を支援するClaude Codeスキル",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "サブスクアプリのペイウォールや価格の変更を、出す・保留・戻すの三択で判定するClaude Codeスキル。同梱の計算スクリプトで損益分岐やサンプルサイズ、有意性を算出し、収益への影響を示す。",
+  "features": [
+    "A/Bテストの判定（SHIP / HOLD / ROLLBACK）",
+    "値上げで許容できる購入者の減少幅の計算",
+    "ペイウォールのスクリーンショット監査",
+    "市場ベンチマークとの比較",
+    "Appleのレビュー却下リスクの確認と判断ログ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Claude Codeでマーケットプレイスを追加する",
+      "プラグインをインストールする",
+      "新しいセッションを開始する",
+      "/paywall-expert の各コマンドに数値や画像を渡す"
+    ],
+    "code": "/plugin marketplace add adaptyteam/paywall-expert\n/plugin install paywall-expert@paywall-expert"
+  },
+  "effects": [
+    "コンバージョンではなくユーザー当たり純収益で判断できる",
+    "サンプル不足の段階での早計な意思決定を避けられる",
+    "価格・コピーの改善案を素早く得られる",
+    "過去の判断を記録し、同じテストの繰り返しを防げる"
+  ],
+  "domains": [
+    {
+      "area": "モバイルアプリ運営",
+      "example": "週額プランの値上げテストの判定"
+    },
+    {
+      "area": "プロダクトマネジメント",
+      "example": "ペイウォール改善の優先順位付け"
+    },
+    {
+      "area": "マーケティング",
+      "example": "広告費の許容範囲の試算"
+    },
+    {
+      "area": "アプリ審査対応",
+      "example": "App Review のリスク確認"
+    }
+  ],
+  "target_users": "サブスクアプリの収益改善を数字で判断したいプロダクト担当者や個人開発者。",
+  "cautions": [
+    "ベンチマークはApp Storeのみが対象で、地域別の値",
+    "計算にはPython 3.8以上が必要",
+    "Adapty社が提供し、運営元は無関係と明記されている。出力は参考情報として扱うこと"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

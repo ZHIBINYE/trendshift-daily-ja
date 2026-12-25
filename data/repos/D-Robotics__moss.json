@@ -1,0 +1,58 @@
+{
+  "full_name": "D-Robotics/moss",
+  "analyzed_at": "2026-12-25",
+  "title_ja": "完了条件を外部コマンドで判定するコーディングエージェント基盤",
+  "category": "AI開発ツール",
+  "summary_ja": "モデル・ツール・権限・セッションをまとめた、組み込み可能なcoding agent harness。--accept で渡した外部の検証コマンドが成功したときだけ PASS とする。SSHでRDK/Linux機器に接続する機能も持つ。",
+  "features": [
+    "外部の検証コマンドで合否を決める goal 実行",
+    "ファイル・パッチ・シェル・テストなど52個の内蔵ツール",
+    "SSHで実機を観察・同期・実行する14個のデバイスツール",
+    "TUI・REPL・ヘッドレスCLI・TypeScript SDK",
+    "MCP・skills・hooks・サブエージェントで拡張"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 22.19以上を用意する",
+      "npmでグローバルインストールする",
+      "moss setup でモデル提供元と認証情報を設定する",
+      "プロジェクトで moss を起動、または moss goal と --accept で目標を実行する"
+    ],
+    "code": "npm install -g @rdk-moss/agent@latest\nmoss setup\nmoss goal \"創建 hello.txt，内容为 MOSS_OK\" \\\n  --accept \"grep -qx MOSS_OK hello.txt\""
+  },
+  "effects": [
+    "モデルの自己申告ではなく実際の検証結果で完了を判定できる",
+    "失敗時の診断・修復・再開で長いタスクを続けやすい",
+    "実機デプロイまで一連の作業に組み込める",
+    "SDKで自社アプリへ組み込める"
+  ],
+  "domains": [
+    {
+      "area": "組み込み・ロボット開発",
+      "example": "RDK等の実機へのデプロイと動作検証"
+    },
+    {
+      "area": "CI・品質保証",
+      "example": "テスト合格を完了条件にした自動修正"
+    },
+    {
+      "area": "社内ツール開発",
+      "example": "SDKで独自のエージェントを構築"
+    },
+    {
+      "area": "インフラ運用",
+      "example": "複数機器の読み取り専用点検"
+    }
+  ],
+  "target_users": "受け入れ条件を明確にしたコード作業や実機作業をエージェントに任せたい開発者。",
+  "cautions": [
+    "シェル実行や実機操作が可能なため、権限・承認ポリシーに注意",
+    "モデル提供元のAPIキーと利用料が必要",
+    "主なドキュメントは中国語"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

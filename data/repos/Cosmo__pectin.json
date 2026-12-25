@@ -1,0 +1,56 @@
+{
+  "full_name": "Cosmo/pectin",
+  "analyzed_at": "2026-12-25",
+  "title_ja": "Raspberry Pi 5でmacOSを直接動かす",
+  "category": "その他",
+  "summary_ja": "Raspberry Pi 5・Compute Module 5・Pi 500+ 上で、仮想マシンなしにmacOSを直接起動する実験的プロジェクト。macOSは専用ドライブから起動し、ドライブを抜けば元に戻せる。Metalによる描画、デュアルディスプレイ、GPIOなどが動作する。",
+  "features": [
+    "VMなしでmacOSをRaspberry Piで起動",
+    "VideoCore VIIによるGPU描画（Metal）と最大120fps表示",
+    "2画面出力、Wi-Fi・Bluetooth・USB・GPIOに対応",
+    "専用ドライブ運用で元の環境に戻しやすい"
+  ],
+  "how_to_use": {
+    "steps": [
+      "対応ボードと、Apple siliconのMac、32GB以上の空きドライブを用意する",
+      "インストーラガイドを読む",
+      "Macで ./pectin-prepare を実行してドライブを作成する",
+      "ドライブをPiに接続して起動する（初回は約15分）"
+    ],
+    "code": "./pectin-prepare"
+  },
+  "effects": [
+    "手のひらサイズの機器でMacデスクトップを動かせる",
+    "GPIOなどPi特有の機能をmacOSから試せる",
+    "仮想化を使わず実機性能に近い環境で検証できる"
+  ],
+  "domains": [
+    {
+      "area": "ハードウェア実験",
+      "example": "GPIO・カメラを使った試作"
+    },
+    {
+      "area": "OS・低レイヤ研究",
+      "example": "ARM上でのmacOS起動の仕組みの学習"
+    },
+    {
+      "area": "教育・ホビー",
+      "example": "小型Mac環境の自作"
+    },
+    {
+      "area": "開発・検証",
+      "example": "macOS上のソフトの小型機での動作確認"
+    }
+  ],
+  "target_users": "Raspberry PiとmacOS内部に詳しく、実験を楽しめる上級ユーザー。",
+  "cautions": [
+    "実験的で、動作しない機能や不安定な部分がある（READMEの対応表を確認）",
+    "準備時にドライブ全体が消去されるため、専用ドライブを使うこと",
+    "macOSはAppleのライセンス条件に従い、Apple製のソフト・ハードの正規の利用範囲で使うこと"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}
