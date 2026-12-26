@@ -1,0 +1,61 @@
+{
+  "title_ja": "定数メモリで長文脈を扱うKVキャッシュ",
+  "category": "研究・学術",
+  "summary_ja": "長文脈 LLM の KV キャッシュを、線形増加ではなく有界（O(1)）のレジスタに置き換える研究実装（PyTorch と任意の Rust）。高速重み（Neocortex）と記号的な Hippocampus を組み合わせ、容量を超える場合は SPILL で安全側に倒す設計とされる。",
+  "features": [
+    "定数サイズの永続レジスタ（README では 27.19 MiB と主張）",
+    "Neocortex（高速重み LoRA）と Hippocampus（重要記号の保持）の併用",
+    "salience_mode の intrinsic（正規表現なし）と hybrid（プラグインあり）",
+    "ノイズゲートと、容量超過時に失敗として扱う SPILL 境界",
+    "CPU デモとベンチマーク、論文 PDF・LaTeX を同梱"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.10+ と PyTorch 2.2+ を用意する",
+      "pip install -e でリポジトリをインストールする",
+      "examples のクイックスタートを実行して固定メモリ動作を確認する",
+      "ベンチマークスクリプトを dry-run モードで実行し、GPU 版は gpu オプションで再現する"
+    ],
+    "code": "pip install -e \".[dev]\"\npython examples/quickstart_o1_memory.py\npython benchmarks/reproduce_o1_kvcache.py --mode dry-run --lengths 4096,16384"
+  },
+  "effects": [
+    "長文脈でも GPU メモリ使用量を一定に抑えられる（作者の報告値）",
+    "KV キャッシュ増加に伴う VRAM 不足を緩和できる可能性がある",
+    "容量超過時にエラーとして検知でき、誤答を抑える設計",
+    "研究者が手法を追試・拡張しやすい"
+  ],
+  "domains": [
+    {
+      "area": "LLM 推論基盤",
+      "example": "長文コンテキスト処理の VRAM 削減を検証する"
+    },
+    {
+      "area": "法務・契約レビュー",
+      "example": "長い契約書を一定メモリで処理する実験"
+    },
+    {
+      "area": "AI コーディングエージェント",
+      "example": "大規模リポジトリのコンテキスト保持を試す"
+    },
+    {
+      "area": "エッジ・マルチセッション提供",
+      "example": "セッションごとの状態を小さく保存・復元する"
+    }
+  ],
+  "target_users": "LLM 推論のメモリ効率を研究・検証する ML エンジニアや研究者。",
+  "cautions": [
+    "ライセンスは MITNC-1.0 で、商用利用が制限される可能性があるため条文を確認すること",
+    "性能数値は作者の報告であり、第三者による検証は確認できていない",
+    "作成から約 1 日の研究コードで、成熟度は低いと考えられる"
+  ],
+  "license": "MITNC-1.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成が 2026-12-25 で、スター約 670 の増加は 1 日分",
+      "README が非常に長い成果数値の羅列で始まり、誘導色が強い（ソースコードと論文は存在）"
+    ]
+  },
+  "full_name": "Symbolia-Assurance/hybrid-cls-v2",
+  "analyzed_at": "2026-12-26"
+}

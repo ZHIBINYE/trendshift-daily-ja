@@ -1,0 +1,57 @@
+{
+  "title_ja": "世界最大のオープンソースAIプロンプト集",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "旧 Awesome ChatGPT Prompts。コミュニティが共有するプロンプトを検索・収集でき、組織向けにセルフホストも可能なプロンプトライブラリ。書籍、子ども向け教材、ボットとチーム共有機能も提供する。",
+  "features": [
+    "ブラウザで閲覧・共有できるプロンプトライブラリ（prompts.chat）",
+    "prompts.csv と Hugging Face データセットとしても公開",
+    "セルフホスト用の npx セットアップとウィザード（ブランディング・認証など）",
+    "CLI、Claude Code プラグイン、MCP サーバー連携",
+    "ボットとボットチームの共有、インタラクティブなプロンプト書籍（17 言語）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "prompts.chat をブラウザで開き、目的のプロンプトを探してコピーする",
+      "自社用に運用する場合は npx で新しいライブラリを作成する",
+      "データベースは PostgreSQL を使う構成",
+      "Claude Code や MCP からも利用できる（README 参照）"
+    ],
+    "code": "npx prompts.chat new my-prompt-library\ncd my-prompt-library\n\n# 手動セットアップ\ngit clone https://github.com/f/prompts.chat.git\ncd prompts.chat\nnpm install && npm run setup"
+  },
+  "effects": [
+    "良いプロンプトの探索時間を短縮できる",
+    "社内でプロンプトを一元管理し、ノウハウを共有できる",
+    "書籍で体系的にプロンプト設計を学べる",
+    "MCP や CLI から開発ワークフローに組み込める"
+  ],
+  "domains": [
+    {
+      "area": "企業内 AI 活用",
+      "example": "部署別のプロンプト集をセルフホストして共有する"
+    },
+    {
+      "area": "教育",
+      "example": "授業でプロンプト設計の教材として使う（子ども向けコースあり）"
+    },
+    {
+      "area": "マーケティング・文書作成",
+      "example": "定型の文章生成プロンプトを再利用する"
+    },
+    {
+      "area": "AI 開発者",
+      "example": "プロンプトのデータセットを評価・学習に使う"
+    }
+  ],
+  "target_users": "日常的に生成 AI を使う個人から、社内プロンプトを管理したい組織まで。",
+  "cautions": [
+    "ユーザー投稿のプロンプトは品質が一様ではなく、機密情報を含む入力に使う場合は注意する",
+    "セルフホストには PostgreSQL と認証設定などの運用が必要"
+  ],
+  "license": "MIT（ソース）/ CC0 1.0（プロンプトデータ）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "full_name": "f/prompts.chat",
+  "analyzed_at": "2026-12-26"
+}

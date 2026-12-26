@@ -1,0 +1,61 @@
+{
+  "title_ja": "AIエージェントを一括管理するGUIクライアント",
+  "category": "AIエージェント",
+  "summary_ja": "Claude Code・Codex・pi などの AI エージェントをチャット形式で一覧し、どれが人の対応待ちかを知らせるハーネス兼 GUI クライアント（herdr 用）。macOS・Windows・Linux・iPhone・Android に対応し、独自のエージェント機能（各種モデル、スキル、MCP、内蔵ブラウザ、ローカルメモリ）も備える。",
+  "features": [
+    "Claude Code / Codex / pi の各エージェントをチャットとして表示",
+    "対応が必要なエージェントを通知し、PC やスマホから返答できる",
+    "主要モデルプロバイダ対応の独自エージェント（スキル・MCP・内蔵ブラウザ・ローカルメモリ）",
+    "デスクトップ（Go + Mygo）、iOS（SwiftUI）、Android（Kotlin）のネイティブアプリ",
+    "スマホとデスクトップをつなぐエンドツーエンド暗号化リレー"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README 記載の配布サイト（alma.now）から各 OS 用のインストーラ、Android APK、iPhone ベータ（TestFlight）を入手する",
+      "ソースから試す場合は Go、Node.js 22+、pnpm 10 を用意する",
+      "pnpm install と pnpm build:server でバックエンド（alma-server）をビルドする",
+      "desktop-native で go run . を実行するとデスクトップアプリが起動する"
+    ],
+    "code": "pnpm install\npnpm build:server\ncd desktop-native && go run ."
+  },
+  "effects": [
+    "複数の AI エージェントの進行状況を 1 か所で把握でき、確認漏れが減る",
+    "エージェントの承認待ちにスマホから即応でき、待ち時間を短縮",
+    "モデルやエージェントを切り替えても同じ画面で扱える",
+    "ローカルメモリにより過去のやり取りを再利用しやすい"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "複数の Claude Code / Codex セッションを並行で走らせ、承認や質問にだけ対応する"
+    },
+    {
+      "area": "個人開発・副業",
+      "example": "外出先のスマホからエージェントの作業を確認し指示を出す"
+    },
+    {
+      "area": "開発チームのツール整備",
+      "example": "社内でエージェント運用の統一 UI として試験導入する"
+    },
+    {
+      "area": "技術調査・自動化",
+      "example": "内蔵ブラウザと MCP を使った調査タスクを任せる"
+    }
+  ],
+  "target_users": "複数の AI コーディングエージェントを日常的に使い、状況管理を楽にしたい開発者。",
+  "cautions": [
+    "リポジトリ作成から約 1 日で急増したスターのため、インストーラは公式サイト（alma.now）由来かを確認してから実行すること",
+    "各モデルプロバイダの API キーや有料契約が必要になると考えられる",
+    "マルチプラットフォームの新しいプロジェクトで、成熟度は未知数"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成が 2026-12-24 で、1 日でスターが約 3,900 増加",
+      "インストーラは外部サイト（alma.now）からのダウンロード形式（ソースコード自体は公開されている）"
+    ]
+  },
+  "full_name": "yetone/alma",
+  "analyzed_at": "2026-12-26"
+}

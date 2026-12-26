@@ -1,0 +1,57 @@
+{
+  "title_ja": "エージェント向けの簡潔コード実践",
+  "category": "AI開発ツール",
+  "summary_ja": "NVIDIA Research による「nano」な AI コーディング手法のツール群。簡潔なコードを最初から書かせるスキル（nano-skill）、既存リポジトリを簡素化し挙動を検証する nanolize、コードから映画を作る Code2Video を含む。",
+  "features": [
+    "nano-coding スキル：エージェントに無駄の少ないコードを書かせる",
+    "nanolize：既存リポジトリを簡素化し、残したい挙動を検証する",
+    "Nano Code2Video スキル：単一エージェントが 3D シーン・カメラ・音声をコードで作る",
+    "Nano Code2Video ハーネス：Slurm クラスタ上で複数エージェントが Blender シーンを制作・レンダリング",
+    "Claude Code、Codex、Gemini、Cursor など各エージェントのスキルディレクトリに対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリを取得し、使いたいスキル（nano-coding、nano-code2video）を選ぶ",
+      "エージェントの skills ディレクトリにコピーする",
+      "映像制作ハーネスは Slurm・GPU・Blender 4.5 などの要件を確認し、site.json を設定する",
+      "まず CPU スモークテストで動作を確認してから本番を実行する"
+    ],
+    "code": "mkdir -p ~/.claude/skills/nano-coding\ncp nano-skill/SKILL.md ~/.claude/skills/nano-coding/\nmkdir -p ~/.claude/skills/nano-code2video\ncp -R nano-code2video/skill/. ~/.claude/skills/nano-code2video/"
+  },
+  "effects": [
+    "エージェントが生成するコード量を抑え、保守しやすくなる",
+    "既存コードの簡素化を、挙動検証付きで安全に進められる",
+    "ブリーフ（文章）から映像を作る制作工程を自動化できる",
+    "トークンコストの見える化により、運用の計画が立てやすい"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "AI 生成コードの肥大化を防ぎ、レビュー負荷を下げる"
+    },
+    {
+      "area": "レガシー改修",
+      "example": "既存リポジトリを簡素化して保守コストを減らす"
+    },
+    {
+      "area": "映像・広告制作",
+      "example": "手続き的な 3D 映像をコードから生成する"
+    },
+    {
+      "area": "AI 研究",
+      "example": "マルチエージェント制作の検証事例として参照する"
+    }
+  ],
+  "target_users": "AI コーディングエージェントのコード品質を上げたい開発者や、エージェントによる映像制作を研究したい人。",
+  "cautions": [
+    "映像ハーネスは Slurm・GPU 4 基・有料モデル契約が前提で、README の例でも高額な費用が示されている",
+    "実行すると有料のモデルセッションが始まるコマンドがあるため、見積もりを確認すること"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "full_name": "NVlabs/nanolize",
+  "analyzed_at": "2026-12-26"
+}
