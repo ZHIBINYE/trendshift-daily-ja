@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-26",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "fursonek/smooth",
+      "slug": "fursonek__smooth",
+      "github_url": "https://github.com/fursonek/smooth",
+      "trendshift_url": "https://trendshift.io/repositories/432697",
+      "language": "Rust",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "stars": 6005,
+      "forks": 588,
+      "stars_gained": 3483,
+      "forks_gained": 356,
+      "score": 24788,
+      "created_at": "2026-12-24T22:29:12Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 2,
+      "full_name": "anomalyco/bloodshot",
+      "slug": "anomalyco__bloodshot",
+      "github_url": "https://github.com/anomalyco/bloodshot",
+      "trendshift_url": "https://trendshift.io/repositories/433627",
+      "language": "Objective-C",
+      "description": "A code-first film studio written in Blood",
+      "stars": 2804,
+      "forks": 99,
+      "stars_gained": 2519,
+      "forks_gained": 90,
+      "score": 15282,
+      "created_at": "2026-12-25T22:13:37Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 3,
+      "full_name": "Thysrael/Horizon",
+      "slug": "Thysrael__Horizon",
+      "github_url": "https://github.com/Thysrael/Horizon",
+      "trendshift_url": "https://trendshift.io/repositories/22864",
+      "language": "Python",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "stars": 19486,
+      "forks": 2817,
+      "stars_gained": 1563,
+      "forks_gained": 28,
+      "score": 12562,
+      "created_at": "2026-02-20T08:22:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "Panniantong/Agent-Reach",
+      "slug": "Panniantong__Agent-Reach",
+      "github_url": "https://github.com/Panniantong/Agent-Reach",
+      "trendshift_url": "https://trendshift.io/repositories/24387",
+      "language": "Python",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 125054,
+      "forks": 12130,
+      "stars_gained": 1457,
+      "forks_gained": 4,
+      "score": 11664,
+      "created_at": "2026-02-24T02:10:24Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "context-dot-dev/blood-browser",
+      "slug": "context-dot-dev__blood-browser",
+      "github_url": "https://github.com/context-dot-dev/blood-browser",
+      "trendshift_url": "https://trendshift.io/repositories/433629",
+      "language": "JavaScript",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 1998,
+      "forks": 117,
+      "stars_gained": 1882,
+      "forks_gained": 115,
+      "score": 11497,
+      "created_at": "2026-12-25T22:36:33Z",
+      "tags": [
+        "Browser automation"
+      ],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "anomalyco/blood",
+      "slug": "anomalyco__blood",
+      "github_url": "https://github.com/anomalyco/blood",
+      "trendshift_url": "https://trendshift.io/repositories/411221",
+      "language": "",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "stars": 13520,
+      "forks": 514,
+      "stars_gained": 2053,
+      "forks_gained": 87,
+      "score": 7757,
+      "created_at": "2026-12-12T01:26:58Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "kalil0321/reverse-api-engineer",
+      "slug": "kalil0321__reverse-api-engineer",
+      "github_url": "https://github.com/kalil0321/reverse-api-engineer",
+      "trendshift_url": "https://trendshift.io/repositories/19283",
+      "language": "Python",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "stars": 12766,
+      "forks": 1101,
+      "stars_gained": 1371,
+      "forks_gained": 13,
+      "score": 7522,
+      "created_at": "2025-12-23T14:04:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "slug": "arezoumarita2-spec__ai-image-video-generators-no-filter",
+      "github_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "trendshift_url": "https://trendshift.io/repositories/433756",
+      "language": "",
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "stars": 1985,
+      "forks": 1,
+      "stars_gained": 1227,
+      "forks_gained": 0,
+      "score": 7362,
+      "created_at": "2026-12-24T08:52:02Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 9,
+      "full_name": "yetone/alma",
+      "slug": "yetone__alma",
+      "github_url": "https://github.com/yetone/alma",
+      "trendshift_url": "https://trendshift.io/repositories/432568",
+      "language": "Go",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "stars": 6120,
+      "forks": 968,
+      "stars_gained": 1314,
+      "forks_gained": 181,
+      "score": 7277,
+      "created_at": "2026-12-24T12:09:19Z",
+      "tags": [
+        "AI agent",
+        "AI coding assistant"
+      ],
+      "social": []
+    },
+    {
+      "rank": 10,
+      "full_name": "HeyPuter/everything",
+      "slug": "HeyPuter__everything",
+      "github_url": "https://github.com/HeyPuter/everything",
+      "trendshift_url": "https://trendshift.io/repositories/304148",
+      "language": "JavaScript",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "stars": 12220,
+      "forks": 1306,
+      "stars_gained": 880,
+      "forks_gained": 5,
+      "score": 7050,
+      "created_at": "2026-10-13T16:18:22Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "jualatikah/rob",
+      "slug": "jualatikah__rob",
+      "github_url": "https://github.com/jualatikah/rob",
+      "trendshift_url": "https://trendshift.io/repositories/433434",
+      "language": "CSS",
+      "description": "",
+      "stars": 1049,
+      "forks": 0,
+      "stars_gained": 850,
+      "forks_gained": 0,
+      "score": 6800,
+      "created_at": "2026-12-23T14:07:35Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 12,
+      "full_name": "thesysdev/openui",
+      "slug": "thesysdev__openui",
+      "github_url": "https://github.com/thesysdev/openui",
+      "trendshift_url": "https://trendshift.io/repositories/22357",
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "stars": 26721,
+      "forks": 2118,
+      "stars_gained": 799,
+      "forks_gained": 13,
+      "score": 6418,
+      "created_at": "2024-12-02T10:40:06Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "thisnick/agent-wechat",
+      "slug": "thisnick__agent-wechat",
+      "github_url": "https://github.com/thisnick/agent-wechat",
+      "trendshift_url": "https://trendshift.io/repositories/202471",
+      "language": "Rust",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 1402,
+      "forks": 369,
+      "stars_gained": 721,
+      "forks_gained": 72,
+      "score": 5925,
+      "created_at": "2026-02-01T10:54:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "slug": "nextlevelbuilder__ui-ux-pro-max-skill",
+      "github_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "trendshift_url": "https://trendshift.io/repositories/15781",
+      "language": "Python",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 172933,
+      "forks": 18823,
+      "stars_gained": 1239,
+      "forks_gained": 12,
+      "score": 5880,
+      "created_at": "2025-11-30T11:36:31Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "pingdotgg/t3os",
+      "slug": "pingdotgg__t3os",
+      "github_url": "https://github.com/pingdotgg/t3os",
+      "trendshift_url": "https://trendshift.io/repositories/433433",
+      "language": "Python",
+      "description": "An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+      "stars": 1301,
+      "forks": 88,
+      "stars_gained": 684,
+      "forks_gained": 47,
+      "score": 5601,
+      "created_at": "2026-12-21T09:14:37Z",
+      "tags": [
+        "AI coding assistant"
+      ],
+      "social": []
+    },
+    {
+      "rank": 16,
+      "full_name": "openai/openai-live-esp32",
+      "slug": "openai__openai-live-esp32",
+      "github_url": "https://github.com/openai/openai-live-esp32",
+      "trendshift_url": "https://trendshift.io/repositories/424338",
+      "language": "C",
+      "description": "Experimental Live API SDK for ESP32-S3 with a Waveshare voice app. Not officially supported by OpenAI.",
+      "stars": 836,
+      "forks": 90,
+      "stars_gained": 677,
+      "forks_gained": 63,
+      "score": 5542,
+      "created_at": "2026-10-05T23:37:16Z",
+      "tags": [
+        "Voice agent",
+        "Embedded"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "HuhDept/WinRust",
+      "slug": "HuhDept__WinRust",
+      "github_url": "https://github.com/HuhDept/WinRust",
+      "trendshift_url": "https://trendshift.io/repositories/364300",
+      "language": "Rust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 16206,
+      "forks": 965,
+      "stars_gained": 1428,
+      "forks_gained": 77,
+      "score": 5540,
+      "created_at": "2026-11-17T14:27:06Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "gelenmedya/rustyfiles",
+      "slug": "gelenmedya__rustyfiles",
+      "github_url": "https://github.com/gelenmedya/rustyfiles",
+      "trendshift_url": "https://trendshift.io/repositories/346358",
+      "language": "Rust",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "stars": 23200,
+      "forks": 1411,
+      "stars_gained": 1224,
+      "forks_gained": 58,
+      "score": 5492,
+      "created_at": "2026-11-07T19:58:59Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "xirtus/Mapsynth",
+      "slug": "xirtus__Mapsynth",
+      "github_url": "https://github.com/xirtus/Mapsynth",
+      "trendshift_url": "https://trendshift.io/repositories/424323",
+      "language": "Rust",
+      "description": "mathematically better textures",
+      "stars": 734,
+      "forks": 40,
+      "stars_gained": 668,
+      "forks_gained": 36,
+      "score": 5417,
+      "created_at": "2026-12-18T20:26:34Z",
+      "tags": [
+        "Game engine"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "slug": "0x0funky__agent-sprite-forge",
+      "github_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "trendshift_url": "https://trendshift.io/repositories/42911",
+      "language": "Python",
+      "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "stars": 7978,
+      "forks": 780,
+      "stars_gained": 625,
+      "forks_gained": 12,
+      "score": 5024,
+      "created_at": "2026-04-23T20:52:52Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "NVlabs/nanolize",
+      "slug": "NVlabs__nanolize",
+      "github_url": "https://github.com/NVlabs/nanolize",
+      "trendshift_url": "https://trendshift.io/repositories/401371",
+      "language": "Python",
+      "description": "Start nano. Stay nano. https://discord.com/invite/dfVuTAB4GD",
+      "stars": 3628,
+      "forks": 266,
+      "stars_gained": 632,
+      "forks_gained": 43,
+      "score": 4952,
+      "created_at": "2026-12-04T16:03:58Z",
+      "tags": [
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "ccch1mneyyy/dsh-Go",
+      "slug": "ccch1mneyyy__dsh-Go",
+      "github_url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "trendshift_url": "https://trendshift.io/repositories/319451",
+      "language": "Dart",
+      "description": "dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 79869,
+      "forks": 3445,
+      "stars_gained": 2320,
+      "forks_gained": 101,
+      "score": 4864,
+      "created_at": "2026-10-25T08:09:52Z",
+      "tags": [
+        "AI chat"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "rysana-os/ftlc",
+      "slug": "rysana-os__ftlc",
+      "github_url": "https://github.com/rysana-os/ftlc",
+      "trendshift_url": "https://trendshift.io/repositories/433637",
+      "language": "C++",
+      "description": "FTLC is a C and C++ compiler",
+      "stars": 744,
+      "forks": 49,
+      "stars_gained": 758,
+      "forks_gained": 45,
+      "score": 4633,
+      "created_at": "2026-12-25T16:00:50Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "pingdotgg/t3code",
+      "slug": "pingdotgg__t3code",
+      "github_url": "https://github.com/pingdotgg/t3code",
+      "trendshift_url": "https://trendshift.io/repositories/22711",
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 113265,
+      "forks": 20550,
+      "stars_gained": 1106,
+      "forks_gained": 28,
+      "score": 4609,
+      "created_at": "2026-02-08T23:46:22Z",
+      "tags": [
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "alibaba/open-code-review",
+      "slug": "alibaba__open-code-review",
+      "github_url": "https://github.com/alibaba/open-code-review",
+      "trendshift_url": "https://trendshift.io/repositories/41087",
+      "language": "Go",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": 61848,
+      "forks": 5419,
+      "stars_gained": 616,
+      "forks_gained": 10,
+      "score": 4529,
+      "created_at": "2026-05-18T02:16:36Z",
+      "tags": [
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    }
+  ]
+}

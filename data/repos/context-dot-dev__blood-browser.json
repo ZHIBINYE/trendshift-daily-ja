@@ -1,0 +1,56 @@
+{
+  "full_name": "context-dot-dev/blood-browser",
+  "title_ja": "1ファイル26MBの自作ヘッドレスブラウザ",
+  "category": "データ・スクレイピング",
+  "summary_ja": "Blood言語でゼロから書かれた、Chromium非搭載のヘッドレスブラウザ。スクレイピングと自動化向けで、HTML／Markdown取得、スクリーンショット、Playwright・Puppeteer・Selenium・MCPからの接続に1ファイルで対応する。",
+  "features": [
+    "HTMLやMarkdownの取得をCLIで実行",
+    "スクリーンショット取得",
+    "Playwright／Puppeteer／Selenium互換の接続",
+    "MCPサーバーとして利用可能",
+    "Linux・macOS・Windows(x64)対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "OSに応じたインストーラでバイナリを導入（Windowsは配布の install.ps1 を確認してから実行）",
+      "blood-browser html で対象URLのHTMLを取得",
+      "必要に応じてローカルのAPI（127.0.0.1:9222）を起動し自動化ツールから接続"
+    ],
+    "code": "curl -fsSL https://raw.githubusercontent.com/context-dot-dev/blood-browser/main/install.sh | sh\nnpx -y @context-dot-dev/blood-browser html example.com"
+  },
+  "effects": [
+    "Chromiumを入れずに軽量なスクレイピング環境を構築",
+    "既存のPlaywrightなどのスクリプトを流用しやすい",
+    "MCP経由でAIエージェントにWeb取得機能を付与"
+  ],
+  "domains": [
+    {
+      "area": "データ収集",
+      "example": "ページをMarkdown化して分析用に蓄積"
+    },
+    {
+      "area": "AIエージェント",
+      "example": "MCP経由でエージェントにブラウジングさせる"
+    },
+    {
+      "area": "Webテスト",
+      "example": "スクリーンショット比較による表示確認"
+    },
+    {
+      "area": "CI/CD",
+      "example": "軽量バイナリをコンテナに同梱して自動処理"
+    }
+  ],
+  "target_users": "軽量なヘッドレスブラウザでスクレイピングやエージェント連携を行いたい開発者。",
+  "cautions": [
+    "独自実装のため、実在サイトでのChromiumとの互換性は事前検証が必要と考えられる",
+    "Windows版はAVX2が必要",
+    "対象サイトの利用規約やrobots.txtを守って使うこと"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-27"
+}

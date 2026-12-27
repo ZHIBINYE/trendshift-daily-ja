@@ -1,0 +1,57 @@
+{
+  "full_name": "alibaba/open-code-review",
+  "title_ja": "AIコードレビューCLI（Alibaba発）",
+  "category": "AI開発ツール",
+  "summary_ja": "Alibaba社内のAIコードレビュー支援として使われてきたものをOSS化したCLI。Gitの差分をLLMエージェントに渡し、ファイル全体の読み込みやコード検索も使って、行単位の構造化コメントを生成する。",
+  "features": [
+    "git差分のレビュー（ブランチ・コミット指定）",
+    "ocr scan によるリポジトリ・ディレクトリ全体の監査",
+    "決定的パイプラインとLLMエージェントのハイブリッド構成",
+    "NPE・スレッド安全性・XSS・SQLインジェクション等の多言語ルール",
+    "OpenAI・Anthropic互換のモデル設定"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npmでCLIを導入",
+      "ocr config でプロバイダーとモデルを設定",
+      "ocr review でレビュー（--from/--to/--commit指定可）",
+      "ocr scan で全体を監査",
+      "session で中断したレビューを再開"
+    ],
+    "code": "npm install -g @alibaba-group/open-code-review\nocr config provider\nocr config model\nocr review --from main"
+  },
+  "effects": [
+    "レビュー待ち時間を短縮",
+    "行単位の指摘で修正箇所が明確",
+    "差分が無いコードベースの把握・監査も可能"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発チーム",
+      "example": "PR作成前にローカルで自動レビュー"
+    },
+    {
+      "area": "セキュリティ監査",
+      "example": "未知のコードをscanで確認"
+    },
+    {
+      "area": "CI/CD",
+      "example": "ブランチ間差分をパイプラインでレビュー"
+    },
+    {
+      "area": "OSS運営",
+      "example": "外部PRの一次チェック"
+    }
+  ],
+  "target_users": "LLMを活用してコードレビューを効率化したい開発チーム。",
+  "cautions": [
+    "LLMのAPIキーと利用料金が必要。コード内容が外部モデルへ送信される",
+    "指摘は誤検出の可能性があるため、人のレビューを置き換えず補助として使う"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-27"
+}

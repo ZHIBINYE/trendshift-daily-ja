@@ -1,0 +1,58 @@
+{
+  "full_name": "thisnick/agent-wechat",
+  "title_ja": "AIエージェントから使えるWeChat代替",
+  "category": "AIエージェント",
+  "summary_ja": "公式アプリを起動せずにWeChatをデスクトップ・CLI・HTTP API・AIエージェント(OpenClaw)から操作できるオープンソースのクライアント。Rust製で、WeChat for Linuxの実装をベースにしている。",
+  "features": [
+    "デスクトップアプリ、wx CLI、HTTP/WebSocket APIが同一バックエンドを共有",
+    "DM・グループ・写真/動画・音声・Moments・お気に入りなどに対応",
+    "OpenClawプラグインでAIエージェントと連携",
+    "Rust／WebAssembly／Node.jsから使えるwechat-protocolクレート",
+    "公式Linuxプロファイルの読み書きに対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "GitHub Releasesからインストーラを入手、またはnpmでCLIを導入",
+      "wx serve でデーモンを起動",
+      "wx auth login でスマホ承認によりサインイン",
+      "wx chats list／wx messages send などで操作",
+      "音声・動画にはデーモン側にFFmpegが必要"
+    ],
+    "code": "npm install -g --allow-scripts=@agent-wechat/cli @agent-wechat/cli\nwx serve\nwx auth login\nwx chats list"
+  },
+  "effects": [
+    "WeChat業務をスクリプトやエージェントで自動化",
+    "GUI操作やRPAに頼らない安定した連携",
+    "メッセージ受信をイベントストリームで処理"
+  ],
+  "domains": [
+    {
+      "area": "カスタマーサポート",
+      "example": "問い合わせをAIが一次対応し担当者へ引き継ぎ"
+    },
+    {
+      "area": "中国向けマーケティング",
+      "example": "グループへの告知配信を自動化"
+    },
+    {
+      "area": "個人の生産性",
+      "example": "チャット履歴やお気に入りの検索・整理"
+    },
+    {
+      "area": "開発者向け",
+      "example": "WeChat連携ボットをAPI経由で構築"
+    }
+  ],
+  "target_users": "WeChatをプログラムやAIエージェントから扱いたい開発者・運用担当者。",
+  "cautions": [
+    "非公式クライアントであり、WeChatの利用規約に抵触したりアカウント制限を受けたりする可能性があると考えられる",
+    "自分のアカウントのみに使い、他人のメッセージを無断で処理しない",
+    "個人情報を含むチャットを扱うためAPIトークンの管理に注意"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-27"
+}

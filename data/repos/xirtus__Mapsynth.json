@@ -1,0 +1,58 @@
+{
+  "full_name": "xirtus/Mapsynth",
+  "title_ja": "数式から育てるPBRテクスチャ生成",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "写真スキャンを配布する代わりに、樹皮や岩、落ち葉などの表面が形成される過程をシミュレーションし、アルベド・法線・ラフネス・高さのマップを生成するRust製ツール。READMEでは4素材が92KBのコードで生成でき、1024²で約2.8秒としている。",
+  "features": [
+    "樹皮・岩肌・森の地面・泥などをシード指定で生成",
+    "アルベド／OpenGL法線／ラフネス／高さのマップを出力",
+    "512〜4k以上の解像度でタイル可能",
+    "参照スキャンとの比較(ab)・フィット機能",
+    "Rustライブラリとしても利用可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Rust環境を用意しリポジトリを取得",
+      "gen コマンドで素材を生成",
+      "list で用意されたプリセットを確認",
+      "preset で単体素材を Poly Haven 形式の名前で出力",
+      "必要なら ab で参照スキャンと比較"
+    ],
+    "code": "cargo run --release -- gen --out out/ [--size 2048] [--seed 7] [--mats bark,rock_face]\ncargo run --release -- list\ncargo run --release -- preset pine_bark --size 2048 --out out/"
+  },
+  "effects": [
+    "テクスチャ素材の容量を大幅に削減",
+    "シードごとにバリエーションを無限に作成",
+    "生成時に解像度を自由に選べる"
+  ],
+  "domains": [
+    {
+      "area": "ゲーム開発",
+      "example": "起動時に地面・岩・樹皮を生成して容量を節約"
+    },
+    {
+      "area": "3DCG制作",
+      "example": "PBRマテリアルのバリエーションを素早く用意"
+    },
+    {
+      "area": "手続き型アセット",
+      "example": "シードでのバラつき違いを大量に作成"
+    },
+    {
+      "area": "研究",
+      "example": "物理モデルに基づくテクスチャ生成の検証"
+    }
+  ],
+  "target_users": "写真スキャンに頼らずPBRテクスチャを生成したいゲーム・CG開発者。",
+  "cautions": [
+    "READMEのスキャン比較は作者による測定で、見た目の再現度は用途ごとに確認が必要",
+    "旧名Matsynthからの改名で、MatSynthデータセットとは無関係",
+    "ライセンスはREADME抜粋では確認できなかった"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-27"
+}

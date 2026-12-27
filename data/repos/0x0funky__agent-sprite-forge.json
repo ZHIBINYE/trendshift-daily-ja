@@ -1,0 +1,57 @@
+{
+  "full_name": "0x0funky/agent-sprite-forge",
+  "title_ja": "1枚絵からゲーム用スプライト一式",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "Claude Code・Codex・Grok・Antigravity向けのエージェントスキル集。マスター画像から動作ごとの動画を作り、決定的なPythonツールでスプライトシートや透過PNG、GIFに仕上げる。v1.0ではHTML1枚で遊べるボス戦・横スクロール・俯瞰マップも作れる。",
+  "features": [
+    "プロンプトから2Dスプライトシート・マップ・透過PNG・GIFを生成",
+    "動作ごとの動画クリップを検査・補正・ループ化・パッケージ化",
+    "Godot、Aseprite、Webゲーム向けに出力",
+    "HD-2Dボス戦などの完成ゲームを単一HTMLで作成",
+    "壊れたフレームのみ再生成"
+  ],
+  "how_to_use": {
+    "steps": [
+      "使うエージェント（Claude Code／Codex／Grok／Antigravity）を選ぶ",
+      "Claude Codeはプラグインマーケットプレイスから追加、他はリポジトリをcloneしてインストーラを実行",
+      "依存ライブラリをpipで導入",
+      "エージェントに作りたいキャラクターや動作を依頼"
+    ],
+    "code": "claude plugin marketplace add 0x0funky/agent-sprite-forge --sparse .claude-plugin skills\ngit clone https://github.com/0x0funky/agent-sprite-forge.git\npython -m pip install -r requirements.txt\npython tools/install_skills.py --apply --host codex"
+  },
+  "effects": [
+    "スプライト制作の工数を大きく短縮",
+    "動作ごとの品質検査で素材の破綻を減らす",
+    "ゲームエンジンに取り込める形式で出力"
+  ],
+  "domains": [
+    {
+      "area": "インディーゲーム開発",
+      "example": "主人公の歩行・攻撃アニメ一式を短時間で用意"
+    },
+    {
+      "area": "ゲームジャム",
+      "example": "短期間でプロトタイプの素材を量産"
+    },
+    {
+      "area": "教育",
+      "example": "ゲーム制作授業の素材作成"
+    },
+    {
+      "area": "SNS・映像",
+      "example": "ゲーム画面の動画をページから録画して投稿"
+    }
+  ],
+  "target_users": "AIエージェントを使って2Dゲーム素材を効率的に作りたい個人開発者・小規模チーム。",
+  "cautions": [
+    "生成画像・動画は各モデル提供元の規約の対象で、権利のないキャラクターを模倣しない",
+    "画像・動画生成サービスの利用料金が別途かかると考えられる",
+    "READMEが非常に長く機能が多いため、まず小さく試す"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-27"
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "openai/openai-live-esp32",
+  "title_ja": "ESP32向けOpenAI Live音声SDK",
+  "category": "AI開発ツール",
+  "summary_ja": "ESP32-S3搭載ボードでOpenAI Live APIを使った音声アシスタントを作るための実験的SDK。C製の移植可能なプロトコルライブラリとESP-IDF用WebRTC/Opusアダプタ、各種ボード向けサンプルを含む。公式サポート外のプロトタイプ。",
+  "features": [
+    "Liveセッション・イベント処理のポータブルCライブラリ",
+    "ESP-IDF向けWebRTC／Opusアダプタ",
+    "Waveshare・M5Stack CoreS3などのデバイス例",
+    "カメラ入力やサーボ対応のサンプル（StackChanなど）",
+    "QEMU向けのプロトコルテスト"
+  ],
+  "how_to_use": {
+    "steps": [
+      "対応ボードとESP-IDF環境を用意",
+      "core integration guide を読み、アダプタを初期化",
+      "Wi-Fi接続後に live_esp32_start() を呼ぶ",
+      "マイク・スピーカーのコールバックでPCM音声を受け渡し",
+      "デバイス例をビルドして書き込み"
+    ],
+    "code": "idf.py -C examples/protocol_smoke set-target esp32s3 build merge-bin"
+  },
+  "effects": [
+    "クラウド音声モデルを安価な組み込み機器で動かせる",
+    "音声ガジェットの試作期間を短縮",
+    "実機サンプルを参考に統合方法を把握"
+  ],
+  "domains": [
+    {
+      "area": "IoT・ガジェット",
+      "example": "卓上の音声アシスタント端末を試作"
+    },
+    {
+      "area": "教育",
+      "example": "ロボットや小型デバイスで対話学習を体験"
+    },
+    {
+      "area": "ホビー・メイカー",
+      "example": "カメラ付き対話ロボットの製作"
+    },
+    {
+      "area": "プロトタイピング",
+      "example": "音声UIの検証用ハードウェア"
+    }
+  ],
+  "target_users": "ESP32で音声AIデバイスを試作したい組み込み開発者・メイカー。",
+  "cautions": [
+    "OpenAI非公式サポートの実験的プロジェクトで、安定性や保守の保証が無い",
+    "OpenAI APIキーと利用料金が必要と考えられる。キーは端末に埋め込まず管理する",
+    "対応ボードが限定される"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-27"
+}

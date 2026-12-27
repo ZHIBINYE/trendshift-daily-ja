@@ -1,0 +1,52 @@
+{
+  "full_name": "pingdotgg/t3os",
+  "title_ja": "AIエージェント専用のヘッドレスOS",
+  "category": "インフラ・DevOps",
+  "summary_ja": "余ったPCをAIエージェント専用マシンに変える、Ubuntu 26.04ベースのスクリプト群。作者自身が「早期アルファ」「雑」と明記しており、権限エラーやコマンド差異を減らしてエージェントが動きやすい環境を作る。",
+  "features": [
+    "Ubuntuに手を加えたエージェント向けヘッドレス環境",
+    "コーディングエージェントが手順書(PLAYBOOK)に従って導入を代行",
+    "複数マシンを自分のエージェント群として運用",
+    "スクリーンショット取得など権限周りを事前整備"
+  ],
+  "how_to_use": {
+    "steps": [
+      "余っているPCを用意（ディスクは全消去される）",
+      "自分のPCでT3 Code・Claude Code・Codexなどのエージェントを開く",
+      "READMEのコマンドを貼り付け、setup/PLAYBOOK.md に従う",
+      "提示された計画を確認し承認、USB作成・接続までを実施"
+    ],
+    "code": "curl -fsSL -o ~/t3os.tar.gz https://github.com/pingdotgg/t3os/releases/latest/download/t3os.tar.gz && mkdir ~/t3os && tar xzf ~/t3os.tar.gz -C ~ && rm ~/t3os.tar.gz"
+  },
+  "effects": [
+    "エージェントの権限エラーやツール不足を減らせる（作者は約70%減と主張）",
+    "sudoパスワード入力などの手作業を削減",
+    "古いPCを専用エージェント基盤として再利用"
+  ],
+  "domains": [
+    {
+      "area": "個人開発",
+      "example": "古いPCを常時稼働のコーディングエージェント機にする"
+    },
+    {
+      "area": "スタートアップ",
+      "example": "並列エージェントを複数マシンに分散"
+    },
+    {
+      "area": "研究・検証",
+      "example": "エージェントの自律実行環境を隔離して試す"
+    }
+  ],
+  "target_users": "複数台のマシンでAIエージェントを動かしたい、リスクを理解した上級開発者。",
+  "cautions": [
+    "導入先のディスクを全消去し、元のシステムやファイルは復元できない",
+    "早期アルファで、作者が保守性・信頼性を保証しないと明記",
+    "エージェントにコマンド実行権限を与えるため、実行前に計画とPLAYBOOKを必ず確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-27"
+}
