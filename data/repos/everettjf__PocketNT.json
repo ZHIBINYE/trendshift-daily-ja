@@ -1,0 +1,61 @@
+{
+  "full_name": "everettjf/PocketNT",
+  "title_ja": "Android上でWindowsを直接動かす",
+  "category": "インフラ・DevOps",
+  "summary_ja": "Android 上で Windows の ARM64 プログラムを仮想マシンなしで直接動かす、ユーザーモードの NT カーネル。x64 プログラムも Windows 11 for Arm の変換機構で実行できるとうたう。",
+  "features": [
+    "VM・変換・JIT なしで ARM64 プログラムを実行",
+    "Windows 11 の変換機構 Prism による x64 対応",
+    "スタートメニューやエクスプローラー等のシェル",
+    "Edge・Firefox・VS Code・LibreOffice などの動作実績",
+    "スマートフォンのファイルをドライブとして利用"
+  ],
+  "how_to_use": {
+    "steps": [
+      "arm64 で Android 12 以上、空き約 13GB の端末を用意",
+      "Releases から APK を入手して開く",
+      "アプリで Download and install を選び、Microsoft のサーバーから Windows を取得",
+      "詳細は docs/install.md を参照"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "スマートフォンで Windows アプリを利用できる",
+    "PC なしで Windows 環境を試せる",
+    "ARM64 アプリを高速に動かせる",
+    "OS 内部の学習・研究の題材になる"
+  ],
+  "domains": [
+    {
+      "area": "モバイル活用",
+      "example": "外出先で Windows 用のオフィス・開発ツールを使う"
+    },
+    {
+      "area": "OS 研究",
+      "example": "NT カーネルの互換実装を学ぶ"
+    },
+    {
+      "area": "開発",
+      "example": "Windows 用ツールを手元端末で試す"
+    },
+    {
+      "area": "教育",
+      "example": "Windows の仕組みの学習"
+    }
+  ],
+  "target_users": "Android 端末で Windows ソフトを動かしたい上級ユーザー・OS 好きの開発者。",
+  "cautions": [
+    "Windows 11 のライセンスが別途必要",
+    "README によると検証は Pixel 10 Pro のみで、動かないプログラムも多い",
+    "32bit（x86）プログラムは動かない"
+  ],
+  "license": "GPL-3.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から 2 日ほどで約 700 スター増と急増している（HackerNews 等で話題になった可能性もある）",
+      "導入は Releases の APK を端末にインストールする形式で、署名・配布元の確認が必要"
+    ]
+  },
+  "analyzed_at": "2026-12-28"
+}

@@ -1,0 +1,483 @@
+{
+  "date": "2026-12-27",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "HeyPuter/everything",
+      "slug": "HeyPuter__everything",
+      "github_url": "https://github.com/HeyPuter/everything",
+      "trendshift_url": "https://trendshift.io/repositories/304148",
+      "language": "JavaScript",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "stars": 14272,
+      "forks": 1408,
+      "stars_gained": 2038,
+      "forks_gained": 47,
+      "score": 16398,
+      "created_at": "2026-10-13T16:18:22Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "slug": "User-fpj__-NSFW-AI-Image-Video-Generator",
+      "github_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "trendshift_url": "https://trendshift.io/repositories/434628",
+      "language": "",
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "stars": 2567,
+      "forks": 4,
+      "stars_gained": 1887,
+      "forks_gained": 1,
+      "score": 15098,
+      "created_at": "2026-12-26T18:25:56Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": []
+    },
+    {
+      "rank": 3,
+      "full_name": "fursonek/smooth",
+      "slug": "fursonek__smooth",
+      "github_url": "https://github.com/fursonek/smooth",
+      "trendshift_url": "https://trendshift.io/repositories/432697",
+      "language": "Rust",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "stars": 8542,
+      "forks": 800,
+      "stars_gained": 2443,
+      "forks_gained": 185,
+      "score": 14814,
+      "created_at": "2026-12-24T22:29:12Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 4,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 26138,
+      "forks": 4574,
+      "stars_gained": 1738,
+      "forks_gained": 39,
+      "score": 13987,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "Panniantong/Agent-Reach",
+      "slug": "Panniantong__Agent-Reach",
+      "github_url": "https://github.com/Panniantong/Agent-Reach",
+      "trendshift_url": "https://trendshift.io/repositories/24387",
+      "language": "Python",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 126535,
+      "forks": 12243,
+      "stars_gained": 1514,
+      "forks_gained": 9,
+      "score": 12130,
+      "created_at": "2026-02-24T02:10:24Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "anomalyco/bloodshot",
+      "slug": "anomalyco__bloodshot",
+      "github_url": "https://github.com/anomalyco/bloodshot",
+      "trendshift_url": "https://trendshift.io/repositories/433627",
+      "language": "Objective-C",
+      "description": "A code-first film studio written in Blood",
+      "stars": 4486,
+      "forks": 181,
+      "stars_gained": 1628,
+      "forks_gained": 68,
+      "score": 11423,
+      "created_at": "2026-12-25T22:13:37Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 7,
+      "full_name": "Thysrael/Horizon",
+      "slug": "Thysrael__Horizon",
+      "github_url": "https://github.com/Thysrael/Horizon",
+      "trendshift_url": "https://trendshift.io/repositories/22864",
+      "language": "Python",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "stars": 20918,
+      "forks": 2961,
+      "stars_gained": 1424,
+      "forks_gained": 26,
+      "score": 11039,
+      "created_at": "2026-02-20T08:22:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "jualatikah/rob",
+      "slug": "jualatikah__rob",
+      "github_url": "https://github.com/jualatikah/rob",
+      "trendshift_url": "https://trendshift.io/repositories/433434",
+      "language": "CSS",
+      "description": "",
+      "stars": 2390,
+      "forks": 2,
+      "stars_gained": 1207,
+      "forks_gained": 2,
+      "score": 9660,
+      "created_at": "2026-12-23T14:07:35Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 9,
+      "full_name": "Excellencedicanyon/External-Rob-Run-Renz",
+      "slug": "Excellencedicanyon__External-Rob-Run-Renz",
+      "github_url": "https://github.com/Excellencedicanyon/External-Rob-Run-Renz",
+      "trendshift_url": "https://trendshift.io/repositories/433858",
+      "language": "",
+      "description": "",
+      "stars": 2403,
+      "forks": 5,
+      "stars_gained": 1173,
+      "forks_gained": 3,
+      "score": 9390,
+      "created_at": "2026-08-21T15:00:55Z",
+      "tags": [
+        "Game"
+      ],
+      "social": []
+    },
+    {
+      "rank": 10,
+      "full_name": "anomalyco/blood",
+      "slug": "anomalyco__blood",
+      "github_url": "https://github.com/anomalyco/blood",
+      "trendshift_url": "https://trendshift.io/repositories/411221",
+      "language": "",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "stars": 16020,
+      "forks": 624,
+      "stars_gained": 2565,
+      "forks_gained": 88,
+      "score": 8972,
+      "created_at": "2026-12-12T01:26:58Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "context-dot-dev/blood-browser",
+      "slug": "context-dot-dev__blood-browser",
+      "github_url": "https://github.com/context-dot-dev/blood-browser",
+      "trendshift_url": "https://trendshift.io/repositories/433629",
+      "language": "JavaScript",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 3241,
+      "forks": 183,
+      "stars_gained": 1210,
+      "forks_gained": 53,
+      "score": 8523,
+      "created_at": "2026-12-25T22:36:33Z",
+      "tags": [
+        "Browser automation"
+      ],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "slug": "ThornMinister31__Lossless-Scaling-Desktop",
+      "github_url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+      "trendshift_url": "https://trendshift.io/repositories/433748",
+      "language": "HTML",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "stars": 1640,
+      "forks": 0,
+      "stars_gained": 1015,
+      "forks_gained": 0,
+      "score": 8120,
+      "created_at": "2026-12-26T08:38:17Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 13,
+      "full_name": "thisnick/agent-wechat",
+      "slug": "thisnick__agent-wechat",
+      "github_url": "https://github.com/thisnick/agent-wechat",
+      "trendshift_url": "https://trendshift.io/repositories/202471",
+      "language": "Rust",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 2388,
+      "forks": 907,
+      "stars_gained": 961,
+      "forks_gained": 194,
+      "score": 8081,
+      "created_at": "2026-02-01T10:54:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "Violetvasolve52/lossless-scaling",
+      "slug": "Violetvasolve52__lossless-scaling",
+      "github_url": "https://github.com/Violetvasolve52/lossless-scaling",
+      "trendshift_url": "https://trendshift.io/repositories/433291",
+      "language": "HTML",
+      "description": "Lossless Scaling 2026 automated deployment pipeline for seamless local workstation environment adaptation and optimization.",
+      "stars": 1556,
+      "forks": 0,
+      "stars_gained": 1002,
+      "forks_gained": 0,
+      "score": 8016,
+      "created_at": "2026-06-10T18:04:02Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 15,
+      "full_name": "chaonengluo1999-prog/mmrt",
+      "slug": "chaonengluo1999-prog__mmrt",
+      "github_url": "https://github.com/chaonengluo1999-prog/mmrt",
+      "trendshift_url": "https://trendshift.io/repositories/434921",
+      "language": "Python",
+      "description": "This study addresses research questions related to iFLYTEK and has received encouragement from a Turing Award laureate.",
+      "stars": 5180,
+      "forks": 120,
+      "stars_gained": 1268,
+      "forks_gained": 0,
+      "score": 7608,
+      "created_at": "2026-11-03T10:21:42Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 16,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "slug": "0x0funky__agent-sprite-forge",
+      "github_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "trendshift_url": "https://trendshift.io/repositories/42911",
+      "language": "Python",
+      "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "stars": 8877,
+      "forks": 814,
+      "stars_gained": 917,
+      "forks_gained": 7,
+      "score": 7350,
+      "created_at": "2026-04-23T20:52:52Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "slug": "arezoumarita2-spec__ai-image-video-generators-no-filter",
+      "github_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "trendshift_url": "https://trendshift.io/repositories/433756",
+      "language": "",
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "stars": 2915,
+      "forks": 5,
+      "stars_gained": 880,
+      "forks_gained": 1,
+      "score": 7042,
+      "created_at": "2026-12-24T08:52:02Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": []
+    },
+    {
+      "rank": 18,
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "slug": "LiteLoaderCC__LiteloaderCC",
+      "github_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "trendshift_url": "https://trendshift.io/repositories/434630",
+      "language": "JavaScript",
+      "description": "Fuck Claude! (╬▔皿▔)╯",
+      "stars": 887,
+      "forks": 96,
+      "stars_gained": 854,
+      "forks_gained": 81,
+      "score": 6995,
+      "created_at": "2026-12-23T04:35:10Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 19,
+      "full_name": "opendatalab/MinerU",
+      "slug": "opendatalab__MinerU",
+      "github_url": "https://github.com/opendatalab/MinerU",
+      "trendshift_url": "https://trendshift.io/repositories/11174",
+      "language": "Python",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 87085,
+      "forks": 7423,
+      "stars_gained": 849,
+      "forks_gained": 3,
+      "score": 6798,
+      "created_at": "2024-02-29T08:52:34Z",
+      "tags": [
+        "Document parsing"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "rysana-os/ftlc",
+      "slug": "rysana-os__ftlc",
+      "github_url": "https://github.com/rysana-os/ftlc",
+      "trendshift_url": "https://trendshift.io/repositories/433637",
+      "language": "C++",
+      "description": "FTLC is a C and C++ compiler",
+      "stars": 1585,
+      "forks": 87,
+      "stars_gained": 755,
+      "forks_gained": 32,
+      "score": 6134,
+      "created_at": "2026-12-25T16:00:50Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "sergebulaev/linkedin-skills",
+      "slug": "sergebulaev__linkedin-skills",
+      "github_url": "https://github.com/sergebulaev/linkedin-skills",
+      "trendshift_url": "https://trendshift.io/repositories/86047",
+      "language": "Python",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "stars": 7962,
+      "forks": 1198,
+      "stars_gained": 763,
+      "forks_gained": 5,
+      "score": 6114,
+      "created_at": "2026-04-14T16:35:45Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "HuhDept/WinRust",
+      "slug": "HuhDept__WinRust",
+      "github_url": "https://github.com/HuhDept/WinRust",
+      "trendshift_url": "https://trendshift.io/repositories/364300",
+      "language": "Rust",
+      "description": "Windows shell replacement in Rust: taskbar, file manager, NTFS search, task manager, disk cleaner. One installer exe.",
+      "stars": 17802,
+      "forks": 1048,
+      "stars_gained": 1574,
+      "forks_gained": 59,
+      "score": 5986,
+      "created_at": "2026-11-17T14:27:06Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "RogueJouninTower/gta-6-density",
+      "slug": "RogueJouninTower__gta-6-density",
+      "github_url": "https://github.com/RogueJouninTower/gta-6-density",
+      "trendshift_url": "https://trendshift.io/repositories/432814",
+      "language": "",
+      "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+      "stars": 897,
+      "forks": 1,
+      "stars_gained": 729,
+      "forks_gained": 0,
+      "score": 5832,
+      "created_at": "2026-06-10T17:54:47Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 24,
+      "full_name": "DensitySparkComply/valorant-menu",
+      "slug": "DensitySparkComply__valorant-menu",
+      "github_url": "https://github.com/DensitySparkComply/valorant-menu",
+      "trendshift_url": "https://trendshift.io/repositories/432211",
+      "language": "HTML",
+      "description": "Valorant 2026 pre-configured environment for seamless desktop software utility deployment on professional workstations.",
+      "stars": 1324,
+      "forks": 0,
+      "stars_gained": 703,
+      "forks_gained": 0,
+      "score": 5624,
+      "created_at": "2026-06-10T17:37:26Z",
+      "tags": [
+        "Game"
+      ],
+      "social": []
+    },
+    {
+      "rank": 25,
+      "full_name": "everettjf/PocketNT",
+      "slug": "everettjf__PocketNT",
+      "github_url": "https://github.com/everettjf/PocketNT",
+      "trendshift_url": "https://trendshift.io/repositories/433678",
+      "language": "C++",
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "stars": 1233,
+      "forks": 68,
+      "stars_gained": 689,
+      "forks_gained": 32,
+      "score": 5582,
+      "created_at": "2026-12-26T01:02:34Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    }
+  ]
+}

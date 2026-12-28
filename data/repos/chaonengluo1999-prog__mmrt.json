@@ -1,0 +1,60 @@
+{
+  "full_name": "chaonengluo1999-prog/mmrt",
+  "title_ja": "手話映像を文章に翻訳するシステム",
+  "category": "研究・学術",
+  "summary_ja": "手話の映像から手話単語列（Gloss）を認識し、LLM で中国語の文章へ翻訳、音声合成で読み上げる研究プロジェクト。表面筋電を使う助聴ウェアラブル構想にも言及する。",
+  "features": [
+    "ResNet18+GCN による視覚特徴抽出と BiLSTM・CTC 復号",
+    "DeepSeek を使う三段階の翻訳",
+    "音声合成による読み上げ",
+    "Vite + React の Web 画面",
+    "評価スクリプトと設計・API ドキュメント"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Python 3.9 以上を用意",
+      "README の手順で Python 依存パッケージを導入",
+      "フロントエンドは npm install",
+      "評価スクリプトまたはバックエンドを起動"
+    ],
+    "code": "pip install torch torchvision torchaudio\npip install opencv-python numpy pyyaml fastapi uvicorn edge-tts openai\nnpm install\npython scripts/evaluate_mmrt.py --no-llm\npython backend/main.py"
+  },
+  "effects": [
+    "手話から文章への変換を自動化",
+    "聴覚障害者との対話支援の研究に使える",
+    "評価スクリプトで認識性能を再現・比較できる"
+  ],
+  "domains": [
+    {
+      "area": "福祉・アクセシビリティ",
+      "example": "手話通訳を補助する試作の土台にする"
+    },
+    {
+      "area": "研究・学術",
+      "example": "手話認識モデルの評価・比較"
+    },
+    {
+      "area": "ウェアラブル",
+      "example": "筋電・映像融合の構想検討の参考にする"
+    },
+    {
+      "area": "教育",
+      "example": "手話学習支援アプリの試作"
+    }
+  ],
+  "target_users": "手話認識や福祉向けAIを研究・試作する開発者。",
+  "cautions": [
+    "README の精度指標や「著名研究者の激励」の記述は、第三者による検証を確認できない",
+    "DeepSeek 等の外部 LLM を呼ぶため API キーが必要になると考えられる",
+    "README は中国語が中心"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "オーナー名が「語＋数字＋prog」型で使い捨てアカウントに見える",
+      "説明文が「チューリング賞受賞者の激励」など権威付けに偏り、実績の裏付けが確認できない"
+    ]
+  },
+  "analyzed_at": "2026-12-28"
+}

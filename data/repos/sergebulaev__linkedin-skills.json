@@ -1,0 +1,58 @@
+{
+  "full_name": "sergebulaev/linkedin-skills",
+  "title_ja": "LinkedIn運用を支援する12スキル",
+  "category": "AIエージェント",
+  "summary_ja": "Claude Code と Codex で使える LinkedIn 向けスキル集。投稿やコメントの作成、フィード分析、投稿リズムの設計をターミナルから支援する。",
+  "features": [
+    "人間らしい LinkedIn 投稿の作成",
+    "目立つコメントの作成",
+    "フィードの分析",
+    "投稿頻度の設計",
+    "Apify・Publora 連携（任意）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Claude Code でマーケットプレイスを追加",
+      "プラグインをインストール",
+      "LinkedIn の依頼をすると該当スキルが起動",
+      "自動投稿や画像生成は任意で API キーを設定"
+    ],
+    "code": "/plugin marketplace add sergebulaev/linkedin-skills\n/plugin install linkedin-skills@linkedin-skills"
+  },
+  "effects": [
+    "投稿案づくりの時間を短縮",
+    "文体のばらつきを抑えられる",
+    "反応を見ながら改善しやすくなる",
+    "承認フロー付きで誤投稿を防ぎやすい"
+  ],
+  "domains": [
+    {
+      "area": "創業者・経営者",
+      "example": "個人発信の下書きと投稿計画を作る"
+    },
+    {
+      "area": "BtoBマーケティング",
+      "example": "リード獲得向けの投稿案を量産する"
+    },
+    {
+      "area": "採用広報",
+      "example": "社員の発信を支援する"
+    },
+    {
+      "area": "個人ブランディング",
+      "example": "コメント戦略の改善"
+    }
+  ],
+  "target_users": "LinkedIn で継続的に発信する個人・小規模チーム。",
+  "cautions": [
+    "自動投稿やデータ取得は LinkedIn の規約や外部サービスの利用条件に注意",
+    "Apify・Publora 等の連携は別途アカウントやキーが必要",
+    "生成文は投稿前に必ず人が確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-28"
+}

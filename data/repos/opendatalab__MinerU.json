@@ -1,0 +1,58 @@
+{
+  "full_name": "opendatalab/MinerU",
+  "title_ja": "複雑な文書をLLM向けに変換",
+  "category": "データ・スクレイピング",
+  "summary_ja": "PDF や Office 文書を、LLM やエージェントで扱いやすい Markdown / JSON に変換するオープンソースツール。OCR・表・数式・図の抽出に対応する。",
+  "features": [
+    "PDF・Office 文書の Markdown / JSON 変換",
+    "スキャン文書の OCR",
+    "表・数式・図の抽出",
+    "CLI・Web UI・HTTP API",
+    "NVIDIA・AMD・Intel GPU や Apple Silicon での高速化"
+  ],
+  "how_to_use": {
+    "steps": [
+      "uv をインストールし、Python 3.12 の仮想環境を作る",
+      "mineru パッケージを導入",
+      "CLI で文書を指定して変換",
+      "必要に応じて Web UI 版を導入"
+    ],
+    "code": "pip install uv\nuv venv .mineru --python 3.12\nuv pip install -U \"mineru>=4.0,<5\""
+  },
+  "effects": [
+    "文書の読み込み前処理を自動化",
+    "RAG 用データの整備時間を短縮",
+    "表や数式を構造化して取り出せる",
+    "クラウド送信なしで社内文書を処理できる"
+  ],
+  "domains": [
+    {
+      "area": "社内ナレッジ",
+      "example": "PDF 資料を RAG の検索対象に変換"
+    },
+    {
+      "area": "研究・学術",
+      "example": "論文の表・数式を抽出して整理"
+    },
+    {
+      "area": "金融・法務",
+      "example": "契約書や決算資料を構造化"
+    },
+    {
+      "area": "AI開発",
+      "example": "学習データ用の文書コーパス作成"
+    }
+  ],
+  "target_users": "大量の文書を LLM に渡せる形へ変換したい開発者・データ担当者。",
+  "cautions": [
+    "ライセンスは Apache 2.0 を基にした独自条件付きで、商用利用前に LICENSE.md の確認が必要",
+    "高速化には GPU を使えるが、環境により導入手順が異なる",
+    "変換精度は文書の種類に左右されると考えられる"
+  ],
+  "license": "MinerU Open Source License（Apache 2.0 ベース）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-28"
+}
