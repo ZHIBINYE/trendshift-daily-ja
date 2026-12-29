@@ -1,0 +1,58 @@
+{
+  "full_name": "notinferred/keypaste",
+  "title_ja": "AIエージェント承認付きローカル秘密情報管理",
+  "category": "セキュリティ",
+  "summary_ja": "KeePass(KDBX)ファイルを保管庫にするローカルの秘密情報マネージャ。パスワードやAPIキーを一元管理し、AIエージェントがキーを使う際はユーザーの承認またはルールで許可する。アカウント不要。",
+  "features": [
+    "自分のKeePassファイルを保管庫として利用（KeePassXC互換）",
+    "Chrome/Edge/Firefox拡張でログインとワンタイムコードを入力",
+    "dev/staging/productionのキーを比較し .env を生成",
+    "回数や期限付きの共有リンク",
+    "Claude Code・Codex・Cursor等からの要求を承認／拒否し、ログに記録"
+  ],
+  "how_to_use": {
+    "steps": [
+      "公式サイトまたはパッケージ管理ツールでインストール",
+      "KeePass形式の保管庫を作成または既存ファイルを開く",
+      "ブラウザ拡張を追加",
+      "AIツールを接続し、キーの利用許可ルールを設定"
+    ],
+    "code": "brew install --cask notinferred/keypaste/keypaste"
+  },
+  "effects": [
+    "平文の .env にキーを置くリスクを低減",
+    "AIエージェントが使える秘密情報を限定",
+    "アクセスの履歴をローカルで確認",
+    "ベンダー依存なしで保管庫を保有"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "AIエージェントに開発用キーのみ許可し本番キーは遮断"
+    },
+    {
+      "area": "個人利用",
+      "example": "パスワードとAPIキーの一元管理"
+    },
+    {
+      "area": "チーム共有",
+      "example": "期限付きリンクでログイン情報を渡す"
+    },
+    {
+      "area": "SRE・インフラ",
+      "example": "環境別のキーを整理して .env を生成"
+    }
+  ],
+  "target_users": "AIコーディングエージェントを使いつつ、秘密情報の管理を自分で握りたい開発者。",
+  "cautions": [
+    "AGPL-3.0ライセンス",
+    "「Always allow」等の許可ルールは過剰に広げない",
+    "Windows/Linuxの導入手順はREADME内のリンク先（docs/install.md）で確認する"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-28"
+}

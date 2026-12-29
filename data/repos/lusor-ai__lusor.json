@@ -1,0 +1,58 @@
+{
+  "full_name": "lusor-ai/lusor",
+  "title_ja": "実機スマホをAIエージェントが操作",
+  "category": "AIエージェント",
+  "summary_ja": "実際のiPhone/Androidアプリを、ClaudeやCursorなどのAIや、コード（@lusor/sdk、npx lusor-ai）から操作・スクレイピングできる基盤。手元の端末またはクラウドスマホを使う。「スマホ版Firecrawl」を掲げる。",
+  "features": [
+    "ローカルのAndroid/iPhoneをCLIから操作",
+    "リモートMCPでClaude・ChatGPT・Cursorなどと接続",
+    "決まった操作は phone.* スクリプト、画面変化時はAIエージェントに切替",
+    "ChromeにPlaywrightをCDP接続",
+    "Kit/App Skillsをエージェントに導入"
+  ],
+  "how_to_use": {
+    "steps": [
+      "手元のAndroid（adb）かiPhone（Mac+Xcode等）を用意",
+      "npx lusor-ai でローカルCLIを実行",
+      "またはMCPサーバにAIアプリを接続",
+      "SDKを使う場合はAPIキーを作成して導入"
+    ],
+    "code": "npx lusor-ai\nnpx skills add lusor-ai/lusor\nnpm install @lusor/sdk"
+  },
+  "effects": [
+    "シミュレータでは扱えない実アプリの自動操作・データ取得",
+    "スマホ上の定型業務をスクリプト化",
+    "AIエージェントに実機操作を任せる"
+  ],
+  "domains": [
+    {
+      "area": "モバイルQA",
+      "example": "実アプリでの回帰テスト自動化"
+    },
+    {
+      "area": "データ収集",
+      "example": "アプリ内情報の構造化取得"
+    },
+    {
+      "area": "業務自動化",
+      "example": "スマホアプリ上の定型作業をエージェントに任せる"
+    },
+    {
+      "area": "AI開発",
+      "example": "エージェントのスマホ操作能力の検証"
+    }
+  ],
+  "target_users": "モバイルアプリの自動操作やデータ取得をAIで行いたい開発者・QA担当。",
+  "cautions": [
+    "対象アプリの利用規約やスクレイピング可否を確認し、権限のあるアカウント・端末でのみ使う",
+    "クラウドスマホは有料（READMEでは1台月額$40）でアカウントが必要",
+    "iPhoneのローカル利用にはMacとXcodeが必要",
+    "ベンチマーク値は製品版のもので、OSS版は未計測"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-28"
+}

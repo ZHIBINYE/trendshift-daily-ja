@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-28",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "Panniantong/Agent-Reach",
+      "slug": "Panniantong__Agent-Reach",
+      "github_url": "https://github.com/Panniantong/Agent-Reach",
+      "trendshift_url": "https://trendshift.io/repositories/24387",
+      "language": "Python",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "stars": 128524,
+      "forks": 12390,
+      "stars_gained": 1970,
+      "forks_gained": 36,
+      "score": 15832,
+      "created_at": "2026-02-24T02:10:24Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "dkaraush/tinyasr",
+      "slug": "dkaraush__tinyasr",
+      "github_url": "https://github.com/dkaraush/tinyasr",
+      "trendshift_url": "https://trendshift.io/repositories/360123",
+      "language": "HTML",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "stars": 3104,
+      "forks": 229,
+      "stars_gained": 1947,
+      "forks_gained": 106,
+      "score": 15788,
+      "created_at": "2026-11-09T11:36:19Z",
+      "tags": [
+        "Speech to text"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 28091,
+      "forks": 4937,
+      "stars_gained": 1981,
+      "forks_gained": 40,
+      "score": 14837,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "slug": "0x0funky__agent-sprite-forge",
+      "github_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "trendshift_url": "https://trendshift.io/repositories/42911",
+      "language": "Python",
+      "description": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
+      "stars": 10608,
+      "forks": 885,
+      "stars_gained": 1736,
+      "forks_gained": 24,
+      "score": 13936,
+      "created_at": "2026-04-23T20:52:52Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "anomalyco/blood",
+      "slug": "anomalyco__blood",
+      "github_url": "https://github.com/anomalyco/blood",
+      "trendshift_url": "https://trendshift.io/repositories/411221",
+      "language": "C",
+      "description": "A stupidly fast language for building anything.",
+      "stars": 19837,
+      "forks": 827,
+      "stars_gained": 3676,
+      "forks_gained": 154,
+      "score": 13269,
+      "created_at": "2026-12-12T01:26:58Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "slug": "LiteLoaderCC__LiteloaderCC",
+      "github_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "trendshift_url": "https://trendshift.io/repositories/434630",
+      "language": "JavaScript",
+      "description": "Fuck Claude! (╬▔皿▔)╯",
+      "stars": 2419,
+      "forks": 263,
+      "stars_gained": 1496,
+      "forks_gained": 134,
+      "score": 12236,
+      "created_at": "2026-12-23T04:35:10Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "HeyPuter/everything",
+      "slug": "HeyPuter__everything",
+      "github_url": "https://github.com/HeyPuter/everything",
+      "trendshift_url": "https://trendshift.io/repositories/304148",
+      "language": "JavaScript",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "stars": 16056,
+      "forks": 1603,
+      "stars_gained": 1695,
+      "forks_gained": 110,
+      "score": 11933,
+      "created_at": "2026-10-13T16:18:22Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "Thysrael/Horizon",
+      "slug": "Thysrael__Horizon",
+      "github_url": "https://github.com/Thysrael/Horizon",
+      "trendshift_url": "https://trendshift.io/repositories/22864",
+      "language": "Python",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+      "stars": 22553,
+      "forks": 3095,
+      "stars_gained": 1639,
+      "forks_gained": 29,
+      "score": 11023,
+      "created_at": "2026-02-20T08:22:45Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "gary23w/f-ck_data_brokers",
+      "slug": "gary23w__f-ck_data_brokers",
+      "github_url": "https://github.com/gary23w/f-ck_data_brokers",
+      "trendshift_url": "https://trendshift.io/repositories/380888",
+      "language": "Python",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
+      "stars": 13997,
+      "forks": 990,
+      "stars_gained": 1419,
+      "forks_gained": 74,
+      "score": 9961,
+      "created_at": "2026-11-26T17:53:07Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 10,
+      "full_name": "opendatalab/MinerU",
+      "slug": "opendatalab__MinerU",
+      "github_url": "https://github.com/opendatalab/MinerU",
+      "trendshift_url": "https://trendshift.io/repositories/11174",
+      "language": "Python",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "stars": 88222,
+      "forks": 7473,
+      "stars_gained": 1148,
+      "forks_gained": 13,
+      "score": 9210,
+      "created_at": "2024-02-29T08:52:34Z",
+      "tags": [
+        "Document parsing"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "thisnick/agent-wechat",
+      "slug": "thisnick__agent-wechat",
+      "github_url": "https://github.com/thisnick/agent-wechat",
+      "trendshift_url": "https://trendshift.io/repositories/202471",
+      "language": "Rust",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 3413,
+      "forks": 1362,
+      "stars_gained": 1063,
+      "forks_gained": 195,
+      "score": 8894,
+      "created_at": "2026-02-01T10:54:54Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "KrisWuli006/k-graph-saas",
+      "slug": "KrisWuli006__k-graph-saas",
+      "github_url": "https://github.com/KrisWuli006/k-graph-saas",
+      "trendshift_url": "https://trendshift.io/repositories/419182",
+      "language": "Python",
+      "description": "Multi-tenant knowledge graph SaaS. Upload docs → LLM extracts entities & relations → Neo4j + Milvus → query with vector + graph retrieval. Self-hosted via Docker. 上传文档自动构建知识图谱。",
+      "stars": 1928,
+      "forks": 82,
+      "stars_gained": 980,
+      "forks_gained": 43,
+      "score": 7926,
+      "created_at": "2026-12-10T00:58:14Z",
+      "tags": [
+        "RAG"
+      ],
+      "social": []
+    },
+    {
+      "rank": 13,
+      "full_name": "anomalyco/bloodshot",
+      "slug": "anomalyco__bloodshot",
+      "github_url": "https://github.com/anomalyco/bloodshot",
+      "trendshift_url": "https://trendshift.io/repositories/433627",
+      "language": "Objective-C",
+      "description": "A code-first film studio written in Blood",
+      "stars": 5830,
+      "forks": 308,
+      "stars_gained": 1330,
+      "forks_gained": 80,
+      "score": 7546,
+      "created_at": "2026-12-25T22:13:37Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 14,
+      "full_name": "canaone-ca/canada-one",
+      "slug": "canaone-ca__canada-one",
+      "github_url": "https://github.com/canaone-ca/canada-one",
+      "trendshift_url": "https://trendshift.io/repositories/435516",
+      "language": "JavaScript",
+      "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
+      "stars": 1960,
+      "forks": 4,
+      "stars_gained": 915,
+      "forks_gained": 1,
+      "score": 7322,
+      "created_at": "2026-12-24T10:10:00Z",
+      "tags": [
+        "Learning resources"
+      ],
+      "social": []
+    },
+    {
+      "rank": 15,
+      "full_name": "fursonek/smooth",
+      "slug": "fursonek__smooth",
+      "github_url": "https://github.com/fursonek/smooth",
+      "trendshift_url": "https://trendshift.io/repositories/432697",
+      "language": "Rust",
+      "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+      "stars": 10551,
+      "forks": 1117,
+      "stars_gained": 1938,
+      "forks_gained": 199,
+      "score": 7299,
+      "created_at": "2026-12-24T22:29:12Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 16,
+      "full_name": "lusor-ai/lusor",
+      "slug": "lusor-ai__lusor",
+      "github_url": "https://github.com/lusor-ai/lusor",
+      "trendshift_url": "https://trendshift.io/repositories/401314",
+      "language": "TypeScript",
+      "description": "Turn mobile apps into agent-ready data. Scrape, crawl and interact with mobile app data on iOS and Android devices. The Firecrawl for phones.",
+      "stars": 2525,
+      "forks": 440,
+      "stars_gained": 871,
+      "forks_gained": 146,
+      "score": 7262,
+      "created_at": "2026-10-01T14:47:05Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "sergebulaev/linkedin-skills",
+      "slug": "sergebulaev__linkedin-skills",
+      "github_url": "https://github.com/sergebulaev/linkedin-skills",
+      "trendshift_url": "https://trendshift.io/repositories/86047",
+      "language": "Python",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "stars": 8861,
+      "forks": 1239,
+      "stars_gained": 885,
+      "forks_gained": 14,
+      "score": 7108,
+      "created_at": "2026-04-14T16:35:45Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "beautifulrem/forge-neo-remi",
+      "slug": "beautifulrem__forge-neo-remi",
+      "github_url": "https://github.com/beautifulrem/forge-neo-remi",
+      "trendshift_url": "https://trendshift.io/repositories/381615",
+      "language": "Python",
+      "description": "A faster, Gradio-free AI image workbench built on Forge Neo with broader model support.",
+      "stars": 5666,
+      "forks": 113,
+      "stars_gained": 824,
+      "forks_gained": 1,
+      "score": 6594,
+      "created_at": "2026-08-03T22:03:16Z",
+      "tags": [
+        "AI image generation"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "BondCooperCatalog/Rob-Run-Cheats",
+      "slug": "BondCooperCatalog__Rob-Run-Cheats",
+      "github_url": "https://github.com/BondCooperCatalog/Rob-Run-Cheats",
+      "trendshift_url": "https://trendshift.io/repositories/435193",
+      "language": "Shell",
+      "description": "Rob Run Rob Run Rob Run Rob Run RobRun RobRun RobRun RobRun RobRun",
+      "stars": 1150,
+      "forks": 86,
+      "stars_gained": 806,
+      "forks_gained": 1,
+      "score": 6450,
+      "created_at": "2026-10-03T04:24:17Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 20,
+      "full_name": "anhao/ai-pose-gallery-zh",
+      "slug": "anhao__ai-pose-gallery-zh",
+      "github_url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "trendshift_url": "https://trendshift.io/repositories/321871",
+      "language": "TypeScript",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "stars": 12699,
+      "forks": 3241,
+      "stars_gained": 740,
+      "forks_gained": 164,
+      "score": 6248,
+      "created_at": "2026-10-27T12:24:37Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "uumit-ai/dsh-uumit-remote",
+      "slug": "uumit-ai__dsh-uumit-remote",
+      "github_url": "https://github.com/uumit-ai/dsh-uumit-remote",
+      "trendshift_url": "https://trendshift.io/repositories/389545",
+      "language": "JavaScript",
+      "description": "",
+      "stars": 3822,
+      "forks": 203,
+      "stars_gained": 846,
+      "forks_gained": 135,
+      "score": 5852,
+      "created_at": "2026-10-19T08:53:13Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 22,
+      "full_name": "pingdotgg/t3code",
+      "slug": "pingdotgg__t3code",
+      "github_url": "https://github.com/pingdotgg/t3code",
+      "trendshift_url": "https://trendshift.io/repositories/22711",
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 115466,
+      "forks": 20856,
+      "stars_gained": 1290,
+      "forks_gained": 24,
+      "score": 5682,
+      "created_at": "2026-02-08T23:46:22Z",
+      "tags": [
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "context-dot-dev/blood-browser",
+      "slug": "context-dot-dev__blood-browser",
+      "github_url": "https://github.com/context-dot-dev/blood-browser",
+      "trendshift_url": "https://trendshift.io/repositories/433629",
+      "language": "JavaScript",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "stars": 4230,
+      "forks": 290,
+      "stars_gained": 979,
+      "forks_gained": 67,
+      "score": 5532,
+      "created_at": "2026-12-25T22:36:33Z",
+      "tags": [
+        "Browser automation"
+      ],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "notinferred/keypaste",
+      "slug": "notinferred__keypaste",
+      "github_url": "https://github.com/notinferred/keypaste",
+      "trendshift_url": "https://trendshift.io/repositories/280354",
+      "language": "C#",
+      "description": "Open-source local secrets manager on a KeePass (KDBX) file: run apps without .env files, and AI agents get a secret only when you approve it or a rule you set allows it.",
+      "stars": 2857,
+      "forks": 23,
+      "stars_gained": 669,
+      "forks_gained": 0,
+      "score": 5354,
+      "created_at": "2026-09-05T23:53:10Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 29871,
+      "forks": 1203,
+      "stars_gained": 1228,
+      "forks_gained": 40,
+      "score": 5347,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    }
+  ]
+}
