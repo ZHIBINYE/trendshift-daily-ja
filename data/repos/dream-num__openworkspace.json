@@ -1,0 +1,58 @@
+{
+  "title_ja": "人とAIが共働するセルフホスト型ワークスペース",
+  "category": "生産性・ドキュメント",
+  "summary_ja": "Office、ドライブ、チャット、会議、メール、カレンダー、プロジェクト、自動化を一つに統合するエージェント型ワークスペース。共通の権限モデルで人とAIエージェントが同じ文脈で働く。自社インフラで運用できる。",
+  "features": [
+    "Office・Drive・Chat・Meet・Mail・Calendarを統合",
+    "共通のIDと権限モデル",
+    "オントロジーとナレッジグラフで社内知識を蓄積",
+    "MCP・A2A・AG-UIなどの標準プロトコルに対応",
+    "SQLiteまたはPostgreSQLで運用可能"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Node.js 24.7以上を用意",
+      "npxで起動（またはソースビルド、Docker Compose）",
+      "ブラウザでワークスペースを開く",
+      "既存のワークスペースにはCLIでログイン"
+    ],
+    "code": "npx openworkspace.io start\npnpm ows login --server https://workspace.example.com --scope read"
+  },
+  "effects": [
+    "アプリ間の情報探索の手間を削減",
+    "エージェントが権限内で期限切れタスクの検知や下書きを作成",
+    "社内データを自社環境に保持できる",
+    "採否の履歴をエージェント評価用データにできる"
+  ],
+  "domains": [
+    {
+      "area": "社内業務",
+      "example": "文書・チャット・会議を一元化"
+    },
+    {
+      "area": "プロジェクト管理",
+      "example": "タスク・議論・ファイルを一つの画面に集約"
+    },
+    {
+      "area": "情シス",
+      "example": "セルフホストでデータ主権を確保"
+    },
+    {
+      "area": "AI活用推進",
+      "example": "エージェントの権限管理と評価基盤"
+    }
+  ],
+  "target_users": "自社環境で人とAIが協働する業務基盤を構築したい組織。",
+  "cautions": [
+    "現在はベータ版で、本番導入前に検証が必要",
+    "セルフホストは運用・バックアップ・権限設定の責任が自社にある",
+    "外部モデルを接続する場合は送信データの扱いを確認する"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-29",
+  "full_name": "dream-num/openworkspace"
+}

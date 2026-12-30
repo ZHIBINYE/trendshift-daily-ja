@@ -1,0 +1,58 @@
+{
+  "title_ja": "絵がクレイアニメになるthree.jsキット",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "three.js向けのクレイ（粘土）表現キット。描いた絵が粘土の立体になって動き出し、シーンを説明すると映像になる。コーディングエージェント用のskillも付属する。",
+  "features": [
+    "ブラウザで絵を描くとクレイ造形化",
+    "three.js向けライブラリ（npm）",
+    "エージェント用skillでシーンを生成",
+    "MP4・WebP・GIF・GLB（Blender用）への書き出し",
+    "静止画を確認して自己修正する描画ループ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "ブラウザ版で絵を描いて試す",
+      "開発に使う場合はnpmでclaymationとthree.jsを導入",
+      "エージェントを使う場合はskillを追加",
+      "CLIでシーンファイルを動画や画像に書き出す"
+    ],
+    "code": "npm install claymation three@0.162.0\nnpx skills add fournarin/claymation\nnpx claymation bunny.js --mp4"
+  },
+  "effects": [
+    "クレイ風アニメーションを短時間で制作できる",
+    "アップロード不要で子どもでも手軽に遊べる",
+    "Blenderなどへ書き出して後工程に繋げられる",
+    "エージェントに指示するだけでシーン作成を自動化できる"
+  ],
+  "domains": [
+    {
+      "area": "教育",
+      "example": "授業や家庭で行う1ページ活動の教材"
+    },
+    {
+      "area": "広告・SNS",
+      "example": "年賀などの季節企画のショート動画"
+    },
+    {
+      "area": "ゲーム開発",
+      "example": "クレイ調キャラクターやアイテムの素材作成"
+    },
+    {
+      "area": "Webデザイン",
+      "example": "three.jsサイトへの粘土質感の演出"
+    }
+  ],
+  "target_users": "three.jsで手作り感のある映像・インタラクションを作りたい開発者・クリエイター。",
+  "cautions": [
+    "レンダリングにはgl等のネイティブ依存があり、環境によってはビルド承認が必要",
+    "書き出し機能の一部は次回リリースでnpmに入ると記載がある",
+    "エージェントskillは生成結果を必ず目視確認する"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-29",
+  "full_name": "fournarin/claymation"
+}

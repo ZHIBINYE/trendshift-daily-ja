@@ -1,0 +1,61 @@
+{
+  "title_ja": "50MBメモリで動くAndroidアプリ実行環境",
+  "category": "開発ツール",
+  "summary_ja": "Androidのアプリを、仮想マシンもカーネル起動も無しで動かす互換レイヤー。Wineに近い発想で、Android 11のアプリをWindows・Linux・ブラウザ上で少ないメモリで実行する。実験段階。",
+  "features": [
+    "仮想化不要でAndroid 11（API 30）アプリを1プロセスで実行",
+    "Windows・Linux（x86-64）・ブラウザ（WebAssembly）に対応",
+    "adb接続でAndroid Studio等の開発ツールから利用可能",
+    "F-Droidの368アプリを試験（169が目的どおり動作）",
+    "1台につき1デバイスのみ起動できる乱用防止設計"
+  ],
+  "how_to_use": {
+    "steps": [
+      "WindowsはReleasesのZIPを展開して実行ファイルを起動",
+      "LinuxはtarballかソースからビルドしてServeモードで起動",
+      "ウィンドウにAPKをドラッグしてアプリを使う",
+      "開発者はadbで接続してAPKをインストール"
+    ],
+    "code": "./tinydroid --serve 8080 --net\nadb connect localhost:5555\nadb install app-debug.apk"
+  },
+  "effects": [
+    "エミュレータ比でメモリ使用量を大幅削減（READMEの比較では2,962MB→6MB）",
+    "仮想化機能のON設定が不要で導入が簡単",
+    "アプリ開発時の動作確認を軽量な環境で実施できる",
+    "ディスク使用量も約120MBに抑えられる"
+  ],
+  "domains": [
+    {
+      "area": "モバイルアプリ開発",
+      "example": "adb経由で開発中のAPKを素早く動作確認"
+    },
+    {
+      "area": "QA・テスト",
+      "example": "メモリの少ないCI環境でのアプリ起動確認"
+    },
+    {
+      "area": "教育",
+      "example": "仮想化が使えない学習用PCでAndroidアプリを体験"
+    },
+    {
+      "area": "オープンソース貢献",
+      "example": "動かないアプリを報告して互換性向上に協力"
+    }
+  ],
+  "target_users": "重いエミュレータを避けて、Androidアプリを手軽に試したい・開発したい人。",
+  "cautions": [
+    "実験的で、動かないアプリがある。カメラ・Bluetooth・Google Play・32ビットライブラリは未対応",
+    "ライセンスは非商用向け（PolyForm Noncommercial）。業務利用は有償ライセンスが必要",
+    "Windows版は署名なしで警告が出る。公式Releasesのみ入手し、READMEの確認手順に従う。日次の利用状況送信があり設定で無効化できる"
+  ],
+  "license": "PolyForm Noncommercial 1.0.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成が2026-12-28で、1日で約1,600スター増加",
+      "Releasesの署名なしexeを実行する形式（ソースコードはC言語で公開）"
+    ]
+  },
+  "analyzed_at": "2026-12-29",
+  "full_name": "zhinea/tinydroid"
+}

@@ -1,0 +1,60 @@
+{
+  "title_ja": "AndroidスマホでHarmonyOSを動かす",
+  "category": "開発ツール",
+  "summary_ja": "rootも仮想マシンも使わず、arm64のAndroid端末上でHUAWEIのHarmonyOSを動かすアプリ。各プロセスをアプリ内のLinuxプロセスとして実行し、独自ランタイムがカーネル相当を担う。開発途上。",
+  "features": [
+    "スマホ版とデスクトップ版のHarmonyOSを複数コンテナで管理",
+    "GPUグラフィックス対応（Adreno、一部Mali）",
+    "サウンド・カメラ・ネットワーク等をAndroidと連携",
+    "署名なし.hapアプリのインストール",
+    "ルートシェル・ログ確認などの内部操作"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Releasesから APK を入手してインストール（またはビルド）",
+      "セットアップで電池・プロセスの制限を解除",
+      "コンテナを作成し、HUAWEI のサーバーからファームウェアを取得",
+      "起動して初期設定を進める"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "別端末なしでHarmonyOSの動作を確認できる",
+    "HarmonyOS向け.hapアプリの動作検証に使える",
+    "スマホ版とデスクトップ版を並べて比較できる"
+  ],
+  "domains": [
+    {
+      "area": "アプリ開発",
+      "example": "HarmonyOS向け.hapアプリの実機相当テスト"
+    },
+    {
+      "area": "研究",
+      "example": "OS互換レイヤーの仕組みの調査"
+    },
+    {
+      "area": "技術検証",
+      "example": "他社OS対応の事前評価"
+    },
+    {
+      "area": "教育",
+      "example": "OSの構造学習の教材"
+    }
+  ],
+  "target_users": "Snapdragon搭載のAndroid端末でHarmonyOSを試したい、上級者・開発者。",
+  "cautions": [
+    "作業中の段階で、通話・SMS・Bluetooth・位置情報など未対応が多い",
+    "ファームウェア7〜12GBをHUAWEIから取得。空き容量13GB以上とAndroid 12以上が必要。ファームウェアの利用条件は利用者側で確認する",
+    "第三者ブランド（Huawei等）とは無関係。署名なしAPKを入れる際は公式Releasesのみ利用する"
+  ],
+  "license": "AGPL-3.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成が2026-12-28で、約1日で1,100スター以上増加",
+      "Releasesの未署名と思われるAPKを導入する形式（Kotlinのソースは公開）"
+    ]
+  },
+  "analyzed_at": "2026-12-29",
+  "full_name": "NarYuki/Droidmony"
+}

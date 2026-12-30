@@ -1,0 +1,56 @@
+{
+  "title_ja": "GL_nのラングランズ予想等のLean課題集",
+  "category": "研究・学術",
+  "summary_ja": "数体上のGL_nに関するラングランズ互恵性、ラマヌジャン予想などの数学的主張を、定理証明支援系Leanの課題ファイル（Challenge.lean）としてまとめたリポジトリ。READMEは短く、詳細は不明点が多い。",
+  "features": [
+    "Challenge.leanにリーマン予想等の主張を記述",
+    "ラングランズ互恵性・セルバーグ予想などGL_n関連の課題",
+    "匿名の投稿者による企画",
+    "Lean言語で形式化"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Challenge.leanを開いて内容を読む",
+      "Leanの環境があれば内容を確認する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "未解決問題を形式化された形で眺められる",
+    "Lean形式化の題材として参考になる"
+  ],
+  "domains": [
+    {
+      "area": "数学研究",
+      "example": "数論の主張の形式化の参考"
+    },
+    {
+      "area": "定理証明",
+      "example": "Leanコミュニティでの題材"
+    },
+    {
+      "area": "教育",
+      "example": "現代数論の概観資料"
+    },
+    {
+      "area": "AI研究",
+      "example": "自動定理証明への挑戦課題"
+    }
+  ],
+  "target_users": "数論やLeanでの形式化に関心のある研究者・学生。",
+  "cautions": [
+    "READMEが極めて短く、内容は推測を含む。主張が証明済みかどうかは確認できない",
+    "匿名の投稿で、信頼性は自分で検証する",
+    "Lean環境が必要"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成が2026-12-29で、1日で約1,200スター増加",
+      "READMEが数行のみで、投稿者は匿名の記載"
+    ]
+  },
+  "analyzed_at": "2026-12-29",
+  "full_name": "constantterm/gln"
+}

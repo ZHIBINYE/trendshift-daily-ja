@@ -1,0 +1,60 @@
+{
+  "title_ja": "NVIDIA GPUのTensor性能制限を起動前に解除",
+  "category": "その他",
+  "summary_ja": "NVIDIA GeForce（GTX 16・RTX 20/30/40）のTensor計算性能の制限を、OSやドライバが読み込まれる前のUEFI段階で解除するというツール。USBから起動して解除後に通常のOSへ引き継ぎ、電源断で元に戻るとされる。READMEは中国語。",
+  "features": [
+    "UEFIプリドライバでGPUの制限を解除",
+    "VBIOSの書き換え不要、電源断で元に戻る",
+    "Windows・Linux・Hackintoshなど任意のOSで利用可能",
+    "読み取り専用の事前診断ツールを用意",
+    "Rust製で互換性表を公開"
+  ],
+  "how_to_use": {
+    "steps": [
+      "FAT32のUSBを用意し、中身を事前にバックアップ",
+      "UEFI起動を使い、Secure Bootを無効化（または自己署名で対応）",
+      "スクリプトで起動用USBの内容を生成してUSBのルートにコピー",
+      "ワンタイム起動メニューからUSBを選び、ログを確認"
+    ],
+    "code": ".\\make-usbroot.ps1\nbash make-usbroot.sh"
+  },
+  "effects": [
+    "READMEによれば、テンソル演算が最大約2.6倍に向上",
+    "画像・動画生成が14〜75%向上",
+    "LLM推論のprefillが最大約19%向上"
+  ],
+  "domains": [
+    {
+      "area": "AI推論・生成",
+      "example": "個人のGPUでの画像・動画生成の高速化"
+    },
+    {
+      "area": "研究開発",
+      "example": "行列演算ベンチマークの検証"
+    },
+    {
+      "area": "自作PC",
+      "example": "保有カードの性能検証"
+    },
+    {
+      "area": "ハードウェア解析",
+      "example": "GPUファームウェア動作の研究"
+    }
+  ],
+  "target_users": "UEFIやGPUの低レベル動作を理解している上級者。",
+  "cautions": [
+    "GPUファームウェアに近い領域を書き換えるため、故障・起動不能・保証失効の恐れ。自己責任で、不具合時は電源を落として復旧手順を確認する",
+    "メーカーの利用規約・保証に反する可能性がある。自分が所有する機器のみで利用する",
+    "Secure Boot無効化などの設定変更が必要。性能向上値はREADME記載で、環境により異なる"
+  ],
+  "license": "GPL-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "Secure Bootの無効化とUSBからのEFI実行を要求する",
+      "Releasesで配布されるバイナリを実行する形式（Rustのソースは公開）"
+    ]
+  },
+  "analyzed_at": "2026-12-29",
+  "full_name": "physicsdolphin/nv-uefi-unlocker"
+}

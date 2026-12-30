@@ -1,0 +1,57 @@
+{
+  "title_ja": "脆弱性アドバイザリ編集時の情報欠落を検出",
+  "category": "セキュリティ",
+  "summary_ja": "GitHub Security Advisory / OSV形式のアドバイザリを編集した際、CVSS深刻度の欠落など意図しない変更を、編集前後のJSON比較で検出するCLI。オフラインで決定的に動作する。",
+  "features": [
+    "編集前後のJSONを比較し欠落・変更を指摘",
+    "公式OSV JSONスキーマによる検証",
+    "ネットワーク通信なし・ファイルを変更しない",
+    "YAML入力に対応",
+    "Node.js 20以上で動作する純JS製"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npmでインストール（またはnpx）",
+      "validateでアドバイザリJSONを検証",
+      "diffで編集前後を比較",
+      "REVIEW指摘を確認して意図しない削除を元に戻す"
+    ],
+    "code": "npm install -g advisoryguard\nadvisoryguard validate advisory.json\nadvisoryguard diff before.json after.json"
+  },
+  "effects": [
+    "パッケージ名修正でCVSSが消える事故を投稿前に発見",
+    "レビュー負荷の軽減と品質の均一化",
+    "オフラインのためCIや閉域環境でも使える"
+  ],
+  "domains": [
+    {
+      "area": "OSSメンテナ",
+      "example": "アドバイザリ修正PR前のチェック"
+    },
+    {
+      "area": "PSIRT",
+      "example": "脆弱性情報公開前の差分レビュー"
+    },
+    {
+      "area": "SOC・脆弱性管理",
+      "example": "アドバイザリ品質の自動チェック"
+    },
+    {
+      "area": "CI/CD",
+      "example": "PRでJSON差分を自動検査"
+    }
+  ],
+  "target_users": "GitHub Advisory DatabaseやOSVにアドバイザリを投稿・修正する人。",
+  "cautions": [
+    "検出は決定的なルールに基づき、すべての誤りを拾えるわけではない",
+    "最終判断は人が行う",
+    "スター増加数に対しフォーク増加が少なく、人気の出方がやや偏って見える"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-29",
+  "full_name": "zuhairhalawa/AdvisoryGuard"
+}
