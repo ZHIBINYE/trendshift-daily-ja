@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-30",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "dkaraush/tinyasr",
+      "slug": "dkaraush__tinyasr",
+      "github_url": "https://github.com/dkaraush/tinyasr",
+      "trendshift_url": "https://trendshift.io/repositories/360123",
+      "language": "HTML",
+      "description": "Lightweight speech recognition library and collection of quantized INT4 models bringing competitive, multilingual ASR accuracy at a tiny download size (~30–38 MiB per model) for 75 languages to every device — mobile, desktop, and browser (WebAssembly).",
+      "stars": 11563,
+      "forks": 1081,
+      "stars_gained": 5121,
+      "forks_gained": 532,
+      "score": 32558,
+      "created_at": "2026-11-09T11:36:19Z",
+      "tags": [
+        "Speech to text"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 2,
+      "full_name": "cursor/plugins",
+      "slug": "cursor__plugins",
+      "github_url": "https://github.com/cursor/plugins",
+      "trendshift_url": "https://trendshift.io/repositories/26062",
+      "language": "TypeScript",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 32515,
+      "forks": 3779,
+      "stars_gained": 2318,
+      "forks_gained": 38,
+      "score": 18620,
+      "created_at": "2026-01-23T01:57:42Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "anomalyco/blood",
+      "slug": "anomalyco__blood",
+      "github_url": "https://github.com/anomalyco/blood",
+      "trendshift_url": "https://trendshift.io/repositories/411221",
+      "language": "C",
+      "description": "A stupidly fast language for building anything.",
+      "stars": 28470,
+      "forks": 1368,
+      "stars_gained": 5506,
+      "forks_gained": 313,
+      "score": 18254,
+      "created_at": "2026-12-12T01:26:58Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "zhinea/tinydroid",
+      "slug": "zhinea__tinydroid",
+      "github_url": "https://github.com/zhinea/tinydroid",
+      "trendshift_url": "https://trendshift.io/repositories/435701",
+      "language": "C",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "stars": 3597,
+      "forks": 399,
+      "stars_gained": 1401,
+      "forks_gained": 125,
+      "score": 11484,
+      "created_at": "2026-12-28T04:20:34Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 5,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "slug": "physicsdolphin__nv-uefi-unlocker",
+      "github_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "trendshift_url": "https://trendshift.io/repositories/322431",
+      "language": "Rust",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+      "stars": 5736,
+      "forks": 450,
+      "stars_gained": 1409,
+      "forks_gained": 63,
+      "score": 11402,
+      "created_at": "2026-10-26T06:22:24Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "togg53192-cmd/jailbreaks",
+      "slug": "togg53192-cmd__jailbreaks",
+      "github_url": "https://github.com/togg53192-cmd/jailbreaks",
+      "trendshift_url": "https://trendshift.io/repositories/207462",
+      "language": "",
+      "description": "LIST OF ALL MY JAILBREAKS",
+      "stars": 32853,
+      "forks": 6901,
+      "stars_gained": 1347,
+      "forks_gained": 206,
+      "score": 11188,
+      "created_at": "2026-06-18T18:21:25Z",
+      "tags": [
+        "Curated list"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 7,
+      "full_name": "poteto/noodle",
+      "slug": "poteto__noodle",
+      "github_url": "https://github.com/poteto/noodle",
+      "trendshift_url": "https://trendshift.io/repositories/365561",
+      "language": "Go",
+      "description": "Orchestrate agents using skills",
+      "stars": 2668,
+      "forks": 270,
+      "stars_gained": 1326,
+      "forks_gained": 108,
+      "score": 10824,
+      "created_at": "2026-02-22T03:30:41Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 8,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 362316,
+      "forks": 32837,
+      "stars_gained": 1605,
+      "forks_gained": 29,
+      "score": 10046,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "NarYuki/Droidmony",
+      "slug": "NarYuki__Droidmony",
+      "github_url": "https://github.com/NarYuki/Droidmony",
+      "trendshift_url": "https://trendshift.io/repositories/435761",
+      "language": "Kotlin",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "stars": 2645,
+      "forks": 240,
+      "stars_gained": 1203,
+      "forks_gained": 111,
+      "score": 9870,
+      "created_at": "2026-12-28T08:05:24Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 10,
+      "full_name": "constantterm/gln",
+      "slug": "constantterm__gln",
+      "github_url": "https://github.com/constantterm/gln",
+      "trendshift_url": "https://trendshift.io/repositories/437463",
+      "language": "Lean",
+      "description": "",
+      "stars": 2405,
+      "forks": 480,
+      "stars_gained": 1140,
+      "forks_gained": 270,
+      "score": 9662,
+      "created_at": "2026-12-29T06:10:22Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "0x0funky/agent-sprite-forge",
+      "slug": "0x0funky__agent-sprite-forge",
+      "github_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "trendshift_url": "https://trendshift.io/repositories/42911",
+      "language": "Python",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 14690,
+      "forks": 1141,
+      "stars_gained": 1783,
+      "forks_gained": 31,
+      "score": 9565,
+      "created_at": "2026-04-23T20:52:52Z",
+      "tags": [],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "shinyobjectz/raea",
+      "slug": "shinyobjectz__raea",
+      "github_url": "https://github.com/shinyobjectz/raea",
+      "trendshift_url": "https://trendshift.io/repositories/338946",
+      "language": "TypeScript",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+      "stars": 8753,
+      "forks": 649,
+      "stars_gained": 1021,
+      "forks_gained": 49,
+      "score": 8272,
+      "created_at": "2026-10-18T18:08:48Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "everettjf/PocketNT",
+      "slug": "everettjf__PocketNT",
+      "github_url": "https://github.com/everettjf/PocketNT",
+      "trendshift_url": "https://trendshift.io/repositories/433678",
+      "language": "C++",
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "stars": 3294,
+      "forks": 200,
+      "stars_gained": 944,
+      "forks_gained": 43,
+      "score": 7416,
+      "created_at": "2026-12-26T01:02:34Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 14,
+      "full_name": "zuhairhalawa/AdvisoryGuard",
+      "slug": "zuhairhalawa__AdvisoryGuard",
+      "github_url": "https://github.com/zuhairhalawa/AdvisoryGuard",
+      "trendshift_url": "https://trendshift.io/repositories/423231",
+      "language": "TypeScript",
+      "description": "Catch accidental data loss and risky metadata changes in security advisories before publication.",
+      "stars": 3161,
+      "forks": 251,
+      "stars_gained": 924,
+      "forks_gained": 5,
+      "score": 7402,
+      "created_at": "2026-10-26T17:13:00Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 15,
+      "full_name": "Koimsurai/Arke",
+      "slug": "Koimsurai__Arke",
+      "github_url": "https://github.com/Koimsurai/Arke",
+      "trendshift_url": "https://trendshift.io/repositories/358399",
+      "language": "Rust",
+      "description": "A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.",
+      "stars": 32714,
+      "forks": 1286,
+      "stars_gained": 1493,
+      "forks_gained": 43,
+      "score": 7399,
+      "created_at": "2026-11-08T17:57:47Z",
+      "tags": [
+        "File manager"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "BitterSecurity/Decepticon",
+      "slug": "BitterSecurity__Decepticon",
+      "github_url": "https://github.com/BitterSecurity/Decepticon",
+      "trendshift_url": "https://trendshift.io/repositories/15987",
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 32004,
+      "forks": 5743,
+      "stars_gained": 1708,
+      "forks_gained": 44,
+      "score": 6799,
+      "created_at": "2025-06-06T12:55:02Z",
+      "tags": [
+        "AI agent",
+        "Pentesting"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 17,
+      "full_name": "FreewayHelper45/roblox-solara",
+      "slug": "FreewayHelper45__roblox-solara",
+      "github_url": "https://github.com/FreewayHelper45/roblox-solara",
+      "trendshift_url": "https://trendshift.io/repositories/438058",
+      "language": "",
+      "description": "roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox roblox executor executor executor executor executor",
+      "stars": 1050,
+      "forks": 113,
+      "stars_gained": 817,
+      "forks_gained": 0,
+      "score": 6536,
+      "created_at": "2026-10-03T07:56:40Z",
+      "tags": [
+        "Game"
+      ],
+      "social": []
+    },
+    {
+      "rank": 18,
+      "full_name": "HeyPuter/everything",
+      "slug": "HeyPuter__everything",
+      "github_url": "https://github.com/HeyPuter/everything",
+      "trendshift_url": "https://trendshift.io/repositories/304148",
+      "language": "JavaScript",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "stars": 18767,
+      "forks": 1789,
+      "stars_gained": 1384,
+      "forks_gained": 85,
+      "score": 6298,
+      "created_at": "2026-10-13T16:18:22Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "pbakaus/impeccable",
+      "slug": "pbakaus__impeccable",
+      "github_url": "https://github.com/pbakaus/impeccable",
+      "trendshift_url": "https://trendshift.io/repositories/22581",
+      "language": "Rust",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": 133912,
+      "forks": 9037,
+      "stars_gained": 993,
+      "forks_gained": 10,
+      "score": 6263,
+      "created_at": "2025-11-16T01:52:04Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 20,
+      "full_name": "sharemarinehallway/Val-Menu",
+      "slug": "sharemarinehallway__Val-Menu",
+      "github_url": "https://github.com/sharemarinehallway/Val-Menu",
+      "trendshift_url": "https://trendshift.io/repositories/435282",
+      "language": "",
+      "description": "",
+      "stars": 3098,
+      "forks": 8,
+      "stars_gained": 776,
+      "forks_gained": 4,
+      "score": 6216,
+      "created_at": "2026-09-27T04:54:29Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 21,
+      "full_name": "morluto/rea",
+      "slug": "morluto__rea",
+      "github_url": "https://github.com/morluto/rea",
+      "trendshift_url": "https://trendshift.io/repositories/82054",
+      "language": "TypeScript",
+      "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
+      "stars": 517098,
+      "forks": 125929,
+      "stars_gained": 1576,
+      "forks_gained": 80,
+      "score": 6025,
+      "created_at": "2026-04-14T00:51:32Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "colombo-77/Trapman",
+      "slug": "colombo-77__Trapman",
+      "github_url": "https://github.com/colombo-77/Trapman",
+      "trendshift_url": "https://trendshift.io/repositories/437465",
+      "language": "JavaScript",
+      "description": "Endless honeypot maze for AI attack agents",
+      "stars": 674,
+      "forks": 64,
+      "stars_gained": 727,
+      "forks_gained": 62,
+      "score": 5940,
+      "created_at": "2026-12-28T20:59:58Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 23,
+      "full_name": "pingdotgg/t3code",
+      "slug": "pingdotgg__t3code",
+      "github_url": "https://github.com/pingdotgg/t3code",
+      "trendshift_url": "https://trendshift.io/repositories/22711",
+      "language": "TypeScript",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 118349,
+      "forks": 21261,
+      "stars_gained": 1360,
+      "forks_gained": 39,
+      "score": 5911,
+      "created_at": "2026-02-08T23:46:22Z",
+      "tags": [
+        "AI coding assistant"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 24,
+      "full_name": "firecrawl/firecrawl",
+      "slug": "firecrawl__firecrawl",
+      "github_url": "https://github.com/firecrawl/firecrawl",
+      "trendshift_url": "https://trendshift.io/repositories/14644",
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 226332,
+      "forks": 12675,
+      "stars_gained": 840,
+      "forks_gained": 0,
+      "score": 5797,
+      "created_at": "2024-04-15T21:02:29Z",
+      "tags": [
+        "Web scraping"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 25,
+      "full_name": "Shadowolattract/Lossless-Scaling-Desktop",
+      "slug": "Shadowolattract__Lossless-Scaling-Desktop",
+      "github_url": "https://github.com/Shadowolattract/Lossless-Scaling-Desktop",
+      "trendshift_url": "https://trendshift.io/repositories/438858",
+      "language": "HTML",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "stars": 1155,
+      "forks": 0,
+      "stars_gained": 904,
+      "forks_gained": 0,
+      "score": 5424,
+      "created_at": "2026-12-30T10:58:23Z",
+      "tags": [],
+      "social": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "pbakaus/impeccable",
+  "title_ja": "AIエージェントにデザインの語彙を与える",
+  "category": "AI開発ツール",
+  "summary_ja": "コーディングエージェント向けのデザイン用スキル集。「bolder」「polish」などの指示語と、critique・audit によるレビュー、AI特有の見た目の定型（slop）を検出するルールを提供する。",
+  "features": [
+    "24個のコマンド（bolder・quieter・polish・harden など）",
+    "critique（UXの採点レビュー）と audit（アクセシビリティ・性能等の監査）",
+    "63個の決定的ルールによるAI定型デザイン（slop）の検出（LLM・APIキー不要）",
+    "live モードでブラウザ上の要素を選びバリエーションを切り替え",
+    "Claude Code、Codex CLI、Gemini CLI など多数のエージェントに対応"
+  ],
+  "how_to_use": {
+    "steps": [
+      "プロジェクトルートで npx impeccable install を実行",
+      "コーディングツールを再読み込み",
+      "エージェント内で /impeccable init を実行し PRODUCT.md を生成",
+      "/impeccable critique などコマンドと対象を指定して実行"
+    ],
+    "code": "npx impeccable install"
+  },
+  "effects": [
+    "「いい感じに」といった曖昧な指示を具体的な操作に置き換えられる",
+    "AI生成UIにありがちな定型デザインを減らせる",
+    "アクセシビリティや性能の問題を優先度付きで把握できる",
+    "既存画面の反復改善が進めやすくなる"
+  ],
+  "domains": [
+    {
+      "area": "Webフロントエンド開発",
+      "example": "料金カードを critique で評価し bolder で強調"
+    },
+    {
+      "area": "プロダクトデザイン",
+      "example": "DESIGN.md で既存の視覚ルールを記録し一貫性を保つ"
+    },
+    {
+      "area": "品質保証",
+      "example": "audit でアクセシビリティ上の指摘をP0〜P3で整理"
+    },
+    {
+      "area": "LP・サイト制作",
+      "example": "ヒーロー部分をエージェントに作り直させる"
+    }
+  ],
+  "target_users": "AIエージェントでUIを作り、見た目の質を上げたいフロントエンド開発者・デザイナー。",
+  "cautions": [
+    "live モードはローカルのチェックアウト専用。本番サイトへ組み込まない",
+    "コピー編集の適用で package.json の検証スクリプトが権限付きで実行されるため、見知らぬリポジトリでは内容を確認する",
+    "ライセンスはREADME冒頭からは確認できなかった"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-30"
+}

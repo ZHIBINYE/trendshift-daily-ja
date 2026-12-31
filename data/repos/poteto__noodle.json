@@ -1,0 +1,51 @@
+{
+  "full_name": "poteto/noodle",
+  "title_ja": "スキルでエージェントを指揮するGo製基盤",
+  "category": "AIエージェント",
+  "summary_ja": "スキルを単位にAIエージェントを統括（オーケストレーション）するGo製のツール。README自体は簡素で、詳細はドキュメントサイトにまとめられている。",
+  "features": [
+    "スキルベースのエージェント・オーケストレーション",
+    "Go言語で実装",
+    "エージェントに指示文を渡すだけで導入できる方式（INSTALL.md を参照させる）",
+    "ドキュメントサイトに導入ガイドを用意"
+  ],
+  "how_to_use": {
+    "steps": [
+      "READMEの案内文（INSTALL.md のURLを読ませる指示）をエージェントに渡す",
+      "またはドキュメントサイトの Getting Started に従って手動で設定",
+      "プロジェクトにスキルを用意し、エージェントを統括させる"
+    ],
+    "code": "Install Noodle and set up this project. Follow the instructions at\nhttps://raw.githubusercontent.com/poteto/noodle/main/INSTALL.md"
+  },
+  "effects": [
+    "複数エージェントの作業をスキル単位で整理しやすくなる",
+    "エージェント運用の手順を再利用可能な形にできる",
+    "導入をエージェント自身に任せて手間を減らせる"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "実装・レビュー・テストを別スキルに分けてエージェントに回す"
+    },
+    {
+      "area": "開発チームの自動化",
+      "example": "定型作業をスキル化して複数エージェントで分担"
+    },
+    {
+      "area": "AI活用の研究",
+      "example": "エージェント協調の仕組みを試す"
+    }
+  ],
+  "target_users": "コーディングエージェントを複数組み合わせて運用したい開発者。",
+  "cautions": [
+    "READMEの情報が少なく、詳細な機能や仕様はドキュメントサイトでの確認が必要",
+    "導入をエージェントに任せる場合、取得先の手順書の内容を事前に確認すること",
+    "ライセンスはREADMEから確認できなかった"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  },
+  "analyzed_at": "2026-12-30"
+}
