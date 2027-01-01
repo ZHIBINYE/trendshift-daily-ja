@@ -1,0 +1,59 @@
+{
+  "full_name": "anomalyco/bleed",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "ブラウザで動くデザイン兼写真編集ツール",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "レイアウト、写真編集、ライブシェーダー、コードを 1 つのキャンバスで扱うブラウザ上のデザインツール。アカウント不要で無料、人と AI エージェントが同じファイルを編集できる。",
+  "features": [
+    "Design: Auto layout / CSS Grid、コンポーネント、プロトタイプ",
+    "Photo: 選択範囲、マスク、ブラシ、52 種の非破壊調整、背景除去",
+    "Shaders: 14 種の GPU フィルと独自 WGSL",
+    "Code: CSS / HTML / Tailwind / React / SwiftUI などへ書き出し",
+    "MCP 対応で、エージェントにアクセス権限を時間制限付きで付与"
+  ],
+  "how_to_use": {
+    "steps": [
+      "ブラウザで bleed.build/app を開く（アカウント不要）",
+      "ファイルを .bleed / .fig / .psd / .svg / 画像から開く、または新規作成",
+      "Design・Photo・Shaders・Code のモードで編集",
+      "エージェントを使う場合は MCP クライアントに設定し、Agents → Connect agent で接続コードを渡す",
+      "PSD・SVG・PDF・PNG などに書き出す"
+    ],
+    "code": "{\n  \"mcpServers\": {\n    \"bleed\": {\n      \"type\": \"http\",\n      \"url\": \"https://bleed.build/mcp\"\n    }\n  }\n}"
+  },
+  "effects": [
+    "デザインと写真編集を別アプリに切り替えず 1 つのファイルで完結",
+    "エージェントの作業を 1 クリックで取り消しながら共同編集",
+    "デザインからコードへの書き出しで実装への橋渡しを短縮",
+    "ファイルは手元（ブラウザ保存・フォルダ・.bleed）に残る"
+  ],
+  "domains": [
+    {
+      "area": "UI デザイン",
+      "example": "アプリ画面のレイアウトとプロトタイプを制作"
+    },
+    {
+      "area": "写真・画像加工",
+      "example": "調整・マスク・LUT でレタッチ"
+    },
+    {
+      "area": "フロントエンド開発",
+      "example": "デザインを CSS / Tailwind / React に書き出し"
+    },
+    {
+      "area": "AI 活用のデザイン",
+      "example": "エージェントに下書きを作らせて人が仕上げる"
+    }
+  ],
+  "target_users": "デザイナーやフロントエンド開発者、AI エージェントと共同でデザインしたい人。",
+  "cautions": [
+    "デスクトップ版は alpha で、署名やインストールの注意は Releases を確認すること",
+    "エージェントに編集権限を与える場合は、権限の範囲と時間（15 分〜24 時間）を最小限にする",
+    "レンダラは WebGPU（WebGL2 へフォールバック）で、環境により動作が異なる"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

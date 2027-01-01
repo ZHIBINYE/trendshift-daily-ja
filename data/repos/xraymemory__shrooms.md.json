@@ -1,0 +1,58 @@
+{
+  "full_name": "xraymemory/shrooms.md",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "エージェントの発想を揺さぶるプロンプト",
+  "category": "AIエージェント",
+  "summary_ja": "行き詰まったり出力が平凡になったりした AI エージェントに、文脈を再構成させて新しい発想を促すためのプロンプト集（SHROOMS.MD）。遊び心のあるコンセプトで、スキルとして導入できる。",
+  "features": [
+    "/shrooms で通常、light で短め、heroic で長めの実行",
+    "MIXTURE.md にエージェントへ与える素材を収録",
+    "~/.claude/skills/shrooms へ clone してスキル化できる",
+    "セッション終了時または作業途中の停滞時に使う想定"
+  ],
+  "how_to_use": {
+    "steps": [
+      "エージェントに README の依頼文を伝える、またはスキルとして clone",
+      "/shrooms に強度（light / heroic など）を付けて実行",
+      "出てきた発想を作業に取り込む"
+    ],
+    "code": "git clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms"
+  },
+  "effects": [
+    "行き詰まったエージェントの出力に変化をつける",
+    "発想出し・ブレインストーミングの補助になる",
+    "作業終盤の振り返り素材として使える"
+  ],
+  "domains": [
+    {
+      "area": "アイデア出し",
+      "example": "企画やネーミングの発想を広げる"
+    },
+    {
+      "area": "ソフトウェア開発",
+      "example": "設計の行き詰まり時に別の視点を得る"
+    },
+    {
+      "area": "創作",
+      "example": "文章やコンセプトのブレスト補助"
+    },
+    {
+      "area": "AI の実験",
+      "example": "プロンプトによる出力変化の観察"
+    }
+  ],
+  "target_users": "エージェントの出力に変化や遊び心を求める開発者・クリエイター。",
+  "cautions": [
+    "ネタ性の強いプロンプトで、効果は科学的に保証されるものではない（README の参照論文はあくまで人間の研究）",
+    "薬物を題材にした表現を含む。実際の薬物の使用を勧めるものではなく、職場での利用は配慮が必要",
+    "スキルとして導入する前に MIXTURE.md の内容を確認すること。MIT（一部データは CC BY-SA 4.0）"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "実行コードが無く、README とプロンプト文書が中心（language が空）",
+      "作成から 1 日ほどで約 680 スター増と急増している"
+    ]
+  }
+}

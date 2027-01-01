@@ -1,0 +1,56 @@
+{
+  "full_name": "poteto/brainmaxxing",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "Claude Code に記憶を持たせる Vault",
+  "category": "AIエージェント",
+  "summary_ja": "Claude Code 向けの、とても単純な永続メモリ。Markdown の Vault をセッション開始時に読み込み、学びがあれば書き込む。Obsidian の Vault としても開けるため、エージェントの記憶を人間も閲覧できる。",
+  "features": [
+    "16 個のエンジニアリング原則を初期コンテンツとして同梱",
+    "学習ループ用スキル: reflect / ruminate / meditate",
+    "作業用スキル: plan（段階的な計画作成）と review（原則に基づくレビュー）",
+    "起動時に索引を注入し、ファイル変更時に再構築する 2 つのフック"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Claude Code に README の依頼文（brainmaxxing を導入して）を伝える",
+      "brain/ と .agents/skills/ と .claude/hooks/ をプロジェクトにコピーさせる",
+      "フック設定を .claude/settings.json にマージし、CLAUDE.md に指示を追記",
+      "セッション終了時に /reflect を実行して学びを記憶に書き込む"
+    ],
+    "code": "Install brainmaxxing from https://github.com/poteto/brainmaxxing into this project."
+  },
+  "effects": [
+    "同じ指摘や好みを繰り返し伝える手間を削減",
+    "過去の会話から見落とした知見を /ruminate で回収",
+    "不要な記憶の整理と矛盾の検出でスキルの質を維持",
+    "計画とレビューを共通の原則に沿って標準化"
+  ],
+  "domains": [
+    {
+      "area": "ソフトウェア開発",
+      "example": "プロジェクトのコーディング規約や失敗事例をエージェントに蓄積"
+    },
+    {
+      "area": "チーム開発",
+      "example": "レビュー基準を原則として共有し、レビューを一貫させる"
+    },
+    {
+      "area": "個人の学習",
+      "example": "Obsidian で記憶を見返し、自分の癖や学びを把握"
+    },
+    {
+      "area": "大規模タスク",
+      "example": "複数ファイルにまたがる作業を段階計画に分解"
+    }
+  ],
+  "target_users": "Claude Code を日常的に使い、セッションをまたいだ学習を求める開発者。",
+  "cautions": [
+    "プロジェクトの CLAUDE.md や設定を書き換えるため、導入内容を事前に確認すること",
+    "記憶にはセッションの内容が残るため、機密情報の取り扱いに注意"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "mino-minomushi/NatuPy",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "3D アバターの胸部揺れを軽量計算",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "胸郭の動きを入力すると、胸部表面 19 点の変位を返す Python ライブラリ。有限変形 FEM に基づく軽量な式で再現し、1 フレーム約 1 ms で動く。成人の体型のみが対象。",
+  "features": [
+    "標準ライブラリのみの純 Python（3.9 以上）で表示環境不要",
+    "100〜984.55 mL の 9 サイズと 4 条件（none / bra / sports / bikini）",
+    "softness と damping で揺れの強さ・長さを調整",
+    "1 フレーム単位の因果的な計算で再生中にも使用可",
+    "CSV 入出力のコマンドラインと Blender / Unity / Unreal / glTF の軸の解説"
+  ],
+  "how_to_use": {
+    "steps": [
+      "pip で GitHub からインストール",
+      "胸郭のポーズから drive_from_poses で入力を作る",
+      "SwayModel を体積・条件・側（L/R）を指定して生成",
+      "フレームごとに step を呼び、得られた変位をメッシュ頂点に適用",
+      "CSV を使う場合はコマンドラインで変換"
+    ],
+    "code": "pip install git+https://github.com/mino-minomushi/NatuPy\nnatupy validation/run_unseen.csv --volume 400 --condition bra --adult -o out.csv"
+  },
+  "effects": [
+    "FEM で数分かかる計算をフレーム約 1 ms に短縮",
+    "ゲームやアニメーションで物理に基づく自然な揺れを追加",
+    "揺れのパラメータ調整でキャラクターごとの表現を作り分け"
+  ],
+  "domains": [
+    {
+      "area": "ゲーム開発",
+      "example": "キャラクターの走りやジャンプ時の揺れをリアルタイムに付加"
+    },
+    {
+      "area": "3DCG / アニメーション",
+      "example": "ボーンの動きから頂点変位を生成して後処理に利用"
+    },
+    {
+      "area": "バーチャルアバター",
+      "example": "アバターの体の動きに連動する補助的な物理演算"
+    },
+    {
+      "area": "研究・教育",
+      "example": "軽量な FEM 近似モデルの検証と比較"
+    }
+  ],
+  "target_users": "3D キャラクターの物理表現を自作のパイプラインに組み込みたい開発者・研究者。",
+  "cautions": [
+    "実験段階（0.1.0）で、モデルは FEM と比較したもので実測との比較ではない。医療判断や衣類の性能主張には使わないこと",
+    "成人の体型のみが対象。扱う題材の性質上、公開の場や職場での利用・表示には配慮が必要",
+    "ライセンスは README 冒頭部では確認できない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

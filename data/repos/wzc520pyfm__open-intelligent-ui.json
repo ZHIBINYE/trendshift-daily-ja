@@ -1,0 +1,58 @@
+{
+  "full_name": "wzc520pyfm/open-intelligent-ui",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "コンポーネント一覧不要の生成 UI",
+  "category": "AI開発ツール",
+  "summary_ja": "コンポーネントカタログを持たず、LLM が UI SDK と DESIGN.md を土台にページを組み立てる生成 UI フレームワーク。モデルが MDX 風のマークアップを書き、レンダラがそれをストリーム表示する。",
+  "features": [
+    "UI SDK の 55 種のウィジェット動作をモデルが組み合わせて使用",
+    "DESIGN.md のトークンを CSS 変数にし、指針をシステムプロンプトへ反映",
+    "モーション用スキルと 15 種のレイアウト部品（Chart / Stat / DataTable など）",
+    "React / Vue / Svelte など複数フレームワーク向けレンダラ",
+    "OpenAI・Anthropic・DeepSeek などを選べる Playground"
+  ],
+  "how_to_use": {
+    "steps": [
+      "npm create でテンプレートを作成する",
+      "依存関係をインストールして開発サーバーを起動",
+      "使うフレームワーク用のレンダラを組み込み、DESIGN.md を選ぶ",
+      "LLM には buildSystemPrompt(...) のプロンプトだけを渡して UI を生成させる"
+    ],
+    "code": "npm create open-intelligent-ui@latest my-app\ncd my-app && npm install && npm run dev"
+  },
+  "effects": [
+    "画面ごとにコンポーネントを登録する手間を削減",
+    "DESIGN.md を差し替えるだけでテーマを変更",
+    "フォーカスやキーボード操作など、ウィジェットの実挙動を担保したまま生成",
+    "任意コードを実行せず、安全性を保ちつつ自由度の高い UI を生成"
+  ],
+  "domains": [
+    {
+      "area": "社内ツール開発",
+      "example": "ダッシュボードやサポート用ワークベンチを会話で生成"
+    },
+    {
+      "area": "AI プロダクト",
+      "example": "チャット応答を動的な画面として返す"
+    },
+    {
+      "area": "デザインシステム運用",
+      "example": "DESIGN.md で複数ブランドのテーマを切替"
+    },
+    {
+      "area": "プロトタイピング",
+      "example": "要件の文章から操作可能な画面を素早く試作"
+    }
+  ],
+  "target_users": "LLM に UI を生成させる機能をアプリに組み込みたいフロントエンド開発者。",
+  "cautions": [
+    "ライブで使うには OpenAI 等の API キーが必要（README では、キーはそのタブ内にのみ保持と記載）",
+    "UI SDK 由来の生成ファイルは Apache-2.0（NOTICE 参照）",
+    "新しい領域のため、API や仕様は変わる可能性がある"
+  ],
+  "license": "MIT（UI SDK 由来の生成ファイルは Apache-2.0）",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

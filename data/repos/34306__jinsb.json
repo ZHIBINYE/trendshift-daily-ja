@@ -1,0 +1,60 @@
+{
+  "full_name": "34306/jinsb",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "iOS 27 向けの多機能カスタマイズ集",
+  "category": "その他",
+  "summary_ja": "iOS 27.0〜27.2.1 向けに、ステータスバーの通信速度表示、フローティングウィンドウ、ホーム画面の配置変更などを行うカスタマイズ（tweak）をまとめたアプリ。IPA を直接インストールする形式。",
+  "features": [
+    "NetHUD（通信速度表示）、2nd（日付表示）、MilkyWay（フローティングウィンドウ）など多数の tweak",
+    "アイコンテーマ（SnowBoard / Anemone 形式）やフォント、キーボード見た目の変更",
+    "ビルトインソースの ClearDock / LabelFade / NoPageDots",
+    "Apps タブから対象アプリへ Inject（Facebook / YouTube / X / TikTok の広告除去系 tweak）",
+    "自分用ソースのテンプレート（source_template/）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "対応する iOS バージョンか確認する（27.0〜27.2.1）",
+      "署名ツールで arm64e を保ったまま IPA をインストール（LiveContainer は非対応）",
+      "アプリ内から使いたい tweak を有効化",
+      "アプリ向け tweak は Apps タブで対象を選んで Inject（アプリ終了まで有効）"
+    ],
+    "code": "TEAM=<team id> BID=<bundle id> ./build.sh"
+  },
+  "effects": [
+    "iOS の標準にない表示・操作をホーム画面やステータスバーに追加",
+    "見た目やキーボードの個人設定を細かく変更",
+    "対象アプリの広告表示を抑える"
+  ],
+  "domains": [
+    {
+      "area": "個人利用のカスタマイズ",
+      "example": "ホーム画面の配置やテーマを好みに変更"
+    },
+    {
+      "area": "iOS 研究",
+      "example": "tweak の仕組みや SpringBoard の挙動の学習"
+    },
+    {
+      "area": "開発者",
+      "example": "独自ソースの tweak を作る際のテンプレート"
+    },
+    {
+      "area": "ユーザー補助的用途",
+      "example": "左手操作向けの Dock 配置など（DuoMirror）"
+    }
+  ],
+  "target_users": "自己責任で iOS を改造できる知識を持つ上級ユーザーや tweak 開発者。",
+  "cautions": [
+    "署名ツール経由で IPA を入れる形式で、他人が作ったアプリに強い権限を渡すことになる。ソースと配布元を自分で確認すること",
+    "Facebook・YouTube・X・TikTok の広告除去・匿名閲覧などは各サービスの利用規約に反し得る",
+    "説明文が無い新しいリポジトリで、作成から 1〜2 日ほど。成熟度・安全性は未検証。GPL-3.0 等、部品ごとにライセンスが異なる"
+  ],
+  "license": "GPL-3.0（部品ごとに異なる）",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "作成から約 1 日で約 584 スター増と急増している",
+      "IPA を署名ツールでインストールさせる配布形式で、未検証のバイナリを実行する（主言語は Assembly）"
+    ]
+  }
+}

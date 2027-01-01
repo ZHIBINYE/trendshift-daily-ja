@@ -1,0 +1,50 @@
+{
+  "full_name": "artrayrayray/tornadocash-withdraw",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "【要警戒】Tornado Cash 出金専用 CLI",
+  "category": "その他",
+  "summary_ja": "Tornado Cash Classic のプールから出金するための Rust 製 CLI。Tor 経由で同期し、ローカルで証明を生成する。暗号資産のミキシングに関わり、法的リスクと、リリースのバイナリを実行させる形式の懸念がある。",
+  "features": [
+    "Ethereum / Optimism / BNB / Polygon / Arbitrum の 35 プールに対応する出金専用（預入なし）",
+    "Tor 必須の通信（Arti 内蔵、または外部 SOCKS5 Tor）",
+    "ネイティブの Groth16 証明生成",
+    "Argon2id + XChaCha20-Poly1305 で暗号化したノート保管庫"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [
+    "利用による効果は、資金の取り扱いに関する重大なリスクと比較して検討が必要"
+  ],
+  "domains": [
+    {
+      "area": "セキュリティ研究",
+      "example": "匿名化ツールや証明生成の実装の調査"
+    },
+    {
+      "area": "コンプライアンス",
+      "example": "ミキサー関連ツールの法的・制裁リスクの把握"
+    },
+    {
+      "area": "暗号技術の学習",
+      "example": "ゼロ知識証明クライアントの設計を読む"
+    }
+  ],
+  "target_users": "一般の利用は推奨しない。法令と自己責任を理解した上での研究目的に限る。",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと（資金を扱うソフトの未検証バイナリである点も含む）",
+    "Tornado Cash は制裁・法規制の対象となった経緯があり、利用は法令違反となり得る。管轄の法令を必ず確認すること",
+    "Windows / macOS 版は実機検証が未実施と README に明記されている"
+  ],
+  "license": null,
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "GitHub Releases の実行ファイル（Linux / Windows / macOS）をダウンロードして実行させる形式",
+      "オーナー名が機械的な反復語（artrayrayray）で使い捨てアカウント風",
+      "作成から約 2.5 週間で約 904 スターまで急増（1 日 +543）",
+      "暗号資産の出金という高リスクな用途で、作者・バイナリ・署名が第三者に検証されていない"
+    ]
+  }
+}

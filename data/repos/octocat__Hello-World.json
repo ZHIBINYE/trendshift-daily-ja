@@ -1,0 +1,49 @@
+{
+  "full_name": "octocat/Hello-World",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "GitHub 公式の最初のサンプルリポジトリ",
+  "category": "その他",
+  "summary_ja": "GitHub のマスコット octocat のアカウントにある、動作確認・チュートリアル用のサンプルリポジトリ。README の内容は 'Hello World!' のみ。",
+  "features": [
+    "README に 'Hello World!' とだけ書かれた最小構成",
+    "GitHub の入門やドキュメントの例で使われる定番のリポジトリ"
+  ],
+  "how_to_use": {
+    "steps": [
+      "GitHub 上でフォークやクローンの練習に使う",
+      "API やツールの動作確認の対象として利用する"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "Git / GitHub の操作練習や API の試行に使える題材になる",
+    "実用的な機能は無いため、利用の効果は学習・検証用途に限られる"
+  ],
+  "domains": [
+    {
+      "area": "教育",
+      "example": "Git / GitHub の入門でフォークやプルリクエストの練習"
+    },
+    {
+      "area": "ツール開発",
+      "example": "GitHub API や連携ツールの動作確認"
+    },
+    {
+      "area": "ドキュメント",
+      "example": "チュートリアルの例示対象"
+    }
+  ],
+  "target_users": "GitHub の操作を試したい初学者やツール開発者。",
+  "cautions": [
+    "トレンド入りの理由は取得した情報からは不明（推測しない）",
+    "README 以外に機能は無く、プロジェクトとしての実用性はない"
+  ],
+  "license": null,
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "ソースコードが無く README のみ（language が空）",
+      "作成は 2011 年だが、1 日で約 737 スター増という急増の理由が確認できない（GitHub 公式のサンプルである点は既知）"
+    ]
+  }
+}

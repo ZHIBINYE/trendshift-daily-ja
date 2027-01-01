@@ -1,0 +1,57 @@
+{
+  "full_name": "Zefan-Cai/LastKV",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "KV キャッシュを 1 層に共有する高速推論",
+  "category": "研究・学術",
+  "summary_ja": "3D 新規視点合成、自己回帰ビデオ生成、言語・マルチモーダルモデルで、KV キャッシュを 1 層に共有して推論・学習する PyTorch + Triton ライブラリ。KV のメモリを大幅に圧縮できる。",
+  "features": [
+    "3D NVS（24 層→1 層、KV 24 倍圧縮）",
+    "ビデオ生成 LastKV-H3（50 層→1 層、最大 41 倍圧縮、TP=1〜8）",
+    "既存の HuggingFace CausalLM を N→1 層へ後付け変換する retrofit",
+    "vLLM V1 向けのオプションのサービングプラグイン",
+    "Hugging Face に学習済みチェックポイントを公開"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリを取得し、pip で編集可能モードでインストール",
+      "必要に応じて hf / train の追加依存を入れる",
+      "examples/ のスクリプトか Hugging Face のチェックポイントを読み込んで推論",
+      "学習・後付け変換は examples の該当スクリプトを参照"
+    ],
+    "code": "pip install -e .\npip install -e \".[hf]\"\npip install -e \".[train]\"\nlastkv-patch-vllm --apply"
+  },
+  "effects": [
+    "長い文脈や動画生成でのキャッシュメモリを大幅に削減",
+    "同じ GPU でより多くのリクエストや長い系列を処理できる可能性",
+    "既存モデルを再学習的な手順で軽量化できる"
+  ],
+  "domains": [
+    {
+      "area": "LLM サービング",
+      "example": "キャッシュ削減による同時接続数の向上"
+    },
+    {
+      "area": "映像生成",
+      "example": "長尺の自己回帰ビデオ生成でのメモリ節約"
+    },
+    {
+      "area": "3D / 視点合成",
+      "example": "少ないメモリでの新規視点レンダリング"
+    },
+    {
+      "area": "研究",
+      "example": "KV 共有の精度・効率トレードオフの検証"
+    }
+  ],
+  "target_users": "GPU 推論の効率化を研究・実装する ML エンジニアや研究者。",
+  "cautions": [
+    "Triton・CUDA（Hopper 最適化を含む）や大規模な GPU 環境が前提と考えられる",
+    "LastKV-Qwen4 は Preview 版で、精度や互換性は各自で検証が必要",
+    "vLLM 由来のファイルは Apache-2.0、本体は MIT"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

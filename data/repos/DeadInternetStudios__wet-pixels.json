@@ -1,0 +1,59 @@
+{
+  "full_name": "DeadInternetStudios/wet-pixels",
+  "analyzed_at": "2026-12-31",
+  "title_ja": "ドット絵に動的ライティングを与える",
+  "category": "ゲーム・エミュレータ",
+  "summary_ja": "ドット絵の制作・アニメーション・スプライトシート出力を行う AI エージェント用スキルと Python ツール群。Godot では 3D のリアルタイム照明・天候・時間帯をシーン全体に適用できる。任意のゲームエンジン向けに使える。",
+  "features": [
+    "Claude Code の /pixel、Codex の $pixel から呼べるエージェントスキル",
+    "Python と Pillow だけで描画・アニメーション・スプライトシート（PNG/JSON）出力",
+    "Godot 上でリアルタイム 3D ライティング・天候・時間帯を制御",
+    "既存のアートパック（ZIP / Aseprite 出力）の取り込みと走りサイクル等の解析",
+    "足滑りやちらつきなど、ドット絵でよくある不整合の検出"
+  ],
+  "how_to_use": {
+    "steps": [
+      "README の Agent skill 節のとおり、エージェントにリポジトリのページを渡してスキルをプロジェクトへ導入させる",
+      "ヘルスチェック（pixel doctor）を実行して環境を確認",
+      "/pixel に依頼内容（例: 同梱のゴーストを3倍で表示）を書いて実行",
+      "pixel import / proof / export でスプライトシートと frame データを書き出す",
+      "Godot を使う場合はライティングや天候を設定する"
+    ],
+    "code": "python3 -m venv .venv\n. .venv/bin/activate\npython -m pip install .\npixel doctor\npixel import skills/pixel/scripts/wet_pixels/screen/ghost.png --clip ghost -o build/ghost\npixel export build/ghost --no-godot -o build/sheets"
+  },
+  "effects": [
+    "ドット絵の統一感（パレット・ドットサイズ・輪郭）を保ったまま制作を効率化",
+    "スプライトシートと frame データを一括出力し、エンジンへの取り込み作業を削減",
+    "平面のドット絵に動的な光と影を与え、表現力を向上",
+    "アニメーションの足滑りやちらつきを検出して修正工数を削減"
+  ],
+  "domains": [
+    {
+      "area": "インディーゲーム開発",
+      "example": "2D アクションゲームのキャラと背景を一貫した画風で制作"
+    },
+    {
+      "area": "ゲームエンジン連携",
+      "example": "Godot で雨や時間帯変化に応じて光が動く場面を構築"
+    },
+    {
+      "area": "アセット制作",
+      "example": "購入済みアートパックの走りサイクルを解析・補正"
+    },
+    {
+      "area": "プロトタイピング",
+      "example": "エージェントに依頼してスプライトを素早く試作"
+    }
+  ],
+  "target_users": "Godot などでドット絵ゲームを作る個人開発者や小規模チーム。",
+  "cautions": [
+    "アルファ版（0.2.0 alpha.1）で、レンダラの制限や実験的機能がある（README）",
+    "エージェントにスキルを導入させるため、導入前に skills/pixel/SKILL.md の内容を確認すること",
+    "Python 3.10 以上と Pillow 10 以上が必要"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}
