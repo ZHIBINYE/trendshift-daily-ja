@@ -1,0 +1,62 @@
+{
+  "full_name": "zzzgydi/verge",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "Rust製のプロキシ管理・通信検査アプリ",
+  "category": "インフラ・DevOps",
+  "summary_ja": "プロキシの管理、経路テスト、HTTP(S) 通信の検査を一つにまとめた、Rust と GPUI 製のネイティブデスクトップアプリ。Mihomo コアを利用する。",
+  "features": [
+    "プロファイル／サブスクリプションの取り込みとルール編集",
+    "システムプロキシと TUN モード",
+    "通信・遅延・接続・ログのリアルタイム表示",
+    "MitM キャプチャと書き換えルール",
+    "ローカル MCP サーバー（既定はオフ）"
+  ],
+  "how_to_use": {
+    "steps": [
+      "GitHub Releases から OS に合うビルドを選ぶ",
+      "macOS は dmg を Applications に配置、Windows は setup.exe か ZIP、Linux は tar.gz を展開",
+      "起動してプロファイルを取り込む",
+      "必要に応じシステムプロキシや TUN を有効化"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "複数のプロキシ設定を一か所で管理",
+    "経路や遅延の問題切り分けを短縮",
+    "HTTP(S) 通信の中身を確認してデバッグ"
+  ],
+  "domains": [
+    {
+      "area": "ネットワーク運用",
+      "example": "経路と遅延の診断"
+    },
+    {
+      "area": "Webアプリ開発",
+      "example": "HTTPS 通信をキャプチャし API をデバッグ"
+    },
+    {
+      "area": "QA",
+      "example": "リクエスト書き換えで異常系を再現"
+    },
+    {
+      "area": "セキュリティ検証",
+      "example": "許可された端末の通信解析"
+    }
+  ],
+  "target_users": "プロキシを日常的に使う開発者・ネットワーク管理者。",
+  "cautions": [
+    "MitM 機能は許可された自分の通信・端末のみに使うこと（他人の通信の傍受は違法になり得る）",
+    "TUN モードは特権ヘルパーの別途承認が必要",
+    "Windows 版は Authenticode 署名なしと README に明記。公式リリースか確認して入手",
+    "ライセンスは GPL-3.0-or-later"
+  ],
+  "license": "GPL-3.0-or-later",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "配布形式が Releases の exe / dmg などのバイナリ",
+      "Windows ビルドに署名が無いとREADMEに明記",
+      "ソースコード（Rust）あり、作成は2023年で履歴は長い"
+    ]
+  }
+}

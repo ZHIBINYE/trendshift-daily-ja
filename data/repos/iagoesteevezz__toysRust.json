@@ -1,0 +1,36 @@
+{
+  "full_name": "iagoesteevezz/toysRust",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "PowerToys互換の軽量Rust製ツール集",
+  "category": "開発ツール",
+  "summary_ja": "Microsoft PowerToys の機能を Rust で書き直し、小さな単一プロセスで動かすと主張する Windows 向けユーティリティ集。設定ファイルとショートカットは PowerToys と共通とされる。",
+  "features": [
+    "42 種のユーティリティを1プロセスに集約",
+    "PowerToys と同じ設定フォルダ・ショートカットを使用",
+    "独自の5機能（画面の隅アクション、マイク一括ミュート等）",
+    "メモリ使用量の少なさを売りにする（README 記載値）",
+    "17 言語対応"
+  ],
+  "how_to_use": {
+    "steps": [],
+    "code": ""
+  },
+  "effects": [],
+  "domains": [],
+  "target_users": "（リスクが高いため推奨しない）",
+  "cautions": [
+    "マルウェア配布の可能性があるため、ダウンロード・実行しないこと",
+    "リポジトリ作成から約5日で数百スターが急増しており、水増しの可能性を否定できない",
+    "署名の無い Windows 用 exe を Releases から入手して実行する形式で、SmartScreen 警告を「実行」で回避する案内がある"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "high",
+    "reasons": [
+      "リポジトリ作成は2026-12-27で数日しか経っていないが、1日で約850スター増加",
+      "Releases の exe インストーラをダウンロードして実行させる配布形式",
+      "README が Windows SmartScreen の警告を無視して実行するよう案内（署名なしインストーラ）",
+      "（参考）ソースコード（Rust）と VirusTotal 報告の記載はあるが、真偽は未検証"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "full_name": "odysseus-dev/odysseus",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "自分のPCで動く私的AIワークスペース",
+  "category": "AI開発ツール",
+  "summary_ja": "ローカルモデルや API を選んで使える、セルフホスト型の AI ワークスペース。チャット、ブラウザ、メール、文書編集、検索などを一つにまとめ、データは自分のマシンに保存される。",
+  "features": [
+    "ローカルモデルまたは API モデルを選択可能",
+    "ブラウザ操作・メール下書き・文書編集を AI が支援",
+    "SearXNG 内蔵のプライベート検索",
+    "Cookbook で PC に合うモデルを確認しダウンロード",
+    "Deep Research、ノート、カレンダー、画像編集など"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Docker を用意",
+      "リポジトリを clone し .env を作成",
+      "docker compose で起動",
+      "http://localhost:7011 を開きアカウントを作成"
+    ],
+    "code": "git clone -b main https://github.com/odysseus-dev/odysseus.git\ncd odysseus\ncp .env.example .env\ndocker compose up -d --build"
+  },
+  "effects": [
+    "チャットやファイルを外部に出さず AI を利用できる",
+    "調査・文書作成・メール処理を一か所で完結",
+    "モデルの比較検証が容易",
+    "API 課金に依存しない運用が可能"
+  ],
+  "domains": [
+    {
+      "area": "個人の情報整理",
+      "example": "ノートやカレンダー、メールをAIと一緒に管理"
+    },
+    {
+      "area": "調査・リサーチ",
+      "example": "Deep Research で出典付きレポートを作成"
+    },
+    {
+      "area": "ローカルLLM検証",
+      "example": "複数モデルを目隠し比較して選定"
+    },
+    {
+      "area": "機密性の高い業務",
+      "example": "社内資料の文書編集を外部送信なしで支援"
+    }
+  ],
+  "target_users": "プライバシーを重視してローカルで AI を使いたい個人・小規模チーム。",
+  "cautions": [
+    "ライセンスは AGPL-3.0-or-later（改変してネットワーク提供する場合は公開義務に注意）",
+    "強力なローカルツールを持つため、認証を有効にし、ポートを公開しないこと",
+    "公開インスタンスでは AUTH_ENABLED=true を維持"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

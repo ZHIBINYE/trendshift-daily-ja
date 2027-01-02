@@ -1,0 +1,58 @@
+{
+  "full_name": "microsoft/TRELLIS.3",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "参照画像から3D形状を作る統合モデル",
+  "category": "研究・学術",
+  "summary_ja": "複数の参照画像とテキストから3D形状を生成する Microsoft の統合3D生成モデル。現状は形状生成の推論コードが公開され、学習コードは今後の予定。",
+  "features": [
+    "最大8枚の参照画像を組み合わせて入力",
+    "テキストプロンプトで追加指示",
+    "3D VAE 不要の単一モデル",
+    "最大 2048³ の高解像度",
+    "メッシュ抽出とレンダリング動画の出力"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux、Python 3.12、BF16 対応 NVIDIA GPU を用意",
+      "clone して仮想環境を作成",
+      "CUDA 対応の torch を入れ、requirements と CuMesh 拡張をインストール",
+      "チェックポイントのパスを環境変数に設定",
+      "Python から Trellis3ShapeToolkit で生成"
+    ],
+    "code": "git clone -b main --single-branch https://github.com/microsoft/TRELLIS.3.git\ncd TRELLIS.3\npython -m venv .venv\nsource .venv/bin/activate\npython -m pip install -r requirements.txt\npython -m pip install --no-build-isolation ./extensions/CuMesh"
+  },
+  "effects": [
+    "写真から 3D アセットを作る工数を削減",
+    "複数視点の情報を反映した形状生成",
+    "ローカル実行で画像を外部 API に送らずに済む"
+  ],
+  "domains": [
+    {
+      "area": "ゲーム開発",
+      "example": "コンセプト画像から 3D アセットの下地を作成"
+    },
+    {
+      "area": "EC・プロダクト",
+      "example": "商品写真から 3D モデルを生成"
+    },
+    {
+      "area": "建築・デザイン",
+      "example": "スケッチ・参照画像から形状検討"
+    },
+    {
+      "area": "研究",
+      "example": "3D 生成手法の検証"
+    }
+  ],
+  "target_users": "GPU 環境を持つ 3D 生成の研究者・技術者。",
+  "cautions": [
+    "学習済み重みの公開は承認待ちで、現状は別途チェックポイントが必要",
+    "補助モデル（DINOv3、RMBG-2.0 等）はアクセス申請が必要で、RMBG-2.0 は非商用ライセンス",
+    "コードは MIT だが、第三者コンポーネントは各ライセンスに従う"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

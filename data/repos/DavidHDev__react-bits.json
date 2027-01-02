@@ -1,0 +1,57 @@
+{
+  "full_name": "DavidHDev/react-bits",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "220以上のアニメーションReact部品集",
+  "category": "開発ツール",
+  "summary_ja": "テキスト演出、背景、カード、ボタンなど220以上のアニメーション付き React コンポーネントを集めたライブラリ。JS/TS と CSS/Tailwind の4種類で提供され、AI エージェントからの利用も想定している。",
+  "features": [
+    "テキストアニメーション、背景、カードなどのカテゴリ",
+    "各部品にコントロール付きのライブデモ",
+    "JS・TS と CSS・Tailwind の4形式",
+    "shadcn CLI や jsrepo で個別に追加",
+    "shadcn MCP サーバー経由でエージェントが部品を追加"
+  ],
+  "how_to_use": {
+    "steps": [
+      "公式ドキュメントでコンポーネントを選ぶ",
+      "形式（JS/TS と CSS/TW）に合う名前を指定",
+      "shadcn CLI で追加",
+      "プロジェクトで import して調整"
+    ],
+    "code": "npx shadcn@latest add @react-bits/SplitText-TS-TW"
+  },
+  "effects": [
+    "目を引く演出を短時間で実装",
+    "必要な部品だけ追加でき、依存を増やしにくい",
+    "デザイン調整をデモ画面で確認しながら進められる"
+  ],
+  "domains": [
+    {
+      "area": "Web制作・LP",
+      "example": "ヒーロー部分の背景やテキスト演出"
+    },
+    {
+      "area": "プロダクトUI",
+      "example": "カードやナビゲーションの動き付け"
+    },
+    {
+      "area": "ポートフォリオ",
+      "example": "印象に残る演出でアピール"
+    },
+    {
+      "area": "AI支援開発",
+      "example": "エージェントに部品を探させて追加"
+    }
+  ],
+  "target_users": "演出豊かな画面を素早く作りたい React / Next.js 開発者。",
+  "cautions": [
+    "ライセンスは MIT + Commons Clause で、部品の単体販売などは制限される可能性がある",
+    "アニメーションが重い部品は性能・アクセシビリティを確認",
+    "一部は第三者コードを元にしており、各通知を確認"
+  ],
+  "license": "MIT + Commons Clause",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

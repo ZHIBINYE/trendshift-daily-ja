@@ -1,0 +1,57 @@
+{
+  "full_name": "cloudflare/computer",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "Durable Object内の仮想ファイルシステム",
+  "category": "AIエージェント",
+  "summary_ja": "SQLite を持つ Durable Object 上に仮想ファイルシステム（Workspace）を作り、シェル・コンテナ・コード実行など複数のバックエンドで操作できるようにする Cloudflare 製パッケージ。エージェントに「コンピュータ」を与える用途向け。",
+  "features": [
+    "Durable Object + SQLite に状態を保持するファイルシステム",
+    "コンテナ、Isolate シェル（just-bash）、Codemode の3種の実行バックエンド",
+    "runtime.exec が単一の実行入口",
+    "エージェント、MCP、Vite 等の多数のサンプル",
+    "バックエンド無しでファイルシステムのみの利用も可"
+  ],
+  "how_to_use": {
+    "steps": [
+      "パッケージ @cloudflare/computer のREADMEで導入手順を確認",
+      "Worker にWorkspaceを構成",
+      "runtime.exec で実行バックエンドを選び実行",
+      "examples ディレクトリのサンプルを参考に組み込む"
+    ],
+    "code": ""
+  },
+  "effects": [
+    "エージェントに永続的な作業領域を簡単に提供",
+    "コンテナ無しの軽量実行と Linux コンテナ実行を使い分け",
+    "ファイル状態を一元管理し同期の手間を削減"
+  ],
+  "domains": [
+    {
+      "area": "AIエージェント開発",
+      "example": "エージェントの作業ディレクトリとして利用"
+    },
+    {
+      "area": "クラウド開発環境",
+      "example": "ユーザーごとの隔離された作業空間を提供"
+    },
+    {
+      "area": "コード実行基盤",
+      "example": "生成コードを Dynamic Worker で安全に実行"
+    },
+    {
+      "area": "MCPサーバー",
+      "example": "Code Mode の code ツールを永続 Workspace で提供"
+    }
+  ],
+  "target_users": "Cloudflare Workers 上でエージェント実行基盤を構築する開発者。",
+  "cautions": [
+    "ContainerBackend など実験的な部分は本番利用に不向きとREADMEに明記",
+    "docs の仕様は将来像で、現状のコードと異なる場合がある",
+    "Cloudflare のアカウントとサービスが前提"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "none",
+    "reasons": []
+  }
+}

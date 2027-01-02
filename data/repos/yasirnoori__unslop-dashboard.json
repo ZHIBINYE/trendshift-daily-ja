@@ -1,0 +1,60 @@
+{
+  "full_name": "yasirnoori/unslop-dashboard",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "AI製ダッシュボードを整えるClaudeスキル",
+  "category": "メディア・クリエイティブ",
+  "summary_ja": "いわゆる「バイブコーディング」で作った見た目の粗いダッシュボードを、余白・色・アイコン・文字・チャートの順に整え、デザインされた画面に変える Claude 用スキル。",
+  "features": [
+    "余白、色、アイコン、タイポグラフィ、チャートを順に修正",
+    "内容（名前・数値・日付）を先に一覧化し最後に検証",
+    "ブランドカラーがあれば維持",
+    "CSS と小さなチャート用 JS を同梱（依存なし）",
+    "Before/After の例を同梱"
+  ],
+  "how_to_use": {
+    "steps": [
+      "リポジトリを clone",
+      "内側の unslop-dashboard フォルダを ~/.claude/skills にコピー（Claude アプリでは zip にしてアップロード）",
+      "コード・スクリーンショット・Figma を共有",
+      "「Unslop this dashboard.」のように依頼"
+    ],
+    "code": "git clone https://github.com/yasirnoori/unslop-dashboard.git\nmkdir -p ~/.claude/skills\ncp -r unslop-dashboard/unslop-dashboard ~/.claude/skills/"
+  },
+  "effects": [
+    "AI 生成画面の見た目を短時間で改善",
+    "デザイン判断の統一感が向上",
+    "データを保ったまま UI のみ刷新"
+  ],
+  "domains": [
+    {
+      "area": "SaaS プロダクト開発",
+      "example": "管理画面の見た目を統一"
+    },
+    {
+      "area": "社内ツール",
+      "example": "急造したダッシュボードの整理"
+    },
+    {
+      "area": "スタートアップ",
+      "example": "デザイナー不在での MVP 画面改善"
+    },
+    {
+      "area": "フリーランス開発",
+      "example": "納品前の UI 仕上げ"
+    }
+  ],
+  "target_users": "AI で画面を作ったが、デザインの仕上げに困っている開発者。",
+  "cautions": [
+    "プロダクト画面向けで、マーケティングページには不向きとREADMEに記載",
+    "リポジトリ作成が2026-12-31で新しく、成熟度は未知数",
+    "フォント（Geist、Inter）やアイコンの利用条件を確認"
+  ],
+  "license": "MIT",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成は2026-12-31で1日しか経っておらず、短期間でスターが急増",
+      "内容は README・CSS・JS と Claude スキルで、実行ファイルのダウンロードは求められない"
+    ]
+  }
+}

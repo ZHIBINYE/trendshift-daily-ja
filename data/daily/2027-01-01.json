@@ -1,0 +1,500 @@
+{
+  "date": "2027-01-01",
+  "source": "https://trendshift.io/",
+  "items": [
+    {
+      "rank": 1,
+      "full_name": "hindsightai/flywheel",
+      "slug": "hindsightai__flywheel",
+      "github_url": "https://github.com/hindsightai/flywheel",
+      "trendshift_url": "https://trendshift.io/repositories/439162",
+      "language": "TypeScript",
+      "description": "Hindsight Flywheel: A memory-first agentic operating system.",
+      "stars": 1985,
+      "forks": 431,
+      "stars_gained": 1874,
+      "forks_gained": 415,
+      "score": 15822,
+      "created_at": "2026-10-21T00:35:31Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": []
+    },
+    {
+      "rank": 2,
+      "full_name": "poteto/brainmaxxing",
+      "slug": "poteto__brainmaxxing",
+      "github_url": "https://github.com/poteto/brainmaxxing",
+      "trendshift_url": "https://trendshift.io/repositories/63075",
+      "language": "Python",
+      "description": "stupid simple persistent memory and skill improvement",
+      "stars": 3721,
+      "forks": 168,
+      "stars_gained": 1847,
+      "forks_gained": 17,
+      "score": 14810,
+      "created_at": "2026-02-27T06:34:07Z",
+      "tags": [
+        "AI memory"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 3,
+      "full_name": "odysseus-dev/odysseus",
+      "slug": "odysseus-dev__odysseus",
+      "github_url": "https://github.com/odysseus-dev/odysseus",
+      "trendshift_url": "https://trendshift.io/repositories/43167",
+      "language": "Python",
+      "description": "Self-hosted AI workspace. ",
+      "stars": 98484,
+      "forks": 13936,
+      "stars_gained": 1792,
+      "forks_gained": 34,
+      "score": 14415,
+      "created_at": "2026-05-31T14:05:51Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 4,
+      "full_name": "physicsdolphin/nv-uefi-unlocker",
+      "slug": "physicsdolphin__nv-uefi-unlocker",
+      "github_url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+      "trendshift_url": "https://trendshift.io/repositories/322431",
+      "language": "Rust",
+      "description": "UEFI pre-driver NVIDIA GPU unlocker for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> V67 four-write payload, read-back verified. Verified on most RTX 20 30 40 Series.",
+      "stars": 9393,
+      "forks": 625,
+      "stars_gained": 1780,
+      "forks_gained": 57,
+      "score": 12035,
+      "created_at": "2026-10-26T06:22:24Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 5,
+      "full_name": "hindsightai/hindsight",
+      "slug": "hindsightai__hindsight",
+      "github_url": "https://github.com/hindsightai/hindsight",
+      "trendshift_url": "https://trendshift.io/repositories/15603",
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 79018,
+      "forks": 10237,
+      "stars_gained": 1606,
+      "forks_gained": 2,
+      "score": 11130,
+      "created_at": "2025-10-30T11:49:48Z",
+      "tags": [
+        "AI memory"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 6,
+      "full_name": "DeadInternetStudios/wet-pixels",
+      "slug": "DeadInternetStudios__wet-pixels",
+      "github_url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "trendshift_url": "https://trendshift.io/repositories/439780",
+      "language": "Python",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "stars": 5176,
+      "forks": 264,
+      "stars_gained": 1393,
+      "forks_gained": 37,
+      "score": 9716,
+      "created_at": "2026-12-30T17:21:59Z",
+      "tags": [
+        "Game engine"
+      ],
+      "social": []
+    },
+    {
+      "rank": 7,
+      "full_name": "mino-minomushi/NatuPy",
+      "slug": "mino-minomushi__NatuPy",
+      "github_url": "https://github.com/mino-minomushi/NatuPy",
+      "trendshift_url": "https://trendshift.io/repositories/437533",
+      "language": "Python",
+      "description": "自然な乳揺れを、科学する。Natural Breast Motion Physics in Python",
+      "stars": 2467,
+      "forks": 227,
+      "stars_gained": 1150,
+      "forks_gained": 110,
+      "score": 9420,
+      "created_at": "2026-12-29T07:20:14Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 8,
+      "full_name": "usemoss/moss",
+      "slug": "usemoss__moss",
+      "github_url": "https://github.com/usemoss/moss",
+      "trendshift_url": "https://trendshift.io/repositories/31162",
+      "language": "Python",
+      "description": "Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.",
+      "stars": 7892,
+      "forks": 2714,
+      "stars_gained": 1513,
+      "forks_gained": 0,
+      "score": 9078,
+      "created_at": "2025-10-04T22:36:49Z",
+      "tags": [
+        "Vector database"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 9,
+      "full_name": "anomalyco/bleed",
+      "slug": "anomalyco__bleed",
+      "github_url": "https://github.com/anomalyco/bleed",
+      "trendshift_url": "https://trendshift.io/repositories/438614",
+      "language": "JavaScript",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "stars": 2043,
+      "forks": 110,
+      "stars_gained": 1088,
+      "forks_gained": 51,
+      "score": 8816,
+      "created_at": "2026-12-29T14:47:44Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 10,
+      "full_name": "colombo-77/Trapman",
+      "slug": "colombo-77__Trapman",
+      "github_url": "https://github.com/colombo-77/Trapman",
+      "trendshift_url": "https://trendshift.io/repositories/437465",
+      "language": "JavaScript",
+      "description": "Endless honeypot maze for AI attack agents",
+      "stars": 2251,
+      "forks": 292,
+      "stars_gained": 1034,
+      "forks_gained": 117,
+      "score": 8508,
+      "created_at": "2026-12-28T20:59:58Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 11,
+      "full_name": "cloudflare/computer",
+      "slug": "cloudflare__computer",
+      "github_url": "https://github.com/cloudflare/computer",
+      "trendshift_url": "https://trendshift.io/repositories/101796",
+      "language": "TypeScript",
+      "description": "Give your agent a computer 👾",
+      "stars": 10881,
+      "forks": 662,
+      "stars_gained": 868,
+      "forks_gained": 2,
+      "score": 6948,
+      "created_at": "2026-06-05T10:38:15Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 12,
+      "full_name": "iagoesteevezz/toysRust",
+      "slug": "iagoesteevezz__toysRust",
+      "github_url": "https://github.com/iagoesteevezz/toysRust",
+      "trendshift_url": "https://trendshift.io/repositories/440772",
+      "language": "Rust",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "stars": 959,
+      "forks": 29,
+      "stars_gained": 853,
+      "forks_gained": 25,
+      "score": 6878,
+      "created_at": "2026-12-27T13:01:40Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    },
+    {
+      "rank": 13,
+      "full_name": "Accio-org/SkyCUA",
+      "slug": "Accio-org__SkyCUA",
+      "github_url": "https://github.com/Accio-org/SkyCUA",
+      "trendshift_url": "https://trendshift.io/repositories/440829",
+      "language": "Python",
+      "description": "⚡ SkyCUA | Real-time computer use — act fast, think when needed.",
+      "stars": 931,
+      "forks": 49,
+      "stars_gained": 834,
+      "forks_gained": 37,
+      "score": 6746,
+      "created_at": "2026-12-30T15:14:54Z",
+      "tags": [
+        "AI agent"
+      ],
+      "social": []
+    },
+    {
+      "rank": 14,
+      "full_name": "soxoj/maigret",
+      "slug": "soxoj__maigret",
+      "github_url": "https://github.com/soxoj/maigret",
+      "trendshift_url": "https://trendshift.io/repositories/12333",
+      "language": "Python",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 6K websites",
+      "stars": 43669,
+      "forks": 3787,
+      "stars_gained": 825,
+      "forks_gained": 6,
+      "score": 6612,
+      "created_at": "2020-06-27T14:16:42Z",
+      "tags": [],
+      "social": [
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 15,
+      "full_name": "anomalyco/blood",
+      "slug": "anomalyco__blood",
+      "github_url": "https://github.com/anomalyco/blood",
+      "trendshift_url": "https://trendshift.io/repositories/411221",
+      "language": "C",
+      "description": "A stupidly fast language for building anything.",
+      "stars": 35442,
+      "forks": 1831,
+      "stars_gained": 3167,
+      "forks_gained": 178,
+      "score": 6387,
+      "created_at": "2026-12-12T01:26:58Z",
+      "tags": [],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 16,
+      "full_name": "yasirnoori/unslop-dashboard",
+      "slug": "yasirnoori__unslop-dashboard",
+      "github_url": "https://github.com/yasirnoori/unslop-dashboard",
+      "trendshift_url": "https://trendshift.io/repositories/439966",
+      "language": "CSS",
+      "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "stars": 1025,
+      "forks": 56,
+      "stars_gained": 769,
+      "forks_gained": 43,
+      "score": 6238,
+      "created_at": "2026-12-31T07:01:02Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": []
+    },
+    {
+      "rank": 17,
+      "full_name": "janestreet/agent_skills",
+      "slug": "janestreet__agent_skills",
+      "github_url": "https://github.com/janestreet/agent_skills",
+      "trendshift_url": "https://trendshift.io/repositories/340099",
+      "language": "",
+      "description": "Agent skills",
+      "stars": 24112,
+      "forks": 1737,
+      "stars_gained": 760,
+      "forks_gained": 53,
+      "score": 6145,
+      "created_at": "2026-11-03T16:50:21Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "x"
+      ]
+    },
+    {
+      "rank": 18,
+      "full_name": "firecrawl/firecrawl",
+      "slug": "firecrawl__firecrawl",
+      "github_url": "https://github.com/firecrawl/firecrawl",
+      "trendshift_url": "https://trendshift.io/repositories/14644",
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "stars": 228288,
+      "forks": 12776,
+      "stars_gained": 976,
+      "forks_gained": 10,
+      "score": 5690,
+      "created_at": "2024-04-15T21:02:29Z",
+      "tags": [
+        "Web scraping"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 19,
+      "full_name": "microsoft/TRELLIS.3",
+      "slug": "microsoft__TRELLIS.3",
+      "github_url": "https://github.com/microsoft/TRELLIS.3",
+      "trendshift_url": "https://trendshift.io/repositories/440523",
+      "language": "Python",
+      "description": "",
+      "stars": 868,
+      "forks": 37,
+      "stars_gained": 688,
+      "forks_gained": 34,
+      "score": 5572,
+      "created_at": "2026-11-24T07:06:31Z",
+      "tags": [
+        "3D generation"
+      ],
+      "social": []
+    },
+    {
+      "rank": 20,
+      "full_name": "mattpocock/skills",
+      "slug": "mattpocock__skills",
+      "github_url": "https://github.com/mattpocock/skills",
+      "trendshift_url": "https://trendshift.io/repositories/21589",
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 364741,
+      "forks": 33051,
+      "stars_gained": 1193,
+      "forks_gained": 17,
+      "score": 5398,
+      "created_at": "2026-02-03T11:15:53Z",
+      "tags": [
+        "AI skills"
+      ],
+      "social": [
+        "hackernews",
+        "reddit",
+        "x"
+      ]
+    },
+    {
+      "rank": 21,
+      "full_name": "DavidHDev/react-bits",
+      "slug": "DavidHDev__react-bits",
+      "github_url": "https://github.com/DavidHDev/react-bits",
+      "trendshift_url": "https://trendshift.io/repositories/12738",
+      "language": "JavaScript",
+      "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+      "stars": 56602,
+      "forks": 3084,
+      "stars_gained": 670,
+      "forks_gained": 3,
+      "score": 5366,
+      "created_at": "2024-08-06T06:54:54Z",
+      "tags": [
+        "UI components"
+      ],
+      "social": [
+        "x"
+      ]
+    },
+    {
+      "rank": 22,
+      "full_name": "zzzgydi/verge",
+      "slug": "zzzgydi__verge",
+      "github_url": "https://github.com/zzzgydi/verge",
+      "trendshift_url": "https://trendshift.io/repositories/441642",
+      "language": "Rust",
+      "description": "A native desktop proxy and network controller for traffic routing, network diagnostics, and HTTP(S) inspection. Built with Rust and GPUI.",
+      "stars": 1635,
+      "forks": 34,
+      "stars_gained": 871,
+      "forks_gained": 0,
+      "score": 5226,
+      "created_at": "2023-12-05T16:21:21Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 23,
+      "full_name": "cheng8214/LenoMusic",
+      "slug": "cheng8214__LenoMusic",
+      "github_url": "https://github.com/cheng8214/LenoMusic",
+      "trendshift_url": "https://trendshift.io/repositories/400840",
+      "language": "Python",
+      "description": "一个由Leno写的音乐下载软件，支持酷我，酷狗，QQ音乐等无损下载",
+      "stars": 3354,
+      "forks": 386,
+      "stars_gained": 782,
+      "forks_gained": 68,
+      "score": 5136,
+      "created_at": "2026-10-08T06:08:09Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 24,
+      "full_name": "zhinea/tinydroid",
+      "slug": "zhinea__tinydroid",
+      "github_url": "https://github.com/zhinea/tinydroid",
+      "trendshift_url": "https://trendshift.io/repositories/435701",
+      "language": "C",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "stars": 5282,
+      "forks": 544,
+      "stars_gained": 952,
+      "forks_gained": 64,
+      "score": 4941,
+      "created_at": "2026-12-28T04:20:34Z",
+      "tags": [],
+      "social": []
+    },
+    {
+      "rank": 25,
+      "full_name": "everettjf/PocketNT",
+      "slug": "everettjf__PocketNT",
+      "github_url": "https://github.com/everettjf/PocketNT",
+      "trendshift_url": "https://trendshift.io/repositories/433678",
+      "language": "C++",
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "stars": 5179,
+      "forks": 382,
+      "stars_gained": 916,
+      "forks_gained": 75,
+      "score": 4746,
+      "created_at": "2026-12-26T01:02:34Z",
+      "tags": [],
+      "social": [
+        "hackernews"
+      ]
+    }
+  ]
+}

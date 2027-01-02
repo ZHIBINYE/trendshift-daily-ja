@@ -1,0 +1,60 @@
+{
+  "full_name": "Accio-org/SkyCUA",
+  "analyzed_at": "2027-01-02",
+  "title_ja": "リアルタイム操作のコンピュータ利用エージェント",
+  "category": "研究・学術",
+  "summary_ja": "画面操作を素早く行い、必要なときだけ深く考える、リアルタイム型のコンピュータ利用エージェント（CUA）。論文、学習・推論・評価コード、モデル（27B）やデータが公開されている。",
+  "features": [
+    "素早い行動経路と、必要時の思考経路を組み合わせた設計",
+    "ゲーム、デスクトップ、Web、モバイル操作のデモ",
+    "vLLM ベースの統合推論エンジン（skycua-serve）",
+    "学習・推論・評価のコード一式",
+    "Hugging Face でモデルとデータを公開"
+  ],
+  "how_to_use": {
+    "steps": [
+      "Linux x86-64、CUDA ビルド環境、uv を用意",
+      "仮想環境を作り requirements-vllm.txt でインストール",
+      "MODEL に SkyCUA-27B のディレクトリを指定してサーバー起動",
+      "/readyz を待ち、examples/predict.py で画面画像と指示から行動を取得"
+    ],
+    "code": "uv venv --python 3.12\nsource .venv/bin/activate\nuv pip install -r requirements-vllm.txt\nexport MODEL=/path/to/SkyCUA-27B\nskycua-serve --model \"$MODEL\" --backend vllm"
+  },
+  "effects": [
+    "画面操作の応答遅延を短縮し、反射神経が要るタスクに対応",
+    "ベース比較でゲーム系タスクの得点が大幅向上（README 記載値）",
+    "研究の再現・評価が公開コードで可能"
+  ],
+  "domains": [
+    {
+      "area": "RPA・業務自動化",
+      "example": "GUI 操作を AI に任せる検証"
+    },
+    {
+      "area": "AIエージェント研究",
+      "example": "リアルタイム CUA の比較・再現実験"
+    },
+    {
+      "area": "ゲームテスト",
+      "example": "ゲーム画面を見て自動操作するテスト"
+    },
+    {
+      "area": "ソフトウェア QA",
+      "example": "Web/モバイルアプリの自動操作確認"
+    }
+  ],
+  "target_users": "コンピュータ利用エージェントを研究・検証する ML エンジニアや研究者。",
+  "cautions": [
+    "27B モデルのため大容量 GPU と CUDA 環境が必要",
+    "リポジトリ公開が2026-12末と新しく、成熟度は未知数",
+    "実機操作を任せる際は権限と対象を限定すること"
+  ],
+  "license": "Apache-2.0",
+  "risk": {
+    "level": "medium",
+    "reasons": [
+      "リポジトリ作成は2026-12-30で数日しか経っておらず、短期間でスターが急増",
+      "ソース・論文・Hugging Face へのリンクがあり、配布物の実行を促す形式ではない"
+    ]
+  }
+}
